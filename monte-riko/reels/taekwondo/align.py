@@ -1,7 +1,7 @@
 import json, re, unicodedata, difflib
-LYR = """Y se desmayan mis rodillas y se me cae el cielo
-y se desfigura el día y se convierte en hielo
-y mi sangre se torna color cobarde frío
+LYR = """Si se desmayan mis rodillas y se me cae el cielo
+si se desfigura el día y se convierte en hielo
+si mi sangre se torna color cobarde frío
 Si mi valor tiene el estómago vacío
 si mis sueños se pelean con la suerte
 puede que el fracaso abra los ojos y despierte
