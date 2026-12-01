@@ -4,7 +4,8 @@ Video de Tomás compitiendo, ya editado, con una canción de fondo. Pidió: subt
 
 ## Archivos
 - Crudo (comprimido por Tomás, 540x960, 60 s, con marcas de agua): `editor-de-ia/crudos/taekwondo/taekwondo-comprimido-540p.mp4`. El original pesa 44 MB en Drive (carpeta TOMÁS), pero la conexión de Drive solo baja archivos de hasta 10 MB: por eso lo comprimió y lo subió al chat.
-- Borrador v2 (el vigente): `editor-de-ia/borradores/2026-12-01-taekwondo-v2.mp4` (1080x1920, 60 s, 40 MB, −16,5 LUFS). Todavía no lo aprobó Tomás.
+- Borrador v3 (el vigente): `editor-de-ia/borradores/2026-12-01-taekwondo-v3.mp4` (1080x1920, 60 s, 40 MB, −16,5 LUFS). Todavía no lo aprobó Tomás. Tomás pidió (1/12/2026) que las palabras caigan justo cuando se dicen y que **se queden en pantalla hasta que termine la oración (o hasta que no entren más) y recién ahí desaparezcan**: eso es la v3.
+- Borrador v2: `2026-12-01-taekwondo-v2.mp4` (las palabras desaparecían de a 3).
 - Borrador v1: `2026-12-01-taekwondo-v1.mp4`. Tomás pidió (1/12/2026) que los subtítulos no aparezcan "tan explosivos" y que sean bien grandes por toda la pantalla: eso es la v2.
 - Código y tiempos: `monte-riko/reels/taekwondo/` (`words.json` tiene cada palabra de la letra con su segundo).
 
@@ -16,7 +17,8 @@ Video de Tomás compitiendo, ya editado, con una canción de fondo. Pidió: subt
 La canción es en castellano (rap). Se pasó a texto con Whisper small y un modelo de castellano de NeMo, y se juntaron los dos. **Dudas que Tomás tiene que revisar** (los dos modelos no coincidían o sonaba raro): "hago sonar al viento" (Whisper dijo "hago sudar"), "color cobarde frío", "hasta mis hazañas se asombran". Si Tomás sabe la letra exacta, se corrige en `align.py` (lista `LYR`) y se vuelve a armar con `subs.py`. Los tiempos de cada palabra son aproximados (±0,3 s).
 
 ## Subtítulos
-- **v2:** letras enormes en el centro de toda la pantalla (cada bloque ajusta el tamaño a su palabra más larga), bloques de hasta 3 palabras, y cada palabra entra con un fundido suave en vez del salto de tamaño de la v1. Código: `subs2.py`.
+- **v3 (vigente):** cada oración de la canción es una "pantalla" (máximo 6 palabras; las oraciones más largas se parten en dos). Las palabras van apareciendo con un fundido suave a medida que se cantan, **se quedan todas** hasta que arranca la siguiente pantalla (o 1,6 s después de la última palabra) y ahí se van. La tipografía cambia en cada pantalla. Tiempos: ahora salen de una alineación forzada con el modelo de castellano (`fa.py` + `fa2.py`, archivo `words_fa.json`), mucho más justa que la primera (±0,1 s). Código: `subs3.py`; para cambiar cuántas palabras entran por pantalla, `MAXW`.
+- v2: letras enormes en el centro de toda la pantalla (cada bloque ajusta el tamaño a su palabra más larga), bloques de hasta 3 palabras, y cada palabra entra con un fundido suave en vez del salto de tamaño de la v1. Código: `subs2.py`.
 - v1: palabra por palabra, en bloques de 3 o 4 palabras, abajo y chicos, con salto de tamaño. Cada bloque cambia de tipografía: Montserrat ExtraBold (mayúsculas), Playfair Display cursiva (minúsculas) y Rubik Mono One (mayúsculas), las mismas del reel "Quién está detrás".
 - **Transparentes** = letras blancas al 60 % de opacidad, sin borde negro y con una sombra suave. Si Tomás los quería más o menos transparentes, se cambia `ALPHA` en `subs.py` (00 opaco, FF invisible; hoy 66).
 
