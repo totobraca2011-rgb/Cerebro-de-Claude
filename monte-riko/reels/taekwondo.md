@@ -4,7 +4,8 @@ Video de Tomás compitiendo, ya editado, con una canción de fondo. Pidió: subt
 
 ## Archivos
 - Crudo (comprimido por Tomás, 540x960, 60 s, con marcas de agua): `editor-de-ia/crudos/taekwondo/taekwondo-comprimido-540p.mp4`. El original pesa 44 MB en Drive (carpeta TOMÁS), pero la conexión de Drive solo baja archivos de hasta 10 MB: por eso lo comprimió y lo subió al chat.
-- Borrador v4 (el vigente): `editor-de-ia/borradores/2026-12-01-taekwondo-v4.mp4` (42 MB). Igual que la v3 pero **todo en una sola tipografía, solo cursiva** (Playfair Display), pedido de Tomás el 1/12/2026 (`subs4.py`). Tomás avisó que **hay errores en la letra**: falta que pase la letra exacta (canción/artista); no se encontró en la web. Todavía no lo aprobó Tomás.
+- Borrador v5 (el vigente): `editor-de-ia/borradores/2026-12-01-taekwondo-v5.mp4`. Igual que la v4 con las letras más chicas (tamaño máximo 170 en vez de 280, `subs5.py`), pedido de Tomás el 1/12/2026. Sigue pendiente la letra exacta.
+- Borrador v4: `editor-de-ia/borradores/2026-12-01-taekwondo-v4.mp4` (42 MB). Igual que la v3 pero **todo en una sola tipografía, solo cursiva** (Playfair Display), pedido de Tomás el 1/12/2026 (`subs4.py`). Tomás avisó que **hay errores en la letra**: falta que pase la letra exacta (canción/artista); no se encontró en la web. Todavía no lo aprobó Tomás.
 - Borrador v3: `2026-12-01-taekwondo-v3.mp4` (tres tipografías). La pauta de "se quedan hasta terminar la oración" de la v3 sigue en la v4. Tomás pidió (1/12/2026) que las palabras caigan justo cuando se dicen y que **se queden en pantalla hasta que termine la oración (o hasta que no entren más) y recién ahí desaparezcan**: eso es la v3.
 - Borrador v2: `2026-12-01-taekwondo-v2.mp4` (las palabras desaparecían de a 3).
 - Borrador v1: `2026-12-01-taekwondo-v1.mp4`. Tomás pidió (1/12/2026) que los subtítulos no aparezcan "tan explosivos" y que sean bien grandes por toda la pantalla: eso es la v2.
