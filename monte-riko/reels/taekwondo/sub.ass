@@ -1,0 +1,174 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Mont,Montserrat ExtraBold,96,&H66FFFFFF,&H00FFFFFF,&HFF000000,&HC0000000,0,0,0,0,100,100,0,0,1,0,3,2,80,80,280,1
+Style: Play,Playfair Display,118,&H66FFFFFF,&H00FFFFFF,&HFF000000,&HC0000000,-1,-1,0,0,100,100,0,0,1,0,3,2,80,80,280,1
+Style: Rubik,Rubik Mono One,68,&H66FFFFFF,&H00FFFFFF,&HFF000000,&HC0000000,0,0,0,0,100,100,0,0,1,0,3,2,80,80,280,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:01.36,0:00:02.12,Mont,,0,0,0,,{\alpha&H00&\1a&H66&\4a&HC0&\fscx120\fscy120\t(0,150,\fscx100\fscy100)}Y{\fscx100\fscy100} {\alpha&HFF&}SE {\alpha&HFF&}DESMAYAN {\alpha&HFF&}MIS
+Dialogue: 0,0:00:02.12,0:00:02.28,Mont,,0,0,0,,{\alpha&H00&\1a&H66&\4a&HC0&}Y {\alpha&H00&\1a&H66&\4a&HC0&\fscx120\fscy120\t(0,150,\fscx100\fscy100)}SE{\fscx100\fscy100} {\alpha&HFF&}DESMAYAN {\alpha&HFF&}MIS
+Dialogue: 0,0:00:02.28,0:00:02.92,Mont,,0,0,0,,{\alpha&H00&\1a&H66&\4a&HC0&}Y {\alpha&H00&\1a&H66&\4a&HC0&}SE {\alpha&H00&\1a&H66&\4a&HC0&\fscx120\fscy120\t(0,150,\fscx100\fscy100)}DESMAYAN{\fscx100\fscy100} {\alpha&HFF&}MIS
+Dialogue: 0,0:00:02.92,0:00:03.16,Mont,,0,0,0,,{\fad(0,140)}{\alpha&H00&\1a&H66&\4a&HC0&}Y {\alpha&H00&\1a&H66&\4a&HC0&}SE {\alpha&H00&\1a&H66&\4a&HC0&}DESMAYAN {\alpha&H00&\1a&H66&\4a&HC0&\fscx120\fscy120\t(0,150,\fscx100\fscy100)}MIS{\fscx100\fscy100}
+Dialogue: 0,0:00:03.16,0:00:03.72,Play,,0,0,0,,{\alpha&H00&\1a&H66&\4a&HC0&\fscx120\fscy120\t(0,150,\fscx100\fscy100)}rodillas{\fscx100\fscy100} {\alpha&HFF&}y {\alpha&HFF&}se {\alpha&HFF&}me
+Dialogue: 0,0:00:03.72,0:00:03.88,Play,,0,0,0,,{\alpha&H00&\1a&H66&\4a&HC0&}rodillas {\alpha&H00&\1a&H66&\4a&HC0&\fscx120\fscy120\t(0,150,\fscx100\fscy100)}y{\fscx100\fscy100} {\alpha&HFF&}se {\alpha&HFF&}me
+Dialogue: 0,0:00:03.88,0:00:03.96,Play,,0,0,0,,{\alpha&H00&\1a&H66&\4a&HC0&}rodillas {\alpha&H00&\1a&H66&\4a&HC0&}y {\alpha&H00&\1a&H66&\4a&HC0&\fscx120\fscy120\t(0,150,\fscx100\fscy100)}se{\fscx100\fscy100} {\alpha&HFF&}me
+Dialogue: 0,0:00:03.96,0:00:04.12,Play,,0,0,0,,{\fad(0,140)}{\alpha&H00&\1a&H66&\4a&HC0&}rodillas {\alpha&H00&\1a&H66&\4a&HC0&}y {\alpha&H00&\1a&H66&\4a&HC0&}se {\alpha&H00&\1a&H66&\4a&HC0&\fscx120\fscy120\t(0,150,\fscx100\fscy100)}me{\fscx100\fscy100}
+Dialogue: 0,0:00:04.12,0:00:04.44,Rubik,,0,0,0,,{\alpha&H00&\1a&H66&\4a&HC0&\fscx120\fscy120\t(0,150,\fscx100\fscy100)}CAE{\fscx100\fscy100} {\alpha&HFF&}EL {\alpha&HFF&}CIELO
+Dialogue: 0,0:00:04.44,0:00:04.60,Rubik,,0,0,0,,{\alpha&H00&\1a&H66&\4a&HC0&}CAE {\alpha&H00&\1a&H66&\4a&HC0&\fscx120\fscy120\t(0,150,\fscx100\fscy100)}EL{\fscx100\fscy100} {\alpha&HFF&}CIELO
+Dialogue: 0,0:00:04.60,0:00:04.68,Rubik,,0,0,0,,{\fad(0,140)}{\alpha&H00&\1a&H66&\4a&HC0&}CAE {\alpha&H00&\1a&H66&\4a&HC0&}EL {\alpha&H00&\1a&H66&\4a&HC0&\fscx120\fscy120\t(0,150,\fscx100\fscy100)}CIELO{\fscx100\fscy100}
+Dialogue: 0,0:00:04.68,0:00:05.08,Mont,,0,0,0,,{\alpha&H00&\1a&H66&\4a&HC0&\fscx120\fscy120\t(0,150,\fscx100\fscy100)}Y{\fscx100\fscy100} {\alpha&HFF&}SE {\alpha&HFF&}DESFIGURA {\alpha&HFF&}EL
+Dialogue: 0,0:00:05.08,0:00:05.24,Mont,,0,0,0,,{\alpha&H00&\1a&H66&\4a&HC0&}Y {\alpha&H00&\1a&H66&\4a&HC0&\fscx120\fscy120\t(0,150,\fscx100\fscy100)}SE{\fscx100\fscy100} {\alpha&HFF&}DESFIGURA {\alpha&HFF&}EL
+Dialogue: 0,0:00:05.24,0:00:05.80,Mont,,0,0,0,,{\alpha&H00&\1a&H66&\4a&HC0&}Y {\alpha&H00&\1a&H66&\4a&HC0&}SE {\alpha&H00&\1a&H66&\4a&HC0&\fscx120\fscy120\t(0,150,\fscx100\fscy100)}DESFIGURA{\fscx100\fscy100} {\alpha&HFF&}EL
+Dialogue: 0,0:00:05.80,0:00:05.88,Mont,,0,0,0,,{\fad(0,140)}{\alpha&H00&\1a&H66&\4a&HC0&}Y {\alpha&H00&\1a&H66&\4a&HC0&}SE {\alpha&H00&\1a&H66&\4a&HC0&}DESFIGURA {\alpha&H00&\1a&H66&\4a&HC0&\fscx120\fscy120\t(0,150,\fscx100\fscy100)}EL{\fscx100\fscy100}
+Dialogue: 0,0:00:05.88,0:00:06.20,Play,,0,0,0,,{\alpha&H00&\1a&H66&\4a&HC0&\fscx120\fscy120\t(0,150,\fscx100\fscy100)}día{\fscx100\fscy100} {\alpha&HFF&}y {\alpha&HFF&}se {\alpha&HFF&}convierte
+Dialogue: 0,0:00:06.20,0:00:06.28,Play,,0,0,0,,{\alpha&H00&\1a&H66&\4a&HC0&}día {\alpha&H00&\1a&H66&\4a&HC0&\fscx120\fscy120\t(0,150,\fscx100\fscy100)}y{\fscx100\fscy100} {\alpha&HFF&}se {\alpha&HFF&}convierte
+Dialogue: 0,0:00:06.28,0:00:06.44,Play,,0,0,0,,{\alpha&H00&\1a&H66&\4a&HC0&}día {\alpha&H00&\1a&H66&\4a&HC0&}y {\alpha&H00&\1a&H66&\4a&HC0&\fscx120\fscy120\t(0,150,\fscx100\fscy100)}se{\fscx100\fscy100} {\alpha&HFF&}convierte
+Dialogue: 0,0:00:06.44,0:00:06.92,Play,,0,0,0,,{\fad(0,140)}{\alpha&H00&\1a&H66&\4a&HC0&}día {\alpha&H00&\1a&H66&\4a&HC0&}y {\alpha&H00&\1a&H66&\4a&HC0&}se {\alpha&H00&\1a&H66&\4a&HC0&\fscx120\fscy120\t(0,150,\fscx100\fscy100)}convierte{\fscx100\fscy100}
+Dialogue: 0,0:00:06.92,0:00:07.16,Rubik,,0,0,0,,{\alpha&H00&\1a&H66&\4a&HC0&\fscx120\fscy120\t(0,150,\fscx100\fscy100)}EN{\fscx100\fscy100} {\alpha&HFF&}HIELO
+Dialogue: 0,0:00:07.16,0:00:07.64,Rubik,,0,0,0,,{\fad(0,140)}{\alpha&H00&\1a&H66&\4a&HC0&}EN {\alpha&H00&\1a&H66&\4a&HC0&\fscx120\fscy120\t(0,150,\fscx100\fscy100)}HIELO{\fscx100\fscy100}
+Dialogue: 0,0:00:07.64,0:00:07.80,Mont,,0,0,0,,{\alpha&H00&\1a&H66&\4a&HC0&\fscx120\fscy120\t(0,150,\fscx100\fscy100)}Y{\fscx100\fscy100} {\alpha&HFF&}MI {\alpha&HFF&}SANGRE {\alpha&HFF&}SE
+Dialogue: 0,0:00:07.80,0:00:07.96,Mont,,0,0,0,,{\alpha&H00&\1a&H66&\4a&HC0&}Y {\alpha&H00&\1a&H66&\4a&HC0&\fscx120\fscy120\t(0,150,\fscx100\fscy100)}MI{\fscx100\fscy100} {\alpha&HFF&}SANGRE {\alpha&HFF&}SE
+Dialogue: 0,0:00:07.96,0:00:08.36,Mont,,0,0,0,,{\alpha&H00&\1a&H66&\4a&HC0&}Y {\alpha&H00&\1a&H66&\4a&HC0&}MI {\alpha&H00&\1a&H66&\4a&HC0&\fscx120\fscy120\t(0,150,\fscx100\fscy100)}SANGRE{\fscx100\fscy100} {\alpha&HFF&}SE
+Dialogue: 0,0:00:08.36,0:00:08.52,Mont,,0,0,0,,{\fad(0,140)}{\alpha&H00&\1a&H66&\4a&HC0&}Y {\alpha&H00&\1a&H66&\4a&HC0&}MI {\alpha&H00&\1a&H66&\4a&HC0&}SANGRE {\alpha&H00&\1a&H66&\4a&HC0&\fscx120\fscy120\t(0,150,\fscx100\fscy100)}SE{\fscx100\fscy100}
+Dialogue: 0,0:00:08.52,0:00:09.00,Play,,0,0,0,,{\alpha&H00&\1a&H66&\4a&HC0&\fscx120\fscy120\t(0,150,\fscx100\fscy100)}torna{\fscx100\fscy100} {\alpha&HFF&}color
+Dialogue: 0,0:00:09.00,0:00:09.48,Play,,0,0,0,,{\fad(0,140)}{\alpha&H00&\1a&H66&\4a&HC0&}torna {\alpha&H00&\1a&H66&\4a&HC0&\fscx120\fscy120\t(0,150,\fscx100\fscy100)}color{\fscx100\fscy100}
+Dialogue: 0,0:00:09.48,0:00:10.04,Rubik,,0,0,0,,{\alpha&H00&\1a&H66&\4a&HC0&\fscx120\fscy120\t(0,150,\fscx100\fscy100)}COBARDE{\fscx100\fscy100} {\alpha&HFF&}FRÍO
+Dialogue: 0,0:00:10.04,0:00:10.52,Rubik,,0,0,0,,{\fad(0,140)}{\alpha&H00&\1a&H66&\4a&HC0&}COBARDE {\alpha&H00&\1a&H66&\4a&HC0&\fscx120\fscy120\t(0,150,\fscx100\fscy100)}FRÍO{\fscx100\fscy100}
+Dialogue: 0,0:00:10.52,0:00:10.76,Mont,,0,0,0,,{\alpha&H00&\1a&H66&\4a&HC0&\fscx120\fscy120\t(0,150,\fscx100\fscy100)}SI{\fscx100\fscy100} {\alpha&HFF&}MI {\alpha&HFF&}VALOR {\alpha&HFF&}TIENE
+Dialogue: 0,0:00:10.76,0:00:10.84,Mont,,0,0,0,,{\alpha&H00&\1a&H66&\4a&HC0&}SI {\alpha&H00&\1a&H66&\4a&HC0&\fscx120\fscy120\t(0,150,\fscx100\fscy100)}MI{\fscx100\fscy100} {\alpha&HFF&}VALOR {\alpha&HFF&}TIENE
+Dialogue: 0,0:00:10.84,0:00:11.16,Mont,,0,0,0,,{\alpha&H00&\1a&H66&\4a&HC0&}SI {\alpha&H00&\1a&H66&\4a&HC0&}MI {\alpha&H00&\1a&H66&\4a&HC0&\fscx120\fscy120\t(0,150,\fscx100\fscy100)}VALOR{\fscx100\fscy100} {\alpha&HFF&}TIENE
+Dialogue: 0,0:00:11.16,0:00:11.56,Mont,,0,0,0,,{\fad(0,140)}{\alpha&H00&\1a&H66&\4a&HC0&}SI {\alpha&H00&\1a&H66&\4a&HC0&}MI {\alpha&H00&\1a&H66&\4a&HC0&}VALOR {\alpha&H00&\1a&H66&\4a&HC0&\fscx120\fscy120\t(0,150,\fscx100\fscy100)}TIENE{\fscx100\fscy100}
+Dialogue: 0,0:00:11.56,0:00:11.64,Play,,0,0,0,,{\alpha&H00&\1a&H66&\4a&HC0&\fscx120\fscy120\t(0,150,\fscx100\fscy100)}el{\fscx100\fscy100} {\alpha&HFF&}estómago {\alpha&HFF&}vacío
+Dialogue: 0,0:00:11.64,0:00:12.20,Play,,0,0,0,,{\alpha&H00&\1a&H66&\4a&HC0&}el {\alpha&H00&\1a&H66&\4a&HC0&\fscx120\fscy120\t(0,150,\fscx100\fscy100)}estómago{\fscx100\fscy100} {\alpha&HFF&}vacío
+Dialogue: 0,0:00:12.20,0:00:12.76,Play,,0,0,0,,{\fad(0,140)}{\alpha&H00&\1a&H66&\4a&HC0&}el {\alpha&H00&\1a&H66&\4a&HC0&}estómago {\alpha&H00&\1a&H66&\4a&HC0&\fscx120\fscy120\t(0,150,\fscx100\fscy100)}vacío{\fscx100\fscy100}
+Dialogue: 0,0:00:12.76,0:00:12.92,Rubik,,0,0,0,,{\alpha&H00&\1a&H66&\4a&HC0&\fscx120\fscy120\t(0,150,\fscx100\fscy100)}SI{\fscx100\fscy100} {\alpha&HFF&}MIS {\alpha&HFF&}SUEÑOS {\alpha&HFF&}SE
+Dialogue: 0,0:00:12.92,0:00:13.08,Rubik,,0,0,0,,{\alpha&H00&\1a&H66&\4a&HC0&}SI {\alpha&H00&\1a&H66&\4a&HC0&\fscx120\fscy120\t(0,150,\fscx100\fscy100)}MIS{\fscx100\fscy100} {\alpha&HFF&}SUEÑOS {\alpha&HFF&}SE
+Dialogue: 0,0:00:13.08,0:00:13.48,Rubik,,0,0,0,,{\alpha&H00&\1a&H66&\4a&HC0&}SI {\alpha&H00&\1a&H66&\4a&HC0&}MIS {\alpha&H00&\1a&H66&\4a&HC0&\fscx120\fscy120\t(0,150,\fscx100\fscy100)}SUEÑOS{\fscx100\fscy100} {\alpha&HFF&}SE
+Dialogue: 0,0:00:13.48,0:00:13.56,Rubik,,0,0,0,,{\fad(0,140)}{\alpha&H00&\1a&H66&\4a&HC0&}SI {\alpha&H00&\1a&H66&\4a&HC0&}MIS {\alpha&H00&\1a&H66&\4a&HC0&}SUEÑOS {\alpha&H00&\1a&H66&\4a&HC0&\fscx120\fscy120\t(0,150,\fscx100\fscy100)}SE{\fscx100\fscy100}
+Dialogue: 0,0:00:13.56,0:00:14.04,Mont,,0,0,0,,{\alpha&H00&\1a&H66&\4a&HC0&\fscx120\fscy120\t(0,150,\fscx100\fscy100)}PELEAN{\fscx100\fscy100} {\alpha&HFF&}CON
+Dialogue: 0,0:00:14.04,0:00:14.28,Mont,,0,0,0,,{\fad(0,140)}{\alpha&H00&\1a&H66&\4a&HC0&}PELEAN {\alpha&H00&\1a&H66&\4a&HC0&\fscx120\fscy120\t(0,150,\fscx100\fscy100)}CON{\fscx100\fscy100}
+Dialogue: 0,0:00:14.28,0:00:14.36,Play,,0,0,0,,{\alpha&H00&\1a&H66&\4a&HC0&\fscx120\fscy120\t(0,150,\fscx100\fscy100)}la{\fscx100\fscy100} {\alpha&HFF&}suerte
+Dialogue: 0,0:00:14.36,0:00:14.76,Play,,0,0,0,,{\fad(0,140)}{\alpha&H00&\1a&H66&\4a&HC0&}la {\alpha&H00&\1a&H66&\4a&HC0&\fscx120\fscy120\t(0,150,\fscx100\fscy100)}suerte{\fscx100\fscy100}
+Dialogue: 0,0:00:14.76,0:00:15.08,Rubik,,0,0,0,,{\alpha&H00&\1a&H66&\4a&HC0&\fscx120\fscy120\t(0,150,\fscx100\fscy100)}PUEDE{\fscx100\fscy100} {\alpha&HFF&}QUE {\alpha&HFF&}EL
+Dialogue: 0,0:00:15.08,0:00:15.16,Rubik,,0,0,0,,{\alpha&H00&\1a&H66&\4a&HC0&}PUEDE {\alpha&H00&\1a&H66&\4a&HC0&\fscx120\fscy120\t(0,150,\fscx100\fscy100)}QUE{\fscx100\fscy100} {\alpha&HFF&}EL
+Dialogue: 0,0:00:15.16,0:00:15.24,Rubik,,0,0,0,,{\fad(0,140)}{\alpha&H00&\1a&H66&\4a&HC0&}PUEDE {\alpha&H00&\1a&H66&\4a&HC0&}QUE {\alpha&H00&\1a&H66&\4a&HC0&\fscx120\fscy120\t(0,150,\fscx100\fscy100)}EL{\fscx100\fscy100}
+Dialogue: 0,0:00:15.24,0:00:16.00,Mont,,0,0,0,,{\alpha&H00&\1a&H66&\4a&HC0&\fscx120\fscy120\t(0,150,\fscx100\fscy100)}FRACASO{\fscx100\fscy100} {\alpha&HFF&}ABRA {\alpha&HFF&}LOS
+Dialogue: 0,0:00:16.00,0:00:16.40,Mont,,0,0,0,,{\alpha&H00&\1a&H66&\4a&HC0&}FRACASO {\alpha&H00&\1a&H66&\4a&HC0&\fscx120\fscy120\t(0,150,\fscx100\fscy100)}ABRA{\fscx100\fscy100} {\alpha&HFF&}LOS
+Dialogue: 0,0:00:16.40,0:00:16.48,Mont,,0,0,0,,{\fad(0,140)}{\alpha&H00&\1a&H66&\4a&HC0&}FRACASO {\alpha&H00&\1a&H66&\4a&HC0&}ABRA {\alpha&H00&\1a&H66&\4a&HC0&\fscx120\fscy120\t(0,150,\fscx100\fscy100)}LOS{\fscx100\fscy100}
+Dialogue: 0,0:00:16.48,0:00:16.80,Play,,0,0,0,,{\alpha&H00&\1a&H66&\4a&HC0&\fscx120\fscy120\t(0,150,\fscx100\fscy100)}ojos{\fscx100\fscy100} {\alpha&HFF&}y {\alpha&HFF&}despierte
+Dialogue: 0,0:00:16.80,0:00:16.96,Play,,0,0,0,,{\alpha&H00&\1a&H66&\4a&HC0&}ojos {\alpha&H00&\1a&H66&\4a&HC0&\fscx120\fscy120\t(0,150,\fscx100\fscy100)}y{\fscx100\fscy100} {\alpha&HFF&}despierte
+Dialogue: 0,0:00:16.96,0:00:17.84,Play,,0,0,0,,{\fad(0,140)}{\alpha&H00&\1a&H66&\4a&HC0&}ojos {\alpha&H00&\1a&H66&\4a&HC0&}y {\alpha&H00&\1a&H66&\4a&HC0&\fscx120\fscy120\t(0,150,\fscx100\fscy100)}despierte{\fscx100\fscy100}
+Dialogue: 0,0:00:17.84,0:00:18.24,Rubik,,0,0,0,,{\alpha&H00&\1a&H66&\4a&HC0&\fscx120\fscy120\t(0,150,\fscx100\fscy100)}PERO{\fscx100\fscy100} {\alpha&HFF&}ESTOY
+Dialogue: 0,0:00:18.24,0:00:18.64,Rubik,,0,0,0,,{\fad(0,140)}{\alpha&H00&\1a&H66&\4a&HC0&}PERO {\alpha&H00&\1a&H66&\4a&HC0&\fscx120\fscy120\t(0,150,\fscx100\fscy100)}ESTOY{\fscx100\fscy100}
+Dialogue: 0,0:00:18.64,0:00:19.28,Mont,,0,0,0,,{\alpha&H00&\1a&H66&\4a&HC0&\fscx120\fscy120\t(0,150,\fscx100\fscy100)}PREPARADO{\fscx100\fscy100} {\alpha&HFF&}PARA {\alpha&HFF&}LOS
+Dialogue: 0,0:00:19.28,0:00:19.52,Mont,,0,0,0,,{\alpha&H00&\1a&H66&\4a&HC0&}PREPARADO {\alpha&H00&\1a&H66&\4a&HC0&\fscx120\fscy120\t(0,150,\fscx100\fscy100)}PARA{\fscx100\fscy100} {\alpha&HFF&}LOS
+Dialogue: 0,0:00:19.52,0:00:19.68,Mont,,0,0,0,,{\fad(0,140)}{\alpha&H00&\1a&H66&\4a&HC0&}PREPARADO {\alpha&H00&\1a&H66&\4a&HC0&}PARA {\alpha&H00&\1a&H66&\4a&HC0&\fscx120\fscy120\t(0,150,\fscx100\fscy100)}LOS{\fscx100\fscy100}
+Dialogue: 0,0:00:19.68,0:00:20.00,Play,,0,0,0,,{\alpha&H00&\1a&H66&\4a&HC0&\fscx120\fscy120\t(0,150,\fscx100\fscy100)}días{\fscx100\fscy100} {\alpha&HFF&}salados
+Dialogue: 0,0:00:20.00,0:00:20.56,Play,,0,0,0,,{\fad(0,140)}{\alpha&H00&\1a&H66&\4a&HC0&}días {\alpha&H00&\1a&H66&\4a&HC0&\fscx120\fscy120\t(0,150,\fscx100\fscy100)}salados{\fscx100\fscy100}
+Dialogue: 0,0:00:20.56,0:00:21.04,Rubik,,0,0,0,,{\alpha&H00&\1a&H66&\4a&HC0&\fscx120\fscy120\t(0,150,\fscx100\fscy100)}CUALQUIERA{\fscx100\fscy100} {\alpha&HFF&}QUE
+Dialogue: 0,0:00:21.04,0:00:21.20,Rubik,,0,0,0,,{\fad(0,140)}{\alpha&H00&\1a&H66&\4a&HC0&}CUALQUIERA {\alpha&H00&\1a&H66&\4a&HC0&\fscx120\fscy120\t(0,150,\fscx100\fscy100)}QUE{\fscx100\fscy100}
+Dialogue: 0,0:00:21.20,0:00:21.68,Mont,,0,0,0,,{\alpha&H00&\1a&H66&\4a&HC0&\fscx120\fscy120\t(0,150,\fscx100\fscy100)}CAMINE{\fscx100\fscy100} {\alpha&HFF&}SE {\alpha&HFF&}TIENE
+Dialogue: 0,0:00:21.68,0:00:21.84,Mont,,0,0,0,,{\alpha&H00&\1a&H66&\4a&HC0&}CAMINE {\alpha&H00&\1a&H66&\4a&HC0&\fscx120\fscy120\t(0,150,\fscx100\fscy100)}SE{\fscx100\fscy100} {\alpha&HFF&}TIENE
+Dialogue: 0,0:00:21.84,0:00:22.16,Mont,,0,0,0,,{\fad(0,140)}{\alpha&H00&\1a&H66&\4a&HC0&}CAMINE {\alpha&H00&\1a&H66&\4a&HC0&}SE {\alpha&H00&\1a&H66&\4a&HC0&\fscx120\fscy120\t(0,150,\fscx100\fscy100)}TIENE{\fscx100\fscy100}
+Dialogue: 0,0:00:22.16,0:00:22.32,Play,,0,0,0,,{\alpha&H00&\1a&H66&\4a&HC0&\fscx120\fscy120\t(0,150,\fscx100\fscy100)}que{\fscx100\fscy100} {\alpha&HFF&}haber
+Dialogue: 0,0:00:22.32,0:00:22.40,Play,,0,0,0,,{\fad(0,140)}{\alpha&H00&\1a&H66&\4a&HC0&}que {\alpha&H00&\1a&H66&\4a&HC0&\fscx120\fscy120\t(0,150,\fscx100\fscy100)}haber{\fscx100\fscy100}
+Dialogue: 0,0:00:22.40,0:00:23.36,Rubik,,0,0,0,,{\fad(0,140)}{\alpha&H00&\1a&H66&\4a&HC0&\fscx120\fscy120\t(0,150,\fscx100\fscy100)}RESBALADO{\fscx100\fscy100}
+Dialogue: 0,0:00:23.36,0:00:23.84,Mont,,0,0,0,,{\alpha&H00&\1a&H66&\4a&HC0&\fscx120\fscy120\t(0,150,\fscx100\fscy100)}CAÍ{\fscx100\fscy100} {\alpha&HFF&}CON {\alpha&HFF&}TODO
+Dialogue: 0,0:00:23.84,0:00:23.92,Mont,,0,0,0,,{\alpha&H00&\1a&H66&\4a&HC0&}CAÍ {\alpha&H00&\1a&H66&\4a&HC0&\fscx120\fscy120\t(0,150,\fscx100\fscy100)}CON{\fscx100\fscy100} {\alpha&HFF&}TODO
+Dialogue: 0,0:00:23.92,0:00:24.32,Mont,,0,0,0,,{\fad(0,140)}{\alpha&H00&\1a&H66&\4a&HC0&}CAÍ {\alpha&H00&\1a&H66&\4a&HC0&}CON {\alpha&H00&\1a&H66&\4a&HC0&\fscx120\fscy120\t(0,150,\fscx100\fscy100)}TODO{\fscx100\fscy100}
+Dialogue: 0,0:00:24.32,0:00:24.48,Play,,0,0,0,,{\alpha&H00&\1a&H66&\4a&HC0&\fscx120\fscy120\t(0,150,\fscx100\fscy100)}el{\fscx100\fscy100} {\alpha&HFF&}peso
+Dialogue: 0,0:00:24.48,0:00:24.96,Play,,0,0,0,,{\fad(0,140)}{\alpha&H00&\1a&H66&\4a&HC0&}el {\alpha&H00&\1a&H66&\4a&HC0&\fscx120\fscy120\t(0,150,\fscx100\fscy100)}peso{\fscx100\fscy100}
+Dialogue: 0,0:00:24.96,0:00:25.12,Rubik,,0,0,0,,{\alpha&H00&\1a&H66&\4a&HC0&\fscx120\fscy120\t(0,150,\fscx100\fscy100)}PERO{\fscx100\fscy100} {\alpha&HFF&}SI {\alpha&HFF&}ES {\alpha&HFF&}FUERTE
+Dialogue: 0,0:00:25.12,0:00:25.28,Rubik,,0,0,0,,{\alpha&H00&\1a&H66&\4a&HC0&}PERO {\alpha&H00&\1a&H66&\4a&HC0&\fscx120\fscy120\t(0,150,\fscx100\fscy100)}SI{\fscx100\fscy100} {\alpha&HFF&}ES {\alpha&HFF&}FUERTE
+Dialogue: 0,0:00:25.28,0:00:25.44,Rubik,,0,0,0,,{\alpha&H00&\1a&H66&\4a&HC0&}PERO {\alpha&H00&\1a&H66&\4a&HC0&}SI {\alpha&H00&\1a&H66&\4a&HC0&\fscx120\fscy120\t(0,150,\fscx100\fscy100)}ES{\fscx100\fscy100} {\alpha&HFF&}FUERTE
+Dialogue: 0,0:00:25.44,0:00:25.84,Rubik,,0,0,0,,{\fad(0,140)}{\alpha&H00&\1a&H66&\4a&HC0&}PERO {\alpha&H00&\1a&H66&\4a&HC0&}SI {\alpha&H00&\1a&H66&\4a&HC0&}ES {\alpha&H00&\1a&H66&\4a&HC0&\fscx120\fscy120\t(0,150,\fscx100\fscy100)}FUERTE{\fscx100\fscy100}
+Dialogue: 0,0:00:25.84,0:00:26.00,Mont,,0,0,0,,{\alpha&H00&\1a&H66&\4a&HC0&\fscx120\fscy120\t(0,150,\fscx100\fscy100)}LA{\fscx100\fscy100} {\alpha&HFF&}CAÍDA {\alpha&HFF&}MÁS
+Dialogue: 0,0:00:26.00,0:00:26.40,Mont,,0,0,0,,{\alpha&H00&\1a&H66&\4a&HC0&}LA {\alpha&H00&\1a&H66&\4a&HC0&\fscx120\fscy120\t(0,150,\fscx100\fscy100)}CAÍDA{\fscx100\fscy100} {\alpha&HFF&}MÁS
+Dialogue: 0,0:00:26.40,0:00:26.64,Mont,,0,0,0,,{\fad(0,140)}{\alpha&H00&\1a&H66&\4a&HC0&}LA {\alpha&H00&\1a&H66&\4a&HC0&}CAÍDA {\alpha&H00&\1a&H66&\4a&HC0&\fscx120\fscy120\t(0,150,\fscx100\fscy100)}MÁS{\fscx100\fscy100}
+Dialogue: 0,0:00:26.64,0:00:27.44,Play,,0,0,0,,{\alpha&H00&\1a&H66&\4a&HC0&\fscx120\fscy120\t(0,150,\fscx100\fscy100)}impresionante{\fscx100\fscy100} {\alpha&HFF&}será
+Dialogue: 0,0:00:27.44,0:00:27.76,Play,,0,0,0,,{\fad(0,140)}{\alpha&H00&\1a&H66&\4a&HC0&}impresionante {\alpha&H00&\1a&H66&\4a&HC0&\fscx120\fscy120\t(0,150,\fscx100\fscy100)}será{\fscx100\fscy100}
+Dialogue: 0,0:00:27.76,0:00:27.92,Rubik,,0,0,0,,{\alpha&H00&\1a&H66&\4a&HC0&\fscx120\fscy120\t(0,150,\fscx100\fscy100)}MI{\fscx100\fscy100} {\alpha&HFF&}REGRESO
+Dialogue: 0,0:00:27.92,0:00:28.40,Rubik,,0,0,0,,{\fad(0,140)}{\alpha&H00&\1a&H66&\4a&HC0&}MI {\alpha&H00&\1a&H66&\4a&HC0&\fscx120\fscy120\t(0,150,\fscx100\fscy100)}REGRESO{\fscx100\fscy100}
+Dialogue: 0,0:00:28.40,0:00:28.64,Mont,,0,0,0,,{\alpha&H00&\1a&H66&\4a&HC0&\fscx120\fscy120\t(0,150,\fscx100\fscy100)}YA{\fscx100\fscy100} {\alpha&HFF&}NO {\alpha&HFF&}CORRO, {\alpha&HFF&}QUE
+Dialogue: 0,0:00:28.64,0:00:28.80,Mont,,0,0,0,,{\alpha&H00&\1a&H66&\4a&HC0&}YA {\alpha&H00&\1a&H66&\4a&HC0&\fscx120\fscy120\t(0,150,\fscx100\fscy100)}NO{\fscx100\fscy100} {\alpha&HFF&}CORRO, {\alpha&HFF&}QUE
+Dialogue: 0,0:00:28.80,0:00:29.28,Mont,,0,0,0,,{\alpha&H00&\1a&H66&\4a&HC0&}YA {\alpha&H00&\1a&H66&\4a&HC0&}NO {\alpha&H00&\1a&H66&\4a&HC0&\fscx120\fscy120\t(0,150,\fscx100\fscy100)}CORRO,{\fscx100\fscy100} {\alpha&HFF&}QUE
+Dialogue: 0,0:00:29.28,0:00:29.44,Mont,,0,0,0,,{\fad(0,140)}{\alpha&H00&\1a&H66&\4a&HC0&}YA {\alpha&H00&\1a&H66&\4a&HC0&}NO {\alpha&H00&\1a&H66&\4a&HC0&}CORRO, {\alpha&H00&\1a&H66&\4a&HC0&\fscx120\fscy120\t(0,150,\fscx100\fscy100)}QUE{\fscx100\fscy100}
+Dialogue: 0,0:00:29.44,0:00:30.00,Play,,0,0,0,,{\alpha&H00&\1a&H66&\4a&HC0&\fscx120\fscy120\t(0,150,\fscx100\fscy100)}salieron{\fscx100\fscy100} {\alpha&HFF&}alas {\alpha&HFF&}a
+Dialogue: 0,0:00:30.00,0:00:30.32,Play,,0,0,0,,{\alpha&H00&\1a&H66&\4a&HC0&}salieron {\alpha&H00&\1a&H66&\4a&HC0&\fscx120\fscy120\t(0,150,\fscx100\fscy100)}alas{\fscx100\fscy100} {\alpha&HFF&}a
+Dialogue: 0,0:00:30.32,0:00:30.60,Play,,0,0,0,,{\fad(0,140)}{\alpha&H00&\1a&H66&\4a&HC0&}salieron {\alpha&H00&\1a&H66&\4a&HC0&}alas {\alpha&H00&\1a&H66&\4a&HC0&\fscx120\fscy120\t(0,150,\fscx100\fscy100)}a{\fscx100\fscy100}
+Dialogue: 0,0:00:30.60,0:00:30.76,Rubik,,0,0,0,,{\alpha&H00&\1a&H66&\4a&HC0&\fscx120\fscy120\t(0,150,\fscx100\fscy100)}MIS{\fscx100\fscy100} {\alpha&HFF&}BOTAS
+Dialogue: 0,0:00:30.76,0:00:31.32,Rubik,,0,0,0,,{\fad(0,140)}{\alpha&H00&\1a&H66&\4a&HC0&}MIS {\alpha&H00&\1a&H66&\4a&HC0&\fscx120\fscy120\t(0,150,\fscx100\fscy100)}BOTAS{\fscx100\fscy100}
+Dialogue: 0,0:00:31.32,0:00:31.40,Mont,,0,0,0,,{\alpha&H00&\1a&H66&\4a&HC0&\fscx120\fscy120\t(0,150,\fscx100\fscy100)}MI{\fscx100\fscy100} {\alpha&HFF&}CUERPO {\alpha&HFF&}NAVEGA
+Dialogue: 0,0:00:31.40,0:00:31.88,Mont,,0,0,0,,{\alpha&H00&\1a&H66&\4a&HC0&}MI {\alpha&H00&\1a&H66&\4a&HC0&\fscx120\fscy120\t(0,150,\fscx100\fscy100)}CUERPO{\fscx100\fscy100} {\alpha&HFF&}NAVEGA
+Dialogue: 0,0:00:31.88,0:00:32.44,Mont,,0,0,0,,{\fad(0,140)}{\alpha&H00&\1a&H66&\4a&HC0&}MI {\alpha&H00&\1a&H66&\4a&HC0&}CUERPO {\alpha&H00&\1a&H66&\4a&HC0&\fscx120\fscy120\t(0,150,\fscx100\fscy100)}NAVEGA{\fscx100\fscy100}
+Dialogue: 0,0:00:32.44,0:00:32.60,Play,,0,0,0,,{\alpha&H00&\1a&H66&\4a&HC0&\fscx120\fscy120\t(0,150,\fscx100\fscy100)}por{\fscx100\fscy100} {\alpha&HFF&}el {\alpha&HFF&}aire, {\alpha&HFF&}flota
+Dialogue: 0,0:00:32.60,0:00:32.76,Play,,0,0,0,,{\alpha&H00&\1a&H66&\4a&HC0&}por {\alpha&H00&\1a&H66&\4a&HC0&\fscx120\fscy120\t(0,150,\fscx100\fscy100)}el{\fscx100\fscy100} {\alpha&HFF&}aire, {\alpha&HFF&}flota
+Dialogue: 0,0:00:32.76,0:00:33.24,Play,,0,0,0,,{\alpha&H00&\1a&H66&\4a&HC0&}por {\alpha&H00&\1a&H66&\4a&HC0&}el {\alpha&H00&\1a&H66&\4a&HC0&\fscx120\fscy120\t(0,150,\fscx100\fscy100)}aire,{\fscx100\fscy100} {\alpha&HFF&}flota
+Dialogue: 0,0:00:33.24,0:00:33.96,Play,,0,0,0,,{\fad(0,140)}{\alpha&H00&\1a&H66&\4a&HC0&}por {\alpha&H00&\1a&H66&\4a&HC0&}el {\alpha&H00&\1a&H66&\4a&HC0&}aire, {\alpha&H00&\1a&H66&\4a&HC0&\fscx120\fscy120\t(0,150,\fscx100\fscy100)}flota{\fscx100\fscy100}
+Dialogue: 0,0:00:33.96,0:00:34.36,Rubik,,0,0,0,,{\alpha&H00&\1a&H66&\4a&HC0&\fscx120\fscy120\t(0,150,\fscx100\fscy100)}VOY{\fscx100\fscy100} {\alpha&HFF&}CONTRA {\alpha&HFF&}TODO,
+Dialogue: 0,0:00:34.36,0:00:34.68,Rubik,,0,0,0,,{\alpha&H00&\1a&H66&\4a&HC0&}VOY {\alpha&H00&\1a&H66&\4a&HC0&\fscx120\fscy120\t(0,150,\fscx100\fscy100)}CONTRA{\fscx100\fscy100} {\alpha&HFF&}TODO,
+Dialogue: 0,0:00:34.68,0:00:35.00,Rubik,,0,0,0,,{\fad(0,140)}{\alpha&H00&\1a&H66&\4a&HC0&}VOY {\alpha&H00&\1a&H66&\4a&HC0&}CONTRA {\alpha&H00&\1a&H66&\4a&HC0&\fscx120\fscy120\t(0,150,\fscx100\fscy100)}TODO,{\fscx100\fscy100}
+Dialogue: 0,0:00:35.00,0:00:35.40,Mont,,0,0,0,,{\alpha&H00&\1a&H66&\4a&HC0&\fscx120\fscy120\t(0,150,\fscx100\fscy100)}HAGO{\fscx100\fscy100} {\alpha&HFF&}SONAR
+Dialogue: 0,0:00:35.40,0:00:35.80,Mont,,0,0,0,,{\fad(0,140)}{\alpha&H00&\1a&H66&\4a&HC0&}HAGO {\alpha&H00&\1a&H66&\4a&HC0&\fscx120\fscy120\t(0,150,\fscx100\fscy100)}SONAR{\fscx100\fscy100}
+Dialogue: 0,0:00:35.80,0:00:35.96,Play,,0,0,0,,{\alpha&H00&\1a&H66&\4a&HC0&\fscx120\fscy120\t(0,150,\fscx100\fscy100)}al{\fscx100\fscy100} {\alpha&HFF&}viento
+Dialogue: 0,0:00:35.96,0:00:36.36,Play,,0,0,0,,{\fad(0,140)}{\alpha&H00&\1a&H66&\4a&HC0&}al {\alpha&H00&\1a&H66&\4a&HC0&\fscx120\fscy120\t(0,150,\fscx100\fscy100)}viento{\fscx100\fscy100}
+Dialogue: 0,0:00:36.36,0:00:36.68,Rubik,,0,0,0,,{\alpha&H00&\1a&H66&\4a&HC0&\fscx120\fscy120\t(0,150,\fscx100\fscy100)}CADA{\fscx100\fscy100} {\alpha&HFF&}PASO {\alpha&HFF&}QUE {\alpha&HFF&}DOY
+Dialogue: 0,0:00:36.68,0:00:37.00,Rubik,,0,0,0,,{\alpha&H00&\1a&H66&\4a&HC0&}CADA {\alpha&H00&\1a&H66&\4a&HC0&\fscx120\fscy120\t(0,150,\fscx100\fscy100)}PASO{\fscx100\fscy100} {\alpha&HFF&}QUE {\alpha&HFF&}DOY
+Dialogue: 0,0:00:37.00,0:00:37.16,Rubik,,0,0,0,,{\alpha&H00&\1a&H66&\4a&HC0&}CADA {\alpha&H00&\1a&H66&\4a&HC0&}PASO {\alpha&H00&\1a&H66&\4a&HC0&\fscx120\fscy120\t(0,150,\fscx100\fscy100)}QUE{\fscx100\fscy100} {\alpha&HFF&}DOY
+Dialogue: 0,0:00:37.16,0:00:37.24,Rubik,,0,0,0,,{\fad(0,140)}{\alpha&H00&\1a&H66&\4a&HC0&}CADA {\alpha&H00&\1a&H66&\4a&HC0&}PASO {\alpha&H00&\1a&H66&\4a&HC0&}QUE {\alpha&H00&\1a&H66&\4a&HC0&\fscx120\fscy120\t(0,150,\fscx100\fscy100)}DOY{\fscx100\fscy100}
+Dialogue: 0,0:00:37.24,0:00:37.72,Mont,,0,0,0,,{\alpha&H00&\1a&H66&\4a&HC0&\fscx120\fscy120\t(0,150,\fscx100\fscy100)}VA{\fscx100\fscy100} {\alpha&HFF&}ARMANDO
+Dialogue: 0,0:00:37.72,0:00:38.44,Mont,,0,0,0,,{\fad(0,140)}{\alpha&H00&\1a&H66&\4a&HC0&}VA {\alpha&H00&\1a&H66&\4a&HC0&\fscx120\fscy120\t(0,150,\fscx100\fscy100)}ARMANDO{\fscx100\fscy100}
+Dialogue: 0,0:00:38.44,0:00:38.60,Play,,0,0,0,,{\alpha&H00&\1a&H66&\4a&HC0&\fscx120\fscy120\t(0,150,\fscx100\fscy100)}un{\fscx100\fscy100} {\alpha&HFF&}cuento
+Dialogue: 0,0:00:38.60,0:00:39.08,Play,,0,0,0,,{\fad(0,140)}{\alpha&H00&\1a&H66&\4a&HC0&}un {\alpha&H00&\1a&H66&\4a&HC0&\fscx120\fscy120\t(0,150,\fscx100\fscy100)}cuento{\fscx100\fscy100}
+Dialogue: 0,0:00:39.08,0:00:39.48,Rubik,,0,0,0,,{\alpha&H00&\1a&H66&\4a&HC0&\fscx120\fscy120\t(0,150,\fscx100\fscy100)}HASTA{\fscx100\fscy100} {\alpha&HFF&}MIS {\alpha&HFF&}HAZAÑAS
+Dialogue: 0,0:00:39.48,0:00:39.72,Rubik,,0,0,0,,{\alpha&H00&\1a&H66&\4a&HC0&}HASTA {\alpha&H00&\1a&H66&\4a&HC0&\fscx120\fscy120\t(0,150,\fscx100\fscy100)}MIS{\fscx100\fscy100} {\alpha&HFF&}HAZAÑAS
+Dialogue: 0,0:00:39.72,0:00:40.36,Rubik,,0,0,0,,{\fad(0,140)}{\alpha&H00&\1a&H66&\4a&HC0&}HASTA {\alpha&H00&\1a&H66&\4a&HC0&}MIS {\alpha&H00&\1a&H66&\4a&HC0&\fscx120\fscy120\t(0,150,\fscx100\fscy100)}HAZAÑAS{\fscx100\fscy100}
+Dialogue: 0,0:00:40.36,0:00:40.44,Mont,,0,0,0,,{\alpha&H00&\1a&H66&\4a&HC0&\fscx120\fscy120\t(0,150,\fscx100\fscy100)}SE{\fscx100\fscy100} {\alpha&HFF&}ASOMBRAN
+Dialogue: 0,0:00:40.44,0:00:41.32,Mont,,0,0,0,,{\fad(0,140)}{\alpha&H00&\1a&H66&\4a&HC0&}SE {\alpha&H00&\1a&H66&\4a&HC0&\fscx120\fscy120\t(0,150,\fscx100\fscy100)}ASOMBRAN{\fscx100\fscy100}
+Dialogue: 0,0:00:41.32,0:00:41.56,Play,,0,0,0,,{\alpha&H00&\1a&H66&\4a&HC0&\fscx120\fscy120\t(0,150,\fscx100\fscy100)}La{\fscx100\fscy100} {\alpha&HFF&}historia {\alpha&HFF&}me
+Dialogue: 0,0:00:41.56,0:00:42.04,Play,,0,0,0,,{\alpha&H00&\1a&H66&\4a&HC0&}La {\alpha&H00&\1a&H66&\4a&HC0&\fscx120\fscy120\t(0,150,\fscx100\fscy100)}historia{\fscx100\fscy100} {\alpha&HFF&}me
+Dialogue: 0,0:00:42.04,0:00:42.20,Play,,0,0,0,,{\fad(0,140)}{\alpha&H00&\1a&H66&\4a&HC0&}La {\alpha&H00&\1a&H66&\4a&HC0&}historia {\alpha&H00&\1a&H66&\4a&HC0&\fscx120\fscy120\t(0,150,\fscx100\fscy100)}me{\fscx100\fscy100}
+Dialogue: 0,0:00:42.20,0:00:42.76,Rubik,,0,0,0,,{\alpha&H00&\1a&H66&\4a&HC0&\fscx120\fscy120\t(0,150,\fscx100\fscy100)}PERSIGUE{\fscx100\fscy100} {\alpha&HFF&}PORQUE {\alpha&HFF&}LA
+Dialogue: 0,0:00:42.76,0:00:43.00,Rubik,,0,0,0,,{\alpha&H00&\1a&H66&\4a&HC0&}PERSIGUE {\alpha&H00&\1a&H66&\4a&HC0&\fscx120\fscy120\t(0,150,\fscx100\fscy100)}PORQUE{\fscx100\fscy100} {\alpha&HFF&}LA
+Dialogue: 0,0:00:43.00,0:00:43.16,Rubik,,0,0,0,,{\fad(0,140)}{\alpha&H00&\1a&H66&\4a&HC0&}PERSIGUE {\alpha&H00&\1a&H66&\4a&HC0&}PORQUE {\alpha&H00&\1a&H66&\4a&HC0&\fscx120\fscy120\t(0,150,\fscx100\fscy100)}LA{\fscx100\fscy100}
+Dialogue: 0,0:00:43.16,0:00:43.24,Mont,,0,0,0,,{\alpha&H00&\1a&H66&\4a&HC0&\fscx120\fscy120\t(0,150,\fscx100\fscy100)}CONVERTÍ{\fscx100\fscy100} {\alpha&HFF&}EN {\alpha&HFF&}SOMBRA
+Dialogue: 0,0:00:43.24,0:00:43.45,Mont,,0,0,0,,{\alpha&H00&\1a&H66&\4a&HC0&}CONVERTÍ {\alpha&H00&\1a&H66&\4a&HC0&\fscx120\fscy120\t(0,150,\fscx100\fscy100)}EN{\fscx100\fscy100} {\alpha&HFF&}SOMBRA
+Dialogue: 0,0:00:43.45,0:00:44.31,Mont,,0,0,0,,{\fad(0,140)}{\alpha&H00&\1a&H66&\4a&HC0&}CONVERTÍ {\alpha&H00&\1a&H66&\4a&HC0&}EN {\alpha&H00&\1a&H66&\4a&HC0&\fscx120\fscy120\t(0,150,\fscx100\fscy100)}SOMBRA{\fscx100\fscy100}
+Dialogue: 0,0:00:44.31,0:00:44.74,Play,,0,0,0,,{\alpha&H00&\1a&H66&\4a&HC0&\fscx120\fscy120\t(0,150,\fscx100\fscy100)}los{\fscx100\fscy100} {\alpha&HFF&}deseos {\alpha&HFF&}me
+Dialogue: 0,0:00:44.74,0:00:45.60,Play,,0,0,0,,{\alpha&H00&\1a&H66&\4a&HC0&}los {\alpha&H00&\1a&H66&\4a&HC0&\fscx120\fscy120\t(0,150,\fscx100\fscy100)}deseos{\fscx100\fscy100} {\alpha&HFF&}me
+Dialogue: 0,0:00:45.60,0:00:45.76,Play,,0,0,0,,{\fad(0,140)}{\alpha&H00&\1a&H66&\4a&HC0&}los {\alpha&H00&\1a&H66&\4a&HC0&}deseos {\alpha&H00&\1a&H66&\4a&HC0&\fscx120\fscy120\t(0,150,\fscx100\fscy100)}me{\fscx100\fscy100}
+Dialogue: 0,0:00:45.76,0:00:46.32,Rubik,,0,0,0,,{\alpha&H00&\1a&H66&\4a&HC0&\fscx120\fscy120\t(0,150,\fscx100\fscy100)}VIERON{\fscx100\fscy100} {\alpha&HFF&}NACER
+Dialogue: 0,0:00:46.32,0:00:47.28,Rubik,,0,0,0,,{\fad(0,140)}{\alpha&H00&\1a&H66&\4a&HC0&}VIERON {\alpha&H00&\1a&H66&\4a&HC0&\fscx120\fscy120\t(0,150,\fscx100\fscy100)}NACER{\fscx100\fscy100}
+Dialogue: 0,0:00:47.28,0:00:47.52,Mont,,0,0,0,,{\alpha&H00&\1a&H66&\4a&HC0&\fscx120\fscy120\t(0,150,\fscx100\fscy100)}LOS{\fscx100\fscy100} {\alpha&HFF&}ÁRBOLES {\alpha&HFF&}ME
+Dialogue: 0,0:00:47.52,0:00:48.16,Mont,,0,0,0,,{\alpha&H00&\1a&H66&\4a&HC0&}LOS {\alpha&H00&\1a&H66&\4a&HC0&\fscx120\fscy120\t(0,150,\fscx100\fscy100)}ÁRBOLES{\fscx100\fscy100} {\alpha&HFF&}ME
+Dialogue: 0,0:00:48.16,0:00:48.32,Mont,,0,0,0,,{\fad(0,140)}{\alpha&H00&\1a&H66&\4a&HC0&}LOS {\alpha&H00&\1a&H66&\4a&HC0&}ÁRBOLES {\alpha&H00&\1a&H66&\4a&HC0&\fscx120\fscy120\t(0,150,\fscx100\fscy100)}ME{\fscx100\fscy100}
+Dialogue: 0,0:00:48.32,0:00:48.80,Play,,0,0,0,,{\alpha&H00&\1a&H66&\4a&HC0&\fscx120\fscy120\t(0,150,\fscx100\fscy100)}vieron{\fscx100\fscy100} {\alpha&HFF&}crecer
+Dialogue: 0,0:00:48.80,0:00:49.76,Play,,0,0,0,,{\fad(0,140)}{\alpha&H00&\1a&H66&\4a&HC0&}vieron {\alpha&H00&\1a&H66&\4a&HC0&\fscx120\fscy120\t(0,150,\fscx100\fscy100)}crecer{\fscx100\fscy100}
+Dialogue: 0,0:00:49.76,0:00:50.00,Rubik,,0,0,0,,{\alpha&H00&\1a&H66&\4a&HC0&\fscx120\fscy120\t(0,150,\fscx100\fscy100)}EL{\fscx100\fscy100} {\alpha&HFF&}OCÉANO {\alpha&HFF&}ME
+Dialogue: 0,0:00:50.00,0:00:50.72,Rubik,,0,0,0,,{\alpha&H00&\1a&H66&\4a&HC0&}EL {\alpha&H00&\1a&H66&\4a&HC0&\fscx120\fscy120\t(0,150,\fscx100\fscy100)}OCÉANO{\fscx100\fscy100} {\alpha&HFF&}ME
+Dialogue: 0,0:00:50.72,0:00:50.88,Rubik,,0,0,0,,{\fad(0,140)}{\alpha&H00&\1a&H66&\4a&HC0&}EL {\alpha&H00&\1a&H66&\4a&HC0&}OCÉANO {\alpha&H00&\1a&H66&\4a&HC0&\fscx120\fscy120\t(0,150,\fscx100\fscy100)}ME{\fscx100\fscy100}
+Dialogue: 0,0:00:50.88,0:00:51.28,Mont,,0,0,0,,{\alpha&H00&\1a&H66&\4a&HC0&\fscx120\fscy120\t(0,150,\fscx100\fscy100)}VIO{\fscx100\fscy100} {\alpha&HFF&}NAVEGAR
+Dialogue: 0,0:00:51.28,0:00:52.32,Mont,,0,0,0,,{\fad(0,140)}{\alpha&H00&\1a&H66&\4a&HC0&}VIO {\alpha&H00&\1a&H66&\4a&HC0&\fscx120\fscy120\t(0,150,\fscx100\fscy100)}NAVEGAR{\fscx100\fscy100}
+Dialogue: 0,0:00:52.32,0:00:52.72,Play,,0,0,0,,{\alpha&H00&\1a&H66&\4a&HC0&\fscx120\fscy120\t(0,150,\fscx100\fscy100)}las{\fscx100\fscy100} {\alpha&HFF&}estrellas {\alpha&HFF&}me
+Dialogue: 0,0:00:52.72,0:00:52.80,Play,,0,0,0,,{\alpha&H00&\1a&H66&\4a&HC0&}las {\alpha&H00&\1a&H66&\4a&HC0&\fscx120\fscy120\t(0,150,\fscx100\fscy100)}estrellas{\fscx100\fscy100} {\alpha&HFF&}me
+Dialogue: 0,0:00:52.80,0:00:53.44,Play,,0,0,0,,{\fad(0,140)}{\alpha&H00&\1a&H66&\4a&HC0&}las {\alpha&H00&\1a&H66&\4a&HC0&}estrellas {\alpha&H00&\1a&H66&\4a&HC0&\fscx120\fscy120\t(0,150,\fscx100\fscy100)}me{\fscx100\fscy100}
+Dialogue: 0,0:00:53.44,0:00:54.00,Rubik,,0,0,0,,{\alpha&H00&\1a&H66&\4a&HC0&\fscx120\fscy120\t(0,150,\fscx100\fscy100)}VIERON{\fscx100\fscy100} {\alpha&HFF&}CRUZAR
+Dialogue: 0,0:00:54.00,0:00:54.96,Rubik,,0,0,0,,{\fad(0,140)}{\alpha&H00&\1a&H66&\4a&HC0&}VIERON {\alpha&H00&\1a&H66&\4a&HC0&\fscx120\fscy120\t(0,150,\fscx100\fscy100)}CRUZAR{\fscx100\fscy100}
+Dialogue: 0,0:00:54.96,0:00:55.36,Mont,,0,0,0,,{\alpha&H00&\1a&H66&\4a&HC0&\fscx120\fscy120\t(0,150,\fscx100\fscy100)}LAS{\fscx100\fscy100} {\alpha&HFF&}ESTRELLAS {\alpha&HFF&}ME
+Dialogue: 0,0:00:55.36,0:00:55.44,Mont,,0,0,0,,{\alpha&H00&\1a&H66&\4a&HC0&}LAS {\alpha&H00&\1a&H66&\4a&HC0&\fscx120\fscy120\t(0,150,\fscx100\fscy100)}ESTRELLAS{\fscx100\fscy100} {\alpha&HFF&}ME
+Dialogue: 0,0:00:55.44,0:00:56.00,Mont,,0,0,0,,{\fad(0,140)}{\alpha&H00&\1a&H66&\4a&HC0&}LAS {\alpha&H00&\1a&H66&\4a&HC0&}ESTRELLAS {\alpha&H00&\1a&H66&\4a&HC0&\fscx120\fscy120\t(0,150,\fscx100\fscy100)}ME{\fscx100\fscy100}
+Dialogue: 0,0:00:56.00,0:00:56.56,Play,,0,0,0,,{\alpha&H00&\1a&H66&\4a&HC0&\fscx120\fscy120\t(0,150,\fscx100\fscy100)}vieron{\fscx100\fscy100} {\alpha&HFF&}llegar
+Dialogue: 0,0:00:56.56,0:00:57.60,Play,,0,0,0,,{\fad(0,140)}{\alpha&H00&\1a&H66&\4a&HC0&}vieron {\alpha&H00&\1a&H66&\4a&HC0&\fscx120\fscy120\t(0,150,\fscx100\fscy100)}llegar{\fscx100\fscy100}
+Dialogue: 0,0:00:57.60,0:00:57.92,Rubik,,0,0,0,,{\alpha&H00&\1a&H66&\4a&HC0&\fscx120\fscy120\t(0,150,\fscx100\fscy100)}LAS{\fscx100\fscy100} {\alpha&HFF&}ESTRELLAS {\alpha&HFF&}ME
+Dialogue: 0,0:00:57.92,0:00:58.00,Rubik,,0,0,0,,{\alpha&H00&\1a&H66&\4a&HC0&}LAS {\alpha&H00&\1a&H66&\4a&HC0&\fscx120\fscy120\t(0,150,\fscx100\fscy100)}ESTRELLAS{\fscx100\fscy100} {\alpha&HFF&}ME
+Dialogue: 0,0:00:58.00,0:00:58.12,Rubik,,0,0,0,,{\fad(0,140)}{\alpha&H00&\1a&H66&\4a&HC0&}LAS {\alpha&H00&\1a&H66&\4a&HC0&}ESTRELLAS {\alpha&H00&\1a&H66&\4a&HC0&\fscx120\fscy120\t(0,150,\fscx100\fscy100)}ME{\fscx100\fscy100}
+Dialogue: 0,0:00:58.12,0:00:58.72,Mont,,0,0,0,,{\alpha&H00&\1a&H66&\4a&HC0&\fscx120\fscy120\t(0,150,\fscx100\fscy100)}VIERON{\fscx100\fscy100} {\alpha&HFF&}PERDER
+Dialogue: 0,0:00:58.72,0:00:59.86,Mont,,0,0,0,,{\fad(0,140)}{\alpha&H00&\1a&H66&\4a&HC0&}VIERON {\alpha&H00&\1a&H66&\4a&HC0&\fscx120\fscy120\t(0,150,\fscx100\fscy100)}PERDER{\fscx100\fscy100}
