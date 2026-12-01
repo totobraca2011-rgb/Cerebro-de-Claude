@@ -29,3 +29,6 @@ La canción es en castellano (rap). Se pasó a texto con Whisper small y un mode
 1. Marcas: `masks.py` y `clean.py` (necesitan `pip install opencv-python-headless numpy`).
 2. Letra con tiempos: `huggingface.co` está bloqueado en la nube, así que Whisper de faster-whisper no baja. Se usó **sherpa-onnx** (`pip install sherpa-onnx soundfile`) con modelos bajados de GitHub: `github.com/k2-fsa/sherpa-onnx/releases/download/asr-models/sherpa-onnx-whisper-small.tar.bz2` y `...sherpa-onnx-nemo-fast-conformer-ctc-es-1424.tar.bz2` (este da el segundo de cada palabra). Scripts: `seg.py`, `nemo.py`, `align.py`.
 3. Subtítulos: `subs.py` arma `sub.ass`; FFmpeg lo quema con `ass=sub.ass:fontsdir=...`. Las tipografías salen de `npm pack @fontsource/<nombre>` y se pasan de `.woff` a `.ttf` con fonttools.
+
+## Portada (1 de diciembre 2026)
+`editor-de-ia/borradores/2026-12-01-taekwondo-portada-v1.png` (1080x1920): cuadro de la patada a los 24 s con el título "Mi regreso" en Playfair cursiva, dentro de la zona que se ve en la cuadrícula de Instagram. También se armó una descripción con tres opciones (la que más se recomendó empieza con "Caí con todo el peso…").
