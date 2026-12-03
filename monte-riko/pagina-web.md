@@ -50,6 +50,7 @@ Con el kit de diseño, que está en este Cerebro (ver `diseno/README.md`):
 - Revisado por `auditor-visual` y `auditor-tecnico` (3 vueltas, los dos aprobaron).
 - Cuando haya fotos reales de la caja decorada o de las galletitas, reemplazar la foto de la caja con cuatro alfajores.
 - Datos en `navidad-2026.md`.
+- **3 de diciembre 2026 (pedido de Tomás):** sello naranja con pinchos que dice "Navidad" en la portada, al lado de "Armar mi pedido" (`.sello`, lleva a `#navidad`, también con `data-navidad`), y fondo navideño en la caja: guirnalda de pino con luces que titilan, ramitas bajo el moño, copitos de fondo y estrellitas y destellos detrás de la foto. Los dibujos están en `assets/navidad/` (SVG hechos por código) y se pueden borrar después de la temporada. Lo aprobaron `auditor-visual` y `auditor-tecnico` en 3 vueltas. Referencias de otras marcas: `diseno/ejemplos-navidad/`. Falta que Tomás lo vea y diga "subilo".
 
 ## Carpeta `redes/` (23 de noviembre 2026)
 `pagina-web/redes/` guarda las placas y videos que Metricool tiene que programar, porque necesita cada archivo en un link público (por ejemplo `https://monteriko.com.ar/redes/jue-26-1.jpg`). Ninguna parte de la página la enlaza: no cambia nada a la vista. Se publica con el resto de la página, así que también necesita el "subilo" de Tomás. Los videos van comprimidos (unos 15 MB). Cuando ya salieron, se pueden borrar del repo; el FTP no los borra del servidor.
