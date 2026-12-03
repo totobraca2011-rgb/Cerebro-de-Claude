@@ -19,3 +19,6 @@ Se carga solo con el Cerebro. El detector de impeccable se baja por sesión: `.c
 - Efectos que no se entienden (por ejemplo, el brillo dorado que no se leía como papel).
 - Movimiento constante en las fotos.
 - (Se va completando.)
+
+## Ejemplos guardados
+- `ejemplos-navidad/`: capturas de páginas navideñas de Havanna, Levain, Milk Bar, Ladurée y Hotel Chocolat, con lo que se puede tomar de cada una (3 de diciembre 2026).
