@@ -158,7 +158,7 @@ main { overflow-x: clip; }
 .hero h1 > span { display: block; }
 .hero__lede { font-size: var(--t-m); line-height: 1.45; font-weight: 500; max-width: 34ch; margin-top: 36px; text-wrap: pretty; }
 .hero__actions { display: flex; flex-wrap: wrap; align-items: center; gap: 16px 28px; margin-top: 36px; font-size: var(--t-s); }
-.hero__actions .link { padding: 12px 0; }
+.hero__actions .link { padding: 12px 0; position: relative; z-index: 1; }  /* por encima de las puntas del sello */
 
 @media (max-width: 1024px) {
   .hero { display: flex; flex-direction: column; align-items: stretch; --logo-air: 56px; padding-bottom: 48px; min-height: 0; }
@@ -182,7 +182,7 @@ main { overflow-x: clip; }
 .sin-navidad [data-navidad] { display: none !important; }
 .sprite { position: absolute; width: 0; height: 0; overflow: hidden; }
 /* los íconos de línea: el mismo trazo redondeado de la corona */
-.sprite symbol, .aviso__ico, .check__ico, .sello__ico { fill: none; stroke: currentColor; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
+.sprite symbol, .aviso__ico, .check__ico, .sello__ico { fill: none; stroke: currentColor; stroke-width: var(--ico-sw, 1.8); stroke-linecap: round; stroke-linejoin: round; }
 
 /* aviso de arriba: una franja negra fina, con el moño en dorado. Sin subrayado en reposo */
 .aviso {
@@ -212,7 +212,7 @@ main { overflow-x: clip; }
 @media (prefers-reduced-motion: reduce) { .aviso__flecha { transition: none; } }
 /* sello "Navidad" del hero: un sticker de oferta con borde de pinchos, al lado de "Armar mi pedido".
    La forma va en .sello__forma (recortada con clip-path) para que el anillo de foco del enlace no se
-   recorte: el foco es un círculo alrededor del sello. Texto negro sobre naranja: 6,2:1 */
+   recorte: el foco es un círculo alrededor del sello. Texto negro sobre naranja: 5,5:1 */
 .sello {
   --size: 120px; --rot: -8deg;
   /* las puntas pueden salirse del renglón: así el sello no empuja el WhatsApp hacia abajo */
@@ -227,7 +227,7 @@ main { overflow-x: clip; }
   transition: background-color 200ms ease;
 }
 .sello { isolation: isolate; }
-.sello__ico { width: 24px; height: 24px; }
+.sello__ico { width: 30px; height: 30px; }
 .sello__txt {
   font-family: var(--f-display); font-weight: 400; text-transform: uppercase; font-size: 15px; line-height: 1;
   letter-spacing: -0.03em;
@@ -247,17 +247,18 @@ main { overflow-x: clip; }
   .hero__actions { gap: 14px 16px; }
   .hero__actions .button { width: auto; flex: 1 1 0; min-width: 0; padding-inline: 20px; }
   .hero__actions .link { flex-basis: 100%; }
-  .sello { --size: 108px; margin-block: -20px; }
+  /* abajo pisa menos: el link de WhatsApp queda entero y tocable */
+  .sello { --size: 108px; margin-block: -20px -12px; }
   .sello__txt { font-size: 14px; }
-  .sello__ico { width: 20px; height: 20px; }
+  .sello__ico { width: 26px; height: 26px; }
 }
 /* 320–360: el sello se achica para que "Armar mi pedido" entre en un renglón */
 @media (max-width: 360px) {
   .hero__actions { column-gap: 12px; }
   .hero__actions .button { padding-inline: 14px; white-space: nowrap; }
-  .sello { --size: 86px; margin-block: -14px; }
-  .sello__txt { font-size: 11px; }
-  .sello__ico { width: 16px; height: 16px; }
+  .sello { --size: 90px; margin-block: -16px -10px; }
+  .sello__txt { font-size: 12px; }
+  .sello__ico { width: 20px; height: 20px; --ico-sw: 2.2; }
 }
 
 /* el hero sigue entrando en la primera pantalla aunque arriba esté el aviso */
@@ -274,9 +275,11 @@ html:not(.sin-navidad) .hero { min-height: calc(100svh - 44px); }
   --pad-y: clamp(56px, 5vw, 72px);
   --garland-air: 24px;   /* lo que suma la guirnalda arriba: el título nunca la toca */
   --focus: var(--naranja);
-  /* nieve muy tenue: copitos arena al 17 % y estrellitas doradas al 30 %. Bajo el texto, el
-     peor caso (un copito) deja el arena en más de 6:1 */
-  background: var(--ink) url("navidad/nieve.svg") 0 0 / 280px 280px repeat;
+  /* nieve muy tenue: copitos arena al 13 %, en una baldosa de 560 × 420 sin filas. Bajo el texto,
+     el peor caso (un copito) deja el arena en más de 6:1. Las estrellitas van solo del lado de la
+     foto (.xmas__photo::before), así no se confunden con puntuación */
+  background: var(--ink) url("navidad/nieve.svg") 0 0 / 560px 420px repeat;
+  isolation: isolate;
 }
 /* guirnalda de pino con luces colgada del borde de arriba, por detrás de la cinta.
    Dos capas de brillo (luces-a y luces-b) titilan a destiempo */
@@ -315,6 +318,11 @@ html:not(.sin-navidad) .hero { min-height: calc(100svh - 44px); }
 .xmas__ramitas { position: absolute; left: 50%; top: 0; width: 200px; height: auto; max-width: none; translate: -50% -34%; }
 .xmas__bow { position: absolute; left: 50%; top: 0; width: 120px; height: auto; translate: -50% -46%; }
 .xmas__photo { position: relative; }
+.xmas__photo::before {
+  /* de arriba de la foto hasta su borde de abajo: el epígrafe queda limpio */
+  content: ""; position: absolute; inset: -48px -48px 64px; z-index: -1; pointer-events: none;
+  background: url("navidad/estrellas.svg") 137px 91px / 373px 311px repeat;
+}
 .xmas__frame { display: block; border-radius: 22px; overflow: hidden; background: var(--oro); }
 .xmas__frame img { width: 100%; aspect-ratio: 3 / 4; object-fit: cover; }
 .xmas__photo figcaption { margin-top: 14px; font-size: var(--t-xs); font-weight: 600; max-width: 40ch; }
@@ -339,6 +347,8 @@ html:not(.sin-navidad) .hero { min-height: calc(100svh - 44px); }
   .xmas__ramitas { top: 50%; width: 176px; translate: -50% -38%; }
   /* el sticker de la fecha va arriba a la derecha: los destellos se pasan a la izquierda y abajo */
   .xmas__destello--1 { right: auto; left: -16px; }
+  /* las estrellitas no se salen del panel: el margen lateral es de 20px en celular */
+  .xmas__photo::before { inset: -40px -16px 96px; }
   .xmas__destello--2 { right: auto; left: -30px; }
   .xmas__destello--3 { left: auto; right: -24px; bottom: 26%; width: 16px; }
   .xmas__photo { max-width: 420px; }
