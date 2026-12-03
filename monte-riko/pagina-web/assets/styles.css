@@ -320,7 +320,7 @@ html:not(.sin-navidad) .hero { min-height: calc(100svh - 44px); }
 .xmas__photo { position: relative; }
 .xmas__photo::before {
   /* de arriba de la foto hasta su borde de abajo: el epígrafe queda limpio */
-  content: ""; position: absolute; inset: -48px -48px 64px; z-index: -1; pointer-events: none;
+  content: ""; position: absolute; inset: -48px clamp(-48px, calc(16px - 4.5vw), -12px) 64px; z-index: -1; pointer-events: none;
   background: url("navidad/estrellas.svg") 137px 91px / 373px 311px repeat;
 }
 .xmas__frame { display: block; border-radius: 22px; overflow: hidden; background: var(--oro); }
@@ -334,6 +334,7 @@ html:not(.sin-navidad) .hero { min-height: calc(100svh - 44px); }
 .xmas__destello--3 { width: 18px; bottom: 34%; left: -36px; }
 /* 860–1024: dos columnas como en escritorio, un poco más apretadas */
 @media (min-width: 860px) and (max-width: 1024px) {
+  .xmas__photo::before { right: -16px; }
   .xmas__panel { grid-template-columns: minmax(0, 6fr) 16px minmax(0, 5fr); padding-inline: 32px; }
   .xmas .h2 { font-size: clamp(30px, 4.6vw, 44px); }
   .xmas__prices { gap: 12px 32px; }
