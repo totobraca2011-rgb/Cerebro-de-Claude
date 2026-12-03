@@ -182,7 +182,7 @@ main { overflow-x: clip; }
 .sin-navidad [data-navidad] { display: none !important; }
 .sprite { position: absolute; width: 0; height: 0; overflow: hidden; }
 /* los íconos de línea: el mismo trazo redondeado de la corona */
-.sprite symbol, .aviso__ico, .check__ico { fill: none; stroke: currentColor; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
+.sprite symbol, .aviso__ico, .check__ico, .sello__ico { fill: none; stroke: currentColor; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
 
 /* aviso de arriba: una franja negra fina, con el moño en dorado. Sin subrayado en reposo */
 .aviso {
@@ -210,6 +210,56 @@ main { overflow-x: clip; }
   .aviso:hover .aviso__flecha { transform: translateX(3px); }
 }
 @media (prefers-reduced-motion: reduce) { .aviso__flecha { transition: none; } }
+/* sello "Navidad" del hero: un sticker de oferta con borde de pinchos, al lado de "Armar mi pedido".
+   La forma va en .sello__forma (recortada con clip-path) para que el anillo de foco del enlace no se
+   recorte: el foco es un círculo alrededor del sello. Texto negro sobre naranja: 6,2:1 */
+.sello {
+  --size: 120px; --rot: -8deg;
+  /* las puntas pueden salirse del renglón: así el sello no empuja el WhatsApp hacia abajo */
+  margin-block: -16px;
+  position: relative; flex: none; display: grid; place-items: center; align-content: center; gap: 2px;
+  width: var(--size); height: var(--size); border-radius: 50%;
+  color: var(--ink); text-decoration: none; transform: rotate(var(--rot));
+}
+.sello__forma {
+  position: absolute; inset: 0; z-index: -1; background: var(--naranja);
+  clip-path: polygon(50% 0%, 57.3% 8.6%, 67.1% 3%, 71% 13.6%, 82.1% 11.7%, 82.2% 23%, 93.3% 25%, 89.5% 35.6%, 99.2% 41.3%, 92% 50%, 99.2% 58.7%, 89.5% 64.4%, 93.3% 75%, 82.2% 77%, 82.1% 88.3%, 71% 86.4%, 67.1% 97%, 57.3% 91.4%, 50% 100%, 42.7% 91.4%, 32.9% 97%, 29% 86.4%, 17.9% 88.3%, 17.8% 77%, 6.7% 75%, 10.5% 64.4%, 0.8% 58.7%, 8% 50%, 0.8% 41.3%, 10.5% 35.6%, 6.7% 25%, 17.8% 23%, 17.9% 11.7%, 29% 13.6%, 32.9% 3%, 42.7% 8.6%);
+  transition: background-color 200ms ease;
+}
+.sello { isolation: isolate; }
+.sello__ico { width: 24px; height: 24px; }
+.sello__txt {
+  font-family: var(--f-display); font-weight: 400; text-transform: uppercase; font-size: 15px; line-height: 1;
+  letter-spacing: -0.03em;
+}
+.sello:focus-visible { outline: 3px solid var(--ink); outline-offset: 4px; border-radius: 50%; }
+@media (hover: hover) and (pointer: fine) { .sello:hover .sello__forma { background: #FF8A3D; } }
+@media (prefers-reduced-motion: no-preference) {
+  .sello { transition: transform 320ms var(--ease-out); }
+  /* gira apenas, como un sticker que se despega con el dedo */
+  @media (hover: hover) and (pointer: fine) { .sello:hover { transform: rotate(6deg) scale(1.04); } }
+  .sello:active { transform: rotate(0deg) scale(.96); transition-duration: 120ms; }
+}
+@media (max-width: 1024px) { .sello { --size: 112px; } }
+/* en celular el botón comparte renglón con el sello y el WhatsApp baja entero; sin el sello
+   (después del 17/12) el botón vuelve a ocupar todo el ancho solo */
+@media (max-width: 760px) {
+  .hero__actions { gap: 14px 16px; }
+  .hero__actions .button { width: auto; flex: 1 1 0; min-width: 0; padding-inline: 20px; }
+  .hero__actions .link { flex-basis: 100%; }
+  .sello { --size: 108px; margin-block: -20px; }
+  .sello__txt { font-size: 14px; }
+  .sello__ico { width: 20px; height: 20px; }
+}
+/* 320–360: el sello se achica para que "Armar mi pedido" entre en un renglón */
+@media (max-width: 360px) {
+  .hero__actions { column-gap: 12px; }
+  .hero__actions .button { padding-inline: 14px; white-space: nowrap; }
+  .sello { --size: 86px; margin-block: -14px; }
+  .sello__txt { font-size: 11px; }
+  .sello__ico { width: 16px; height: 16px; }
+}
+
 /* el hero sigue entrando en la primera pantalla aunque arriba esté el aviso */
 html:not(.sin-navidad) .hero { min-height: calc(100svh - 44px); }
 @media (max-width: 1024px) { html:not(.sin-navidad) .hero { min-height: 0; } }
@@ -220,10 +270,26 @@ html:not(.sin-navidad) .hero { min-height: calc(100svh - 44px); }
 .xmas__panel {
   position: relative; background: var(--ink); color: var(--arena); border-radius: var(--r);
   display: grid; grid-template-columns: minmax(0, 7fr) 18px minmax(0, 5fr); column-gap: clamp(32px, 5vw, 80px);
-  padding: clamp(56px, 5vw, 72px) clamp(28px, 4.5vw, 64px); align-items: center;
+  padding: calc(var(--pad-y) + var(--garland-air)) clamp(28px, 4.5vw, 64px) var(--pad-y); align-items: center;
   --pad-y: clamp(56px, 5vw, 72px);
+  --garland-air: 24px;   /* lo que suma la guirnalda arriba: el título nunca la toca */
   --focus: var(--naranja);
+  /* nieve muy tenue: copitos arena al 17 % y estrellitas doradas al 30 %. Bajo el texto, el
+     peor caso (un copito) deja el arena en más de 6:1 */
+  background: var(--ink) url("navidad/nieve.svg") 0 0 / 280px 280px repeat;
 }
+/* guirnalda de pino con luces colgada del borde de arriba, por detrás de la cinta.
+   Dos capas de brillo (luces-a y luces-b) titilan a destiempo */
+.xmas__luces {
+  position: absolute; inset: 0 0 auto 0; z-index: 0; height: 64px; pointer-events: none;
+  border-radius: var(--r) var(--r) 0 0; overflow: hidden;
+  background: url("navidad/guirnalda.svg") 0 0 / 180px 64px repeat-x;
+}
+.xmas__luces::before, .xmas__luces::after {
+  content: ""; position: absolute; inset: 0; background: url("navidad/luces-a.svg") 0 0 / 180px 64px repeat-x;
+}
+.xmas__luces::after { background-image: url("navidad/luces-b.svg"); }
+.xmas__text { position: relative; z-index: 1; }
 .xmas__text { display: grid; justify-items: start; }
 .xmas .h2 { font-size: var(--t-xl); color: var(--arena); }
 .xmas__lede { font-size: var(--t-m); line-height: 1.4; margin-top: 20px; max-width: 30ch; text-wrap: pretty; }
@@ -244,13 +310,20 @@ html:not(.sin-navidad) .hero { min-height: calc(100svh - 44px); }
 /* la frase de la marca; la fecha ya la dice el sticker y el aviso */
 .xmas__phrase { margin-top: 28px; font-size: var(--t-m); font-weight: 800; line-height: 1.25; color: var(--arena); }
 .xmas__text .button { margin-top: 24px; text-align: center; }
-.xmas__ribbon { position: relative; align-self: stretch; margin-block: calc(-1 * var(--pad-y)); background: var(--oro); }
+.xmas__ribbon { position: relative; z-index: 1; align-self: stretch; margin-block: calc(-1 * (var(--pad-y) + var(--garland-air))) calc(-1 * var(--pad-y)); background: var(--oro); }
+/* ramitas de pino con bayas naranja y doradas, metidas debajo del moño */
+.xmas__ramitas { position: absolute; left: 50%; top: 0; width: 200px; height: auto; max-width: none; translate: -50% -34%; }
 .xmas__bow { position: absolute; left: 50%; top: 0; width: 120px; height: auto; translate: -50% -46%; }
 .xmas__photo { position: relative; }
 .xmas__frame { display: block; border-radius: 22px; overflow: hidden; background: var(--oro); }
 .xmas__frame img { width: 100%; aspect-ratio: 3 / 4; object-fit: cover; }
 .xmas__photo figcaption { margin-top: 14px; font-size: var(--t-xs); font-weight: 600; max-width: 40ch; }
 .sticker--xmas { --rot: -8deg; width: 116px; top: -26px; left: -30px; font-size: 16px; padding: 10px; transform: rotate(var(--rot)); }
+/* destellos dorados alrededor de la foto, siempre afuera del marco */
+.xmas__destello { position: absolute; z-index: 1; aspect-ratio: 1; background: url("navidad/destello.svg") center / contain no-repeat; pointer-events: none; }
+.xmas__destello--1 { width: 30px; top: -16px; right: -16px; }
+.xmas__destello--2 { width: 14px; top: 26px; right: -34px; }
+.xmas__destello--3 { width: 18px; bottom: 34%; left: -36px; }
 /* 860–1024: dos columnas como en escritorio, un poco más apretadas */
 @media (min-width: 860px) and (max-width: 1024px) {
   .xmas__panel { grid-template-columns: minmax(0, 6fr) 16px minmax(0, 5fr); padding-inline: 32px; }
@@ -260,15 +333,24 @@ html:not(.sin-navidad) .hero { min-height: calc(100svh - 44px); }
 }
 /* debajo de 860: una columna, la cinta cruza a lo ancho y la foto se recorta en 4:3 */
 @media (max-width: 859px) {
-  .xmas__panel { grid-template-columns: minmax(0, 1fr); grid-template-rows: auto 16px auto; row-gap: 56px; --pad-x: clamp(24px, 4vw, 48px); padding: 56px var(--pad-x) 40px; }
+  .xmas__panel { grid-template-columns: minmax(0, 1fr); grid-template-rows: auto 16px auto; row-gap: 56px; --pad-x: clamp(24px, 4vw, 48px); padding: 80px var(--pad-x) 40px; }
   .xmas__ribbon { margin-block: 0; margin-inline: calc(-1 * var(--pad-x)); }
   .xmas__bow { top: 50%; width: 104px; translate: -50% -50%; }
+  .xmas__ramitas { top: 50%; width: 176px; translate: -50% -38%; }
+  /* el sticker de la fecha va arriba a la derecha: los destellos se pasan a la izquierda y abajo */
+  .xmas__destello--1 { right: auto; left: -16px; }
+  .xmas__destello--2 { right: auto; left: -30px; }
+  .xmas__destello--3 { left: auto; right: -24px; bottom: 26%; width: 16px; }
   .xmas__photo { max-width: 420px; }
   .xmas__frame img { aspect-ratio: 4 / 3; object-position: 50% 60%; }
   .sticker--xmas { width: 108px; font-size: 14px; top: -22px; left: auto; right: -12px; --rot: 8deg; }
 }
 @media (max-width: 760px) {
-  .xmas__panel { --pad-x: 20px; padding-top: 44px; row-gap: 48px; }
+  .xmas__panel { --pad-x: 20px; padding-top: 80px; row-gap: 48px; }
+  .xmas__luces { height: 54px; background-size: 152px 54px; }
+  .xmas__luces::before, .xmas__luces::after { background-size: 152px 54px; }
+  .xmas__destello--1 { width: 24px; top: -12px; left: auto; right: -8px; }
+  .xmas__destello--2, .xmas__destello--3 { display: none; }
   .xmas .h2 { font-size: clamp(28px, 8.4vw, 40px); }
   .xmas__lede { font-size: var(--t-s); margin-top: 14px; }
   .xmas__list { margin-top: 24px; gap: 14px; }
@@ -818,6 +900,14 @@ html:not(.js) .fab--top { display: none; }
   .js .xmas__panel:not(.is-open) .xmas__ribbon { transform: scaleY(0); }
   .js .xmas__panel:not(.is-open) .xmas__bow { opacity: 0; }
   .js .xmas__panel.is-open .xmas__bow { animation: tie 620ms var(--ease-out) 700ms both; }
+  .js .xmas__panel:not(.is-open) .xmas__ramitas { opacity: 0; }
+  .js .xmas__panel.is-open .xmas__ramitas { animation: sprig 700ms var(--ease-out) 620ms both; }
+  /* las luces titilan despacio, a destiempo; los destellos laten apenas */
+  .js .xmas__panel.is-open .xmas__luces::before { animation: twinkle 3.2s ease-in-out infinite alternate; }
+  .js .xmas__panel.is-open .xmas__luces::after { animation: twinkle 3.2s ease-in-out -1.6s infinite alternate; }
+  .js .xmas__panel.is-open .xmas__destello { animation: glint 4.2s ease-in-out infinite; }
+  .js .xmas__panel.is-open .xmas__destello--2 { animation-delay: -1.4s; }
+  .js .xmas__panel.is-open .xmas__destello--3 { animation-delay: -2.8s; }
   .js .xmas__photo:not(.is-in) > .sticker { opacity: 0; }
   .js .xmas__photo.is-in > .sticker { animation: stick 620ms var(--ease-out) 450ms both; }
 
@@ -840,6 +930,9 @@ html:not(.js) .fab--top { display: none; }
   55% { opacity: 1; transform: scale(1.08) rotate(4deg); }
   100% { opacity: 1; transform: none; }
 }
+@keyframes sprig { from { opacity: 0; transform: scale(.7); } to { opacity: 1; transform: none; } }
+@keyframes twinkle { from { opacity: 1; } to { opacity: .25; } }
+@keyframes glint { 0%, 100% { opacity: 1; transform: scale(1); } 50% { opacity: .45; transform: scale(.7) rotate(20deg); } }
 @keyframes dotIn { from { opacity: 0; transform: scale(.3); } to { opacity: 1; transform: none; } }
 @media screen and (max-width: 1024px) and (prefers-reduced-motion: no-preference) {
   @keyframes discIn { from { transform: scale(.9); } to { transform: none; } }

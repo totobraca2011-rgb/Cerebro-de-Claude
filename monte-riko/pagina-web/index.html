@@ -25,8 +25,8 @@
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&family=Rubik+Mono+One&display=swap">
 <link rel="stylesheet" href="assets/styles.css">
 <script>
-  /* Temporada de Navidad 2026. Todo lo que lleva data-navidad (el aviso de arriba, la sección
-     #navidad y la opción del armador) se esconde solo desde esta fecha, hora de Argentina (UTC-3).
+  /* Temporada de Navidad 2026. Todo lo que lleva data-navidad (el aviso de arriba, el sello "Navidad"
+     del hero, la sección #navidad y la opción del armador) se esconde solo desde esta fecha, hora de Argentina (UTC-3).
      Corre antes de pintar, así nada aparece y desaparece. Sin JS queda visible. */
   (function () {
     var FIN_NAVIDAD = '2026-12-18T00:00:00-03:00';
@@ -68,6 +68,7 @@
     <p class="hero__lede">Alfajores artesanales hechos en una casa de Mar del Plata, por una sola persona.</p>
     <div class="hero__actions">
       <a class="button button--ink" href="#pedido">Armar mi pedido</a>
+      <a class="sello" href="#navidad" data-navidad><span class="sello__forma" aria-hidden="true"></span><svg class="sello__ico" width="22" height="22" aria-hidden="true" focusable="false"><use href="#i-mono"/></svg><span class="sello__txt">Navidad</span></a>
       <a class="link link--strong" href="https://wa.me/5492236188694?text=%C2%A1Hola%20Monte%20Riko!%20Quiero%20hacer%20un%20pedido." target="_blank" rel="noopener">o escribí directo por WhatsApp<span class="sr-only"> (abre en otra pestaña)</span></a>
     </div>
   </div>
@@ -75,6 +76,8 @@
 
 <section class="xmas" id="navidad" aria-labelledby="xmas-title" data-navidad>
   <div class="xmas__panel">
+    <!-- fondo de fiesta: guirnalda de pino con luces arriba y nieve muy tenue (todo dibujado, decorativo) -->
+    <div class="xmas__luces" aria-hidden="true"></div>
     <div class="xmas__text">
       <h2 id="xmas-title" class="h2" data-reveal>Caja navideña<span class="p">.</span></h2>
       <p class="xmas__lede" data-reveal>La misma caja de 6 o de 12 alfajores, armada para regalar.</p>
@@ -93,6 +96,7 @@
       <a class="button button--accent button--big" href="#pedido" data-navidad-cta data-reveal>Armar mi caja navideña</a>
     </div>
     <div class="xmas__ribbon" aria-hidden="true">
+      <img class="xmas__ramitas" src="assets/navidad/ramitas.svg" width="200" height="100" alt="" decoding="async">
       <svg class="xmas__bow" viewBox="0 0 120 84" width="120" height="84" focusable="false">
         <g fill="#D2B480" stroke="#222221" stroke-width="3" stroke-linejoin="round">
           <path d="M55 44 40 79l9-3 4 7 8-36Z"/>
@@ -106,6 +110,9 @@
     </div>
     <figure class="xmas__photo" data-reveal>
       <span class="xmas__frame"><picture><source type="image/avif" srcset="assets/img/caja-cuatro-alfajores-480.avif 480w, assets/img/caja-cuatro-alfajores-800.avif 800w, assets/img/caja-cuatro-alfajores-1200.avif 1200w" sizes="(max-width: 859px) min(420px, calc(100vw - 80px)), 34vw"><source type="image/webp" srcset="assets/img/caja-cuatro-alfajores-480.webp 480w, assets/img/caja-cuatro-alfajores-800.webp 800w, assets/img/caja-cuatro-alfajores-1200.webp 1200w" sizes="(max-width: 859px) min(420px, calc(100vw - 80px)), 34vw"><img src="assets/img/caja-cuatro-alfajores-800.jpg" srcset="assets/img/caja-cuatro-alfajores-480.jpg 480w, assets/img/caja-cuatro-alfajores-800.jpg 800w, assets/img/caja-cuatro-alfajores-1200.jpg 1200w" sizes="(max-width: 859px) min(420px, calc(100vw - 80px)), 34vw" width="1530" height="2040" alt="Caja abierta con cuatro alfajores Monte Riko envueltos en papel dorado, cada uno con su sticker negro" loading="lazy" decoding="async"></picture></span>
+      <span class="xmas__destello xmas__destello--1" aria-hidden="true"></span>
+      <span class="xmas__destello xmas__destello--2" aria-hidden="true"></span>
+      <span class="xmas__destello xmas__destello--3" aria-hidden="true"></span>
       <p class="sticker sticker--xmas" aria-hidden="true"><span>Hasta <span class="nw">el 17<span class="p">/</span>12</span></span></p>
       <figcaption>La caja de siempre, con tus alfajores en papel dorado. La navideña suma la cinta y las galletitas.</figcaption>
     </figure>
