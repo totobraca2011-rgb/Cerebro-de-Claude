@@ -29,7 +29,7 @@
      del hero, la sección #navidad y la opción del armador) se esconde solo desde esta fecha, hora de Argentina (UTC-3).
      Corre antes de pintar, así nada aparece y desaparece. Sin JS queda visible. */
   (function () {
-    var FIN_NAVIDAD = '2026-12-18T00:00:00-03:00';
+    var FIN_NAVIDAD = '2026-12-20T00:00:00-03:00';
     var html = document.documentElement;
     html.dataset.finNavidad = FIN_NAVIDAD;   /* main.js la lee de acá: la fecha se escribe una sola vez */
     if (Date.now() >= Date.parse(FIN_NAVIDAD)) html.classList.add('sin-navidad');
@@ -44,7 +44,7 @@
   <symbol id="i-mono" viewBox="0 0 24 24"><path d="M12 11.5C9.6 7 4 5.6 4 9.2s5.6 3.6 8 2.3Zm0 0c2.4-4.5 8-5.9 8-2.3s-5.6 3.6-8 2.3ZM11 12.6 8 20m5-7.4 3 7.4"/><circle cx="12" cy="11.8" r="1.6"/></symbol>
 </svg>
 
-<aside class="aviso-temporada" aria-label="Aviso de temporada" data-navidad><a class="aviso" href="#navidad"><svg class="aviso__ico" width="22" height="22" aria-hidden="true" focusable="false"><use href="#i-mono"/></svg><span><strong>Caja navideña</strong><span class="aviso__largo">: pedila hasta el 17 de diciembre</span><span class="aviso__medio">: pedila hasta <span class="nw">el 17/12</span></span><span class="aviso__corto"> hasta <span class="nw">el 17/12</span></span></span><span class="aviso__flecha" aria-hidden="true">→</span></a></aside>
+<aside class="aviso-temporada" aria-label="Aviso de temporada" data-navidad><a class="aviso" href="#navidad"><svg class="aviso__ico" width="22" height="22" aria-hidden="true" focusable="false"><use href="#i-mono"/></svg><span><strong>Caja navideña</strong><span class="aviso__largo">: pedila hasta el 19 de diciembre</span><span class="aviso__medio">: pedila hasta <span class="nw">el 19/12</span></span><span class="aviso__corto"> hasta <span class="nw">el 19/12</span></span></span><span class="aviso__flecha" aria-hidden="true">→</span></a></aside>
 
 <header class="bar">
   <a class="bar__logo" href="#contenido" aria-label="Monte Riko, inicio"><img src="assets/logo/monteriko-color.svg" width="333" height="135" alt="Monte Riko"></a>
@@ -97,15 +97,15 @@
       <p class="xmas__lede" data-reveal>Una caja para esa persona que querés sorprender. De 6 o de 12 alfajores, lista para dar.</p>
       <ul class="xmas__list" role="list">
         <li data-reveal><p><strong>Tus alfajores</strong>, surtidos como quieras, cada uno en su papel dorado.</p></li>
-        <li data-reveal><p><strong>Cinta dorada</strong> alrededor de la caja.</p></li>
-        <li data-reveal><p><strong>Galletitas navideñas de regalo</strong> adentro, con forma de arbolito, de media navideña y otras.</p></li>
+        <li data-reveal><p><strong>Cinta dorada</strong></p></li>
+        <li data-reveal><p><strong>Galletitas navideñas de regalo</strong></p></li>
       </ul>
       <dl class="xmas__prices" data-reveal>
         <div><dt>Media docena</dt><dd>$16<span class="p">.</span>500</dd></div>
         <div><dt>Docena</dt><dd>$31<span class="p">.</span>900</dd></div>
       </dl>
-      <p class="xmas__note" data-reveal><span class="xmas__note--largo">Mismo precio que la caja de siempre. Viaja a todo el país y dentro de Mar del Plata; el envío se arregla por WhatsApp.</span><span class="xmas__note--corto">Mismo precio. Llega a todo el país y a cualquier punto de Mar del Plata.</span></p>
-      <p class="sr-only">Se puede pedir hasta el 17 de diciembre.</p>
+      <p class="xmas__note" data-reveal><span class="xmas__mismo">Mismo precio que la caja de siempre</span><span class="xmas__note--largo">Viaja a todo el país y dentro de Mar del Plata; el envío se arregla por WhatsApp.</span><span class="xmas__note--corto">Llega a todo el país y a cualquier punto de Mar del Plata.</span></p>
+      <p class="sr-only">Se puede pedir hasta el 19 de diciembre.</p>
       <p class="xmas__phrase" data-reveal>Ayer no había, mañana no habrá.</p>
       <a class="button button--accent button--big" href="#pedido" data-navidad-cta data-reveal>Armar mi caja navideña</a>
     </div>
@@ -127,8 +127,8 @@
       <span class="xmas__destello xmas__destello--1" aria-hidden="true"></span>
       <span class="xmas__destello xmas__destello--2" aria-hidden="true"></span>
       <span class="xmas__destello xmas__destello--3" aria-hidden="true"></span>
-      <p class="sticker sticker--xmas" aria-hidden="true"><span>Hasta <span class="nw">el 17<span class="p">/</span>12</span></span></p>
-      <figcaption>La caja de siempre, con tus alfajores en papel dorado. La navideña suma la cinta y las galletitas.</figcaption>
+      <p class="sticker sticker--xmas" aria-hidden="true"><span>Hasta <span class="nw">el 19<span class="p">/</span>12</span></span></p>
+      <figcaption>Con un toque navideño especial.</figcaption>
     </figure>
   </div>
 </section>
@@ -235,7 +235,7 @@
             <span class="check__text"><strong>Caja navideña</strong> (cinta dorada y galletitas de regalo)</span>
             <svg class="check__ico" width="28" height="28" aria-hidden="true" focusable="false"><use href="#i-mono"/></svg>
           </label>
-          <p class="builder__hint" id="navidad-hint">Mismo precio. Se puede pedir hasta el 17 de diciembre.</p>
+          <p class="builder__hint" id="navidad-hint">Mismo precio. Se puede pedir hasta el 19 de diciembre.</p>
           <p class="sr-only" id="navidad-status" aria-live="polite"></p>
         </div>
 

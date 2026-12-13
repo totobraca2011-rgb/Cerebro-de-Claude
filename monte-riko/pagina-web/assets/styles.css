@@ -280,8 +280,9 @@ html:not(.sin-navidad) .hero { min-height: calc(100svh - 44px); }
 }
 .xmas__note { margin-top: 18px; font-size: var(--t-xs); font-weight: 600; max-width: 46ch; }
 .xmas__note--corto { display: none; }
+.xmas__mismo { display: block; width: fit-content; margin-bottom: 12px; padding: 8px 18px; border: 2px solid var(--oro); border-radius: 999px; color: var(--oro); font-size: var(--t-s); font-weight: 800; }
 /* la frase de la marca; la fecha ya la dice el sticker y el aviso */
-.xmas__phrase { margin-top: 28px; font-size: var(--t-m); font-weight: 800; line-height: 1.25; color: var(--arena); }
+.xmas__phrase { margin-top: 28px; font-size: clamp(23px, 2.1vw, 30px); font-weight: 800; line-height: 1.25; color: var(--naranja); }
 .xmas__text .button { margin-top: 24px; text-align: center; }
 .xmas__ribbon { position: relative; z-index: 1; align-self: stretch; margin-block: calc(-1 * (var(--pad-y) + var(--garland-air))) calc(-1 * var(--pad-y)); background: var(--oro); }
 /* ramitas de pino con bayas naranja y doradas, metidas debajo del moño */
