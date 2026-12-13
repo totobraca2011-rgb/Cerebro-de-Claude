@@ -210,56 +210,26 @@ main { overflow-x: clip; }
   .aviso:hover .aviso__flecha { transform: translateX(3px); }
 }
 @media (prefers-reduced-motion: reduce) { .aviso__flecha { transition: none; } }
-/* sello "Navidad" del hero: un sticker de oferta con borde de pinchos, al lado de "Armar mi pedido".
-   La forma va en .sello__forma (recortada con clip-path) para que el anillo de foco del enlace no se
-   recorte: el foco es un círculo alrededor del sello. Texto negro sobre naranja: 5,5:1 */
-.sello {
-  --size: 120px; --rot: -8deg;
-  /* las puntas pueden salirse del renglón: así el sello no empuja el WhatsApp hacia abajo */
-  margin-block: -16px;
-  position: relative; flex: none; display: grid; place-items: center; align-content: center; gap: 2px;
-  width: var(--size); height: var(--size); border-radius: 50%;
-  color: var(--ink); text-decoration: none; transform: rotate(var(--rot));
+/* portada de fiestas: el mismo panel de la sección de Navidad (negro, nieve, guirnalda, cinta dorada
+   y moño). Todo cuelga de html:not(.sin-navidad), así el 18/12 vuelve sola la portada de siempre */
+.hero__luces, .hero__cinta { display: none; }
+html:not(.sin-navidad) .hero {
+  color: var(--arena); --focus: var(--naranja); isolation: isolate;
+  background: var(--ink) url("navidad/nieve.svg") 0 0 / 560px 420px repeat;
+  padding-top: calc(56px + var(--logo-w) * .405 + var(--logo-air)); padding-bottom: 128px;
 }
-.sello__forma {
-  position: absolute; inset: 0; z-index: -1; background: var(--naranja);
-  clip-path: polygon(50% 0%, 57.3% 8.6%, 67.1% 3%, 71% 13.6%, 82.1% 11.7%, 82.2% 23%, 93.3% 25%, 89.5% 35.6%, 99.2% 41.3%, 92% 50%, 99.2% 58.7%, 89.5% 64.4%, 93.3% 75%, 82.2% 77%, 82.1% 88.3%, 71% 86.4%, 67.1% 97%, 57.3% 91.4%, 50% 100%, 42.7% 91.4%, 32.9% 97%, 29% 86.4%, 17.9% 88.3%, 17.8% 77%, 6.7% 75%, 10.5% 64.4%, 0.8% 58.7%, 8% 50%, 0.8% 41.3%, 10.5% 35.6%, 6.7% 25%, 17.8% 23%, 17.9% 11.7%, 29% 13.6%, 32.9% 3%, 42.7% 8.6%);
-  transition: background-color 200ms ease;
-}
-.sello { isolation: isolate; }
-.sello__ico { width: 30px; height: 30px; }
-.sello__txt {
-  font-family: var(--f-display); font-weight: 400; text-transform: uppercase; font-size: 15px; line-height: 1;
-  letter-spacing: -0.03em;
-}
-.sello:focus-visible { outline: 3px solid var(--ink); outline-offset: 4px; border-radius: 50%; }
-@media (hover: hover) and (pointer: fine) { .sello:hover .sello__forma { background: #FF8A3D; } }
-@media (prefers-reduced-motion: no-preference) {
-  .sello { transition: transform 320ms var(--ease-out); }
-  /* gira apenas, como un sticker que se despega con el dedo */
-  @media (hover: hover) and (pointer: fine) { .sello:hover { transform: rotate(6deg) scale(1.04); } }
-  .sello:active { transform: rotate(0deg) scale(.96); transition-duration: 120ms; }
-}
-@media (max-width: 1024px) { .sello { --size: 112px; } }
-/* en celular el botón comparte renglón con el sello y el WhatsApp baja entero; sin el sello
-   (después del 17/12) el botón vuelve a ocupar todo el ancho solo */
-@media (max-width: 760px) {
-  .hero__actions { gap: 14px 16px; }
-  .hero__actions .button { width: auto; flex: 1 1 0; min-width: 0; padding-inline: 20px; }
-  .hero__actions .link { flex-basis: 100%; }
-  /* abajo pisa menos: el link de WhatsApp queda entero y tocable */
-  .sello { --size: 108px; margin-block: -20px -12px; }
-  .sello__txt { font-size: 14px; }
-  .sello__ico { width: 26px; height: 26px; }
-}
-/* 320–360: el sello se achica para que "Armar mi pedido" entre en un renglón */
-@media (max-width: 360px) {
-  .hero__actions { column-gap: 12px; }
-  .hero__actions .button { padding-inline: 14px; white-space: nowrap; }
-  .sello { --size: 90px; margin-block: -16px -10px; }
-  .sello__txt { font-size: 12px; }
-  .sello__ico { width: 20px; height: 20px; --ico-sw: 2.2; }
-}
+html:not(.sin-navidad) .hero__luces { display: block; border-radius: 0; }
+html:not(.sin-navidad) .hero__cinta { display: block; position: absolute; inset: auto 0 56px 0; height: 16px; background: var(--oro); z-index: 2; }
+html:not(.sin-navidad) .hero__disc { background: url("navidad/estrellas.svg") center / 373px 311px repeat; }
+html:not(.sin-navidad) .hero__photo { border: 10px solid var(--oro); }
+@media (min-width: 1025px) { html:not(.sin-navidad) .hero__photo { width: min(66vh, 46vw); top: 56%; } }
+html:not(.sin-navidad) .bar { padding-top: 56px; --focus: var(--naranja); }
+html:not(.sin-navidad) .bar__nav { color: var(--arena); }
+html:not(.sin-navidad) .bar__nav .button--ink,
+html:not(.sin-navidad) .hero .button--ink { background: var(--naranja); color: var(--ink); }
+.sello__ico { width: 24px; height: 24px; }
+.button--oro { background: var(--oro); color: var(--ink); }
+@media (hover: hover) and (pointer: fine) { .button--oro:hover { background: #E3C99A; } }
 
 /* el hero sigue entrando en la primera pantalla aunque arriba esté el aviso */
 html:not(.sin-navidad) .hero { min-height: calc(100svh - 44px); }
