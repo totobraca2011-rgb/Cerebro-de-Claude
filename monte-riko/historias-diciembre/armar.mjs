@@ -9,11 +9,11 @@ const EDGE = "C:/Program Files (x86)/Microsoft/Edge/Application/msedge.exe";
 
 // foto, título, bajada, etiqueta naranja, texto arriba o abajo, encuadre de la foto
 const PLACAS = [
-  { n: "navidad-1", img: "fotos-originales/alfajor-partido-mitades", t: "REGALÁ ESTO EN NAVIDAD", s: "Mirá todo lo que tiene adentro.", pos: "abajo", enc: "50% 50%" },
-  { n: "navidad-2", img: "fotos-originales/caja-cuatro-alfajores", t: "CAJA NAVIDEÑA", s: "Con cinta dorada y galletitas de regalo.", b: "EDICIÓN FIESTAS", pos: "arriba", enc: "50% 100%", baja: "600" },
-  { n: "navidad-3", img: "fotos-proceso/bano-chorreando", t: "¿6 O 12?", s: "De 6: $16.500  ·  De 12: $31.900\nPodés mezclar sabores.", pos: "abajo", enc: "50% 50%" },
-  { n: "navidad-4", img: "fotos-originales/termo-playa-skyline-mdp", t: "MANDÁ UN PEDACITO DE MARDEL", s: "Las cajas van a todo el país.", pos: "arriba", enc: "55% 50%" },
-  { n: "navidad-5", img: "fotos-originales/alfajor-partido-abierto", t: "HASTA EL JUEVES 17", s: "Ayer no había, mañana no habrá.\nArmá tu caja en monteriko.com.ar", b: "ÚLTIMOS PEDIDOS", pos: "abajo", enc: "50% 50%" },
+  { n: "navidad-1", img: "fotos-originales/alfajor-luz-mesa", t: "¿A QUIÉN VAS A EXTRAÑAR ESTA NAVIDAD?", s: "Pensá en esa persona un segundo.", pos: "arriba", enc: "50% 50%" },
+  { n: "navidad-2", img: "fotos-originales/termo-playa-skyline-mdp", t: "HAY GENTE QUE ESTÁ LEJOS", s: "Y un pedacito de casa\nla acerca un montón.", pos: "arriba", enc: "55% 50%", baja: "300" },
+  { n: "navidad-3", img: "fotos-originales/alfajor-partido-mitades", t: "Y GENTE QUE ESTÁ AL LADO", s: "La que te banca todo el año\ny casi nunca se lo decís.", pos: "abajo", enc: "50% 50%" },
+  { n: "navidad-4", img: "fotos-originales/caja-cuatro-alfajores", t: "NO ES UNA CAJA", s: "Es decirle a alguien:\n“me acordé de vos”.", pos: "arriba", enc: "50% 100%", baja: "600" },
+  { n: "navidad-5", img: "fotos-originales/alfajor-partido-abierto", t: "QUE LO SEPA ESTA NAVIDAD", s: "Armá su caja en monteriko.com.ar\nHasta el jueves 17.", pos: "abajo", enc: "50% 50%" },
 ];
 
 let html = readFileSync(join(AQUI, "../historias-noviembre/nube/navidad-luces.html"), "utf8");
