@@ -10,6 +10,7 @@ Alfajores artesanales de Mar del Plata, hechos por Tomás Bracamonte.
 | `instagram-plan-noviembre-2026.md` | Calendario y textos de noviembre 2026, con el objetivo de vender más |
 | `instagram-referentes.md` | Cuentas del nicho, qué se repite en sus perfiles y referencias para carruseles y reels |
 | `historias-noviembre/` | Historias listas para subir en noviembre 2026, con su calendario |
+| `historias-diciembre/` | Historias de Navidad listas para subir (13 de diciembre 2026) |
 | `reels/alfajor-3d.md` | Reel en 3D "Así se hace un alfajor": la prueba y lo que falta |
 | `reels/un-poquito.md` | Reel "Un poquito de chocolate": chiste en pantalla sobre el baño de chocolate (9 de noviembre 2026) |
 | `reels/tanda-prueba.md` | Tanda de 10 reels de prueba "El alfajor por dentro": ganchos, calendario y cómo se elige el que gana (10 de noviembre 2026) |
