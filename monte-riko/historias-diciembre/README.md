@@ -8,7 +8,7 @@ Cinco placas de 1080x1920 en el estilo de luces doradas que Tomás eligió el 24
 | `navidad-2.jpg` | Para el que está lejos | Ninguno |
 | `navidad-3.jpg` | Para el que está al lado | Ninguno |
 | `navidad-4.jpg` | Una caja para regalar | Cuenta regresiva al jueves 17 |
-| `navidad-5.jpg` | ¿Para quién es la tuya? | Enlace a monteriko.com.ar |
+| `navidad-5.jpg` | ¿A quién se la vas a regalar? | Enlace a monteriko.com.ar |
 
 - Fecha de cierre: 17 de diciembre, la de `../navidad-2026.md` y la página.
 - **Pedido de Tomás (13/12):** que conecten: contar para quién es el regalo, no con qué viene. Sin ponerse melancólico.

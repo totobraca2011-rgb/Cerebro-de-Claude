@@ -13,7 +13,7 @@ const PLACAS = [
   { n: "navidad-2", img: "fotos-originales/termo-playa-skyline-mdp", t: "PARA EL QUE ESTÁ LEJOS", s: "Un pedacito de Mardel,\nesté donde esté.", pos: "arriba", enc: "55% 50%", baja: "300" },
   { n: "navidad-3", img: "fotos-originales/alfajor-partido-mitades", t: "PARA EL QUE ESTÁ AL LADO", s: "Tu vieja, tu amigo,\nesa persona que siempre está.", pos: "abajo", enc: "50% 50%" },
   { n: "navidad-4", img: "fotos-originales/caja-cuatro-alfajores", t: "UNA CAJA PARA REGALAR", s: "De esas que se abren\ny sacan una sonrisa.", pos: "arriba", enc: "50% 100%", baja: "600" },
-  { n: "navidad-5", img: "fotos-originales/alfajor-partido-abierto", t: "¿PARA QUIÉN ES LA TUYA?", s: "Armá la caja en monteriko.com.ar\nHasta el jueves 17.", pos: "abajo", enc: "50% 50%" },
+  { n: "navidad-5", img: "fotos-originales/alfajor-partido-abierto", t: "¿A QUIÉN SE LA VAS A REGALAR?", s: "Armá la caja en monteriko.com.ar\nHasta el jueves 17.", pos: "abajo", enc: "50% 50%" },
 ];
 
 let html = readFileSync(join(AQUI, "../historias-noviembre/nube/navidad-luces.html"), "utf8");
