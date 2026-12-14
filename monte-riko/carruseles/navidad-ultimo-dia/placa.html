@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="es"><head><meta charset="utf-8"><title>Placa: último día para pedir (Navidad 2026)</title>
+<!-- Placa para el feed del domingo 20/12/2026: último día para pedir la caja navideña. 1080x1350.
+     Mismo estilo que los carruseles de Navidad (negro con nieve, cinta dorada). -->
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Rubik+Mono+One&family=Montserrat:wght@600;700;800&display=block">
+<style>
+  html,body{margin:0;width:1080px;height:1350px;overflow:hidden;background:#222221}
+  .hoja{position:relative;width:1080px;height:1350px;overflow:hidden;background:#222221;font-family:Montserrat;color:#EBD9C6}
+  svg.nieve{position:absolute;inset:0}
+  .foto{position:absolute;left:0;top:0;width:1080px;height:640px;object-fit:cover;object-position:50% 68%;
+    -webkit-mask-image:linear-gradient(180deg,#000 70%,transparent 100%)}
+  .sombra{position:absolute;left:0;right:0;top:0;height:300px;background:linear-gradient(rgba(34,34,33,.92),rgba(34,34,33,0))}
+  .logo{position:absolute;left:50%;top:50px;width:230px;transform:translateX(-50%);filter:drop-shadow(0 3px 10px rgba(0,0,0,.7))}
+  .cinta{position:absolute;left:0;right:0;top:600px;height:26px;background:#D2B480}
+  .mono{position:absolute;left:50%;top:530px;width:250px;transform:translateX(-50%)}
+  .cuerpo{position:absolute;left:70px;right:70px;top:745px;text-align:center}
+  .hoy{font-weight:800;font-size:34px;letter-spacing:8px;color:#D2B480;margin-bottom:18px}
+  h1{margin:0 0 30px;font-family:'Rubik Mono One';font-weight:400;font-size:96px;line-height:1.02;letter-spacing:-4px;color:#FF6900}
+  p{margin:0 0 14px;font-weight:600;font-size:38px;line-height:1.35}
+  .url{display:inline-block;margin-top:26px;background:#FF6900;color:#222221;border-radius:60px;padding:22px 52px;font-weight:800;font-size:42px}
+</style></head><body>
+<div class="hoja">
+  <img class="foto" src="../../fotos-originales/caja-cuatro-alfajores.jpg" alt="">
+  <div class="sombra"></div>
+  <svg class="nieve" viewBox="0 0 1080 1350" id="nieve"></svg>
+  <img class="logo" src="../../pagina-web/assets/logo/monteriko-color.svg" alt="">
+  <div class="cinta"></div>
+  <svg class="mono" viewBox="0 0 120 84"><g fill="#D2B480" stroke="#222221" stroke-width="3" stroke-linejoin="round">
+    <path d="M55 44 40 79l9-3 4 7 8-36Z"/><path d="M65 44 80 79l-9-3-4 7-8-36Z"/>
+    <path d="M60 39C49 15 13 6 11 27s34 22 49 12Z"/><path d="M60 39c11-24 47-33 49-12s-34 22-49 12Z"/>
+    <rect x="51" y="29" width="18" height="19" rx="8"/></g>
+    <path d="M52 35c-9-9-23-15-31-12M68 35c9-9 23-15 31-12" fill="none" stroke="#B48A5E" stroke-width="2.5" stroke-linecap="round"/></svg>
+  <div class="cuerpo">
+    <div class="hoy">DOMINGO 20</div>
+    <h1>HOY ES EL<br>ÚLTIMO DÍA</h1>
+    <p>Para pedir tu caja navideña: papel dorado,<br>caja especial y galletitas de regalo.</p>
+    <div class="url">monteriko.com.ar</div>
+  </div>
+</div>
+<script>
+let s = 7; const r = () => { s = (s * 16807) % 2147483647; return s / 2147483647; };
+let c = '';
+for (let i = 0; i < 120; i++) {
+  const x = r() * 1080, y = 640 + r() * 710, rad = 3 + Math.pow(r(), 2.2) * 7, o = .2 + r() * .3;
+  if (x > 60 && x < 1020 && y > 720 && y < 1290) continue;
+  c += `<circle cx="${x.toFixed(1)}" cy="${y.toFixed(1)}" r="${rad.toFixed(1)}" fill="#EBD9C6" fill-opacity="${o.toFixed(2)}"/>`;
+}
+document.getElementById('nieve').innerHTML = c;
+</script>
+</body></html>

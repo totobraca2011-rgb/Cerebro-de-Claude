@@ -19,6 +19,10 @@ TANDAS.sabado = [
   { n: "sabado-2", img: "fotos-originales/mano-alfajor-frente", t: "¿TODAVÍA NO TENÉS EL REGALO?", s: "Tranqui, todavía llegás.", pos: "arriba", enc: "50% 45%", baja: "700", fin: "1500" },
   { n: "sabado-3", img: "fotos-originales/alfajor-papel-dorado", t: "PEDILA HASTA MAÑANA", s: "Domingo 20, en monteriko.com.ar\nPapel dorado, caja especial y galletitas.", pos: "arriba", enc: "50% 50%", baja: "830", fin: "1450" },
 ];
+TANDAS.domingo = [
+  { n: "domingo-1", img: "fotos-originales/caja-cuatro-alfajores", t: "HOY ES EL ÚLTIMO DÍA", s: "Para pedir tu caja navideña.", pos: "arriba", enc: "50% 70%", baja: "640", fin: "1400" },
+  { n: "domingo-2", img: "fotos-originales/alfajor-luz-mesa", t: "ÚLTIMAS HORAS", s: "Se cierra hoy a la medianoche.\nArmá tu caja en monteriko.com.ar", pos: "arriba", enc: "50% 50%", baja: "700", fin: "1400" },
+];
 const PLACAS_LUNES = [
   { n: "navidad-1", img: "fotos-originales/alfajor-luz-mesa", t: "¿YA SABÉS QUÉ VAS A REGALAR?", s: "Pensá en alguien que se lo merezca.", pos: "arriba", enc: "50% 50%" },
   { n: "navidad-2", img: "fotos-originales/termo-playa-skyline-mdp", t: "PARA EL QUE ESTÁ LEJOS", s: "Un pedacito de Mardel,\nesté donde esté.", pos: "arriba", enc: "55% 50%", baja: "300" },

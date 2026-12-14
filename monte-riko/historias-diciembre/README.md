@@ -20,7 +20,7 @@ Cinco placas de 1080x1920 en el estilo de luces doradas que Tomás eligió el 24
 
 Se rearman con `node armar.mjs jueves` y `node armar.mjs sabado`.
 
-- `reel-portada.jpg`: portada del reel "Así pedís tu caja navideña" (jueves 17, 18:00). Es el video `editor-de-ia/borradores/2026-12-13-como-pedir-navidad-v7.mp4` subido como reel, no solo en historias, para que llegue a gente que no sigue la cuenta. El texto queda en el centro para que se lea en la grilla.
+- `reel-portada.jpg`: portada del reel "Así pedís tu caja navideña" (jueves 17, 18:00). Es el video `editor-de-ia/terminados/2026-12-13-como-pedir-navidad-v7.mp4` subido como reel, no solo en historias, para que llegue a gente que no sigue la cuenta. El texto queda en el centro para que se lea en la grilla.
 - Sábado 19, historias:
 
 | Placa | Texto | Sticker sugerido |

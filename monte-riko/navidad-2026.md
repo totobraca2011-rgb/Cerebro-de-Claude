@@ -20,4 +20,4 @@ Plan de productos y marketing para las fiestas. Arrancó el 23 de noviembre 2026
 ## Falta definir
 - Fotos reales de la caja decorada: hacen falta para los posts y para la página. Mientras tanto se usan las fotos de cajas que ya hay.
 
-- **14 de diciembre 2026:** Tomás quiere publicar algo todos los días hasta el domingo 20, para que le pidan. Martes 15: guía de regalos. Miércoles 16: carta a Papá Noel. Jueves 17: reel "Así pedís tu caja navideña". Viernes 18: reel de Tomás armando las cajas (lo graba él). Sábado 19: historias "quedan 2 días". Domingo 20: placa de último día (falta armar).
+- **14 de diciembre 2026:** Tomás quiere publicar algo todos los días hasta el domingo 20, para que le pidan. Martes 15: guía de regalos. Miércoles 16: carta a Papá Noel. Jueves 17: reel "Así pedís tu caja navideña". Viernes 18: reel de Tomás armando las cajas (lo graba él). Sábado 19: historias "quedan 2 días". Domingo 20: placa "Hoy es el último día" en el feed (`carruseles/navidad-ultimo-dia/`) y 2 historias (`historias-diciembre/domingo-1` y `-2`).
