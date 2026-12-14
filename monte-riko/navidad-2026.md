@@ -14,7 +14,7 @@ Plan de productos y marketing para las fiestas. Arrancó el 23 de noviembre 2026
 ## Ya decidido
 - **Caja navideña (Tomás, 23 de noviembre 2026):** son las mismas cajas de 6 y de 12, decoradas como regalo con cinta dorada y con galletitas navideñas de regalo adentro (arbolito, media navideña y otras formas), como en 2025. Mismo precio que las normales: $16.500 la de 6 y $31.900 la de 12.
 - **Sin sabor de edición limitada** (Tomás, 23 de noviembre 2026).
-- **Se pueden pedir hasta el domingo 20 de diciembre** (Tomás, 13 de diciembre 2026; antes fue el 17 y después el 19). La página corta sola el lunes 21 a las 00:00. Para fuera de Mar del Plata, Claude recomendó cerrar el miércoles 16: falta confirmar cuánto tarda el correo. Cupo planeado: 18 docenas (3 tandas), con entregas el 22 y 23.
+- **Se pueden pedir hasta el domingo 20 de diciembre** (Tomás, 13 de diciembre 2026; antes fue el 17 y después el 19). La página corta sola el lunes 21 a las 00:00. Para fuera de Mar del Plata, Claude sugirió avisar en la página que pidan hasta el miércoles 16. Tomás no lo sumó (13/12): las historias salen el 14 y quedan menos de 3 días, así que casi nadie pediría antes. Los pedidos de afuera se arreglan por WhatsApp. Cupo planeado: 18 docenas (3 tandas), con entregas el 22 y 23.
 - La foto "Cajas para las fiestas" sale el sábado 28 de noviembre a las 10:00 (Metricool, automática).
 
 ## Falta definir
