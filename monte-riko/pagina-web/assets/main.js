@@ -213,7 +213,7 @@
       const items = boxes.map((b) => '• ' + describeBox(b));
       const cajas = boxes.reduce((t, b) => t + b.count, 0);
       const navidad = conNavidad()
-        ? [(cajas > 1 ? 'Que sean cajas navideñas' : 'Que sea caja navideña') + ' (cinta dorada y galletitas de regalo)']
+        ? [(cajas > 1 ? 'Que sean cajas navideñas' : 'Que sea caja navideña') + ' (caja especial y galletitas de regalo)']
         : [];
       const parts = ['¡Hola Monte Riko! Quiero hacer un pedido de cajas:', ...items, ...navidad, 'Entrega: ' + entrega, totalLine(total, entrega), ...firma()];
       return { text: parts.join('\n'), total, entrega };
