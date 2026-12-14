@@ -148,10 +148,12 @@ const tocar = async (sel, pausa = 0.5, zoom) => { await ir(sel, 0.6, zoom); awai
 
 // ---------- guion ----------
 await pinta();
-await quieto(1);
+// la entrada va a velocidad normal (13/12: Tomás la sintió apurada)
+await quieto(1.8 / TIEMPO);
 suena("barrido");
-await anim(0.6, async (t) => js(`(()=>{const i=document.getElementById('intro'); i.style.opacity=${1 - t}; i.style.transform='translateY(${-200 * t}px)'; document.getElementById('vent').style.transform='translateY(${500 * (1 - t)}px)'})()`));
+await anim(1 / TIEMPO, async (t) => js(`(()=>{const i=document.getElementById('intro'); i.style.opacity=${1 - t}; i.style.transform='translateY(${-200 * t}px)'; document.getElementById('vent').style.transform='translateY(${500 * (1 - t)}px)'})()`));
 await js(`document.getElementById('intro').style.display='none'`);
+await quieto(0.6 / TIEMPO);
 
 await paso("PASO 1", "Entrá a la página");
 await quieto(0.3);

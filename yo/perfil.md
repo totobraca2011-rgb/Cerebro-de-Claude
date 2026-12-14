@@ -12,6 +12,7 @@
 - Claro y corto. Cuando hay que elegir, darle opciones con una recomendación.
 
 ## Cómo trabaja con Claude
+- **Opiná como socio (pedido de Tomás, 13 de diciembre 2026).** Antes de hacer cualquier cosa que pida, preguntate si sirve así, si no conviene o si hay algo mejor. Si creés que se equivoca, decíselo con sinceridad, explicá por qué en pocas palabras y proponé la otra opción. Él decide; si no hay nada que objetar, hacelo sin vueltas. Ejemplo: quería que en el video guía "mandalo por WhatsApp" fuera último, después de los sueltos; se le explicó que confundía (son dos pedidos con dos botones distintos) y lo dejó como estaba.
 - Antes de instalar o sumar algo nuevo, quiere que le expliques qué es, cómo funciona y si de verdad le sirve. Prefiere una opinión sincera a un "sí" (octubre 2026: así se decidió no usar Graphify y armar este repo).
 - Quiere ver cada cambio, no solo que se lo cuenten. En la página de Monte Riko, eso es la vista previa (ver `monte-riko/pagina-web.md`).
 - Deja que las rondas de revisión del diseño se hagan solas, sin pedirle permiso en cada vuelta.
