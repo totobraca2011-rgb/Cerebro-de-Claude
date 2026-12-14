@@ -90,12 +90,14 @@ await espera(2000);
 const ff = spawn("ffmpeg", ["-v", "error", "-y", "-f", "image2pipe", "-framerate", String(FPS), "-i", "-", "-c:v", "libx264", "-pix_fmt", "yuv420p", "-crf", "20", "-movflags", "+faststart", MUDO], { stdio: ["pipe", "inherit", "inherit"] });
 const foto = async () => Buffer.from((await cdp("Page.captureScreenshot", { format: "jpeg", quality: 90 })).data, "base64");
 let nCuadros = 0; const sonidos = [];
-const suena = (tipo, despues = 0) => sonidos.push([nCuadros / FPS + despues, tipo]);
+// TIEMPO < 1 acelera todo el video (13/12: Tomás pidió más rápido, 0.75)
+const TIEMPO = 0.75;
+const suena = (tipo, despues = 0) => sonidos.push([nCuadros / FPS + despues * TIEMPO, tipo]);
 const manda = async (b) => { nCuadros++; if (!ff.stdin.write(b)) await new Promise((r) => ff.stdin.once("drain", r)); };
 const cuadro = async () => manda(await foto());
 const suave = (t) => (t < 0.5 ? 4 * t * t * t : 1 - (-2 * t + 2) ** 3 / 2);
-const anim = async (seg, fn) => { const n = Math.round(seg * FPS); for (let i = 1; i <= n; i++) { await fn(suave(i / n), i / n); await cuadro(); } };
-const quieto = async (seg) => { const b = await foto(); for (let i = 0; i < seg * FPS; i++) await manda(b); };
+const anim = async (seg, fn) => { const n = Math.max(1, Math.round(seg * TIEMPO * FPS)); for (let i = 1; i <= n; i++) { await fn(suave(i / n), i / n); await cuadro(); } };
+const quieto = async (seg) => { const b = await foto(); for (let i = 0; i < Math.round(seg * TIEMPO * FPS); i++) await manda(b); };
 
 let mx = 760, my = 1050, z = 1, zx = 459, zy = 612;
 const pinta = () => js(`document.getElementById('mouse').style.transform='translate(${mx}px,${my}px)'; ${F}.style.transform='translate(${(1 - z) * zx}px,${(1 - z) * zy}px) scale(${ESC * z})'`);
@@ -112,7 +114,7 @@ async function paso(etiqueta, texto) {
     const pone = (o, e) => js(`(()=>{document.getElementById('velo').style.opacity=${o}; const c=document.getElementById('cartel'); c.style.opacity=${o}; c.style.transform='translateY(-50%) scale(${e})'; document.querySelectorAll('#prog b')[${nPaso - 1}].style.width='${100 * o}%'})()`);
     suena("barrido"); suena("pop", 0.22);
     await anim(0.35, async (t) => pone(t, 0.75 + 0.25 * t + 0.06 * Math.sin(Math.PI * t)));
-    await quieto(0.85);
+    await quieto(1 / TIEMPO);   // el cartel queda 1 segundo real, para que se llegue a leer
     await anim(0.25, async (t) => pone(1 - t, 1 + 0.08 * t));
     await js(`document.querySelectorAll('#prog b')[${nPaso - 1}].style.width='100%'`);
     return;
