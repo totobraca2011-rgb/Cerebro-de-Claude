@@ -19,3 +19,5 @@ Plan de productos y marketing para las fiestas. Arrancó el 23 de noviembre 2026
 
 ## Falta definir
 - Fotos reales de la caja decorada: hacen falta para los posts y para la página. Mientras tanto se usan las fotos de cajas que ya hay.
+
+- **14 de diciembre 2026:** Tomás quiere publicar algo todos los días hasta el domingo 20, para que le pidan. Martes 15: guía de regalos. Miércoles 16: carta a Papá Noel. Jueves 17 a domingo 20: falta armar.

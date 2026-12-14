@@ -1,6 +1,6 @@
 # Carrusel "Una carta para Papá Noel" (Navidad 2026)
 
-Armado el 14 de diciembre 2026, a partir de un carrusel de ideas de @rnatzue que pasó Tomás. Es una excepción al estilo VOX: una carta escrita a mano sobre negro con nieve, que se lee foto a foto y termina en la caja navideña. Está pensada para que la gente se la mande a quien le tiene que hacer el regalo. Para el viernes 18. **Falta que Tomás lo apruebe.**
+Armado el 14 de diciembre 2026, a partir de un carrusel de ideas de @rnatzue que pasó Tomás. Es una excepción al estilo VOX: una carta escrita a mano sobre negro con nieve, que se lee foto a foto y termina en la caja navideña. Está pensada para que la gente se la mande a quien le tiene que hacer el regalo. Va el miércoles 16 a las 18:00 (aprobado por Tomás el 14/12, cargado en Trello).
 
 - `diapositivas.html`: se abre con `?s=1` … `?s=7`, captura de 1080x1350.
 - `carta-1.jpg` … `carta-7.jpg`: para subir en ese orden.

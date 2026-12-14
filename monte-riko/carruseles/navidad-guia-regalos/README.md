@@ -1,6 +1,6 @@
 # Carrusel "Guía de regalos" (Navidad 2026)
 
-Armado el 14 de diciembre 2026, a partir de un carrusel de ideas de @rnatzue que pasó Tomás. Es una excepción al estilo VOX: negro con nieve y dorado, como la página de Navidad. Tiene solo fotos reales y precios vigentes. Pensado para el miércoles 16. **Falta que Tomás lo apruebe.**
+Armado el 14 de diciembre 2026, a partir de un carrusel de ideas de @rnatzue que pasó Tomás. Es una excepción al estilo VOX: negro con nieve y dorado, como la página de Navidad. Tiene solo fotos reales y precios vigentes. Va el martes 15 a las 18:00 (aprobado por Tomás el 14/12, cargado en Trello).
 
 - `diapositivas.html`: se abre con `?s=1` … `?s=7`, captura de 1080x1350.
 - `guia-1.jpg` … `guia-7.jpg`: para subir en ese orden.
