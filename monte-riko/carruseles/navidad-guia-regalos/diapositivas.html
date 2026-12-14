@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="es"><head><meta charset="utf-8"><title>Carrusel: guía de regalos (Navidad 2026)</title>
+<!-- Guía de regalos de Navidad (14/12/2026). Excepción al estilo VOX aprobada por Tomás para Navidad:
+     negro con nieve y dorado, como la página. Solo fotos reales y precios vigentes (brief.md).
+     1080x1350. Se abre con ?s=1 … ?s=7. -->
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Rubik+Mono+One&family=Montserrat:wght@600;700;800&display=block">
+<style>
+  html,body{margin:0;width:1080px;height:1350px;overflow:hidden;background:#222221}
+  .hoja{position:relative;width:1080px;height:1350px;overflow:hidden;background:#222221;font-family:Montserrat;color:#EBD9C6}
+  svg.nieve{position:absolute;inset:0}
+  .marca{position:absolute;left:70px;top:64px;width:190px}
+  .num{position:absolute;right:70px;top:74px;font-weight:800;font-size:28px;letter-spacing:5px;color:#D2B480}
+  .para{position:absolute;left:70px;right:70px;top:170px;font-weight:800;font-size:34px;letter-spacing:6px;color:#D2B480}
+  h1{position:absolute;left:70px;right:70px;top:218px;margin:0;font-family:'Rubik Mono One';font-weight:400;font-size:70px;line-height:1.08;letter-spacing:-2px;color:#EBD9C6}
+  .foto{position:absolute;left:70px;right:70px;height:640px;border-radius:36px;overflow:hidden;border:5px solid #D2B480;box-shadow:0 30px 70px rgba(0,0,0,.5)}
+  .foto img{width:100%;height:100%;object-fit:cover;display:block}
+  .pie{position:absolute;left:70px;right:70px;bottom:78px}
+  .que{display:flex;align-items:baseline;justify-content:space-between;gap:20px;font-weight:800;font-size:40px;color:#FF6900}
+  .que b{font-family:'Rubik Mono One';font-weight:400;font-size:44px;color:#FF6900;white-space:nowrap}
+  .frase{margin-top:14px;font-weight:600;font-size:34px;line-height:1.3;color:#EBD9C6}
+  /* tapa */
+  .tapa h1{top:250px;font-size:104px;text-align:center}
+  .tapa .sub{position:absolute;left:90px;right:90px;top:500px;text-align:center;font-weight:700;font-size:40px;line-height:1.3}
+  .tapa .foto{top:660px;height:560px;left:150px;right:150px}
+  .tapa .desliza{position:absolute;left:0;right:0;bottom:56px;text-align:center;font-weight:800;font-size:30px;letter-spacing:5px;color:#D2B480}
+  .tapa .marca{left:50%;transform:translateX(-50%);width:230px}
+  /* cierre */
+  .cinta{position:absolute;left:0;right:0;top:300px;height:30px;background:#D2B480}
+  .ramitas{position:absolute;left:50%;top:228px;width:560px;transform:translateX(-50%)}
+  .mono{position:absolute;left:50%;top:222px;width:330px;transform:translateX(-50%)}
+  .cuerpo{position:absolute;left:90px;right:90px;top:500px;text-align:center}
+  .cuerpo h2{margin:0 0 40px;font-family:'Rubik Mono One';font-weight:400;font-size:78px;line-height:1.08;letter-spacing:-3px;color:#EBD9C6}
+  .cuerpo p{margin:0 0 26px;font-weight:600;font-size:38px;line-height:1.35}
+  .cuerpo .oro{color:#D2B480;font-weight:800;font-size:35px}
+  .cuerpo .fecha{margin-top:46px;font-family:'Rubik Mono One';font-size:50px;letter-spacing:-1px;color:#FF6900}
+  .cuerpo .url{display:inline-block;margin-top:18px;background:#FF6900;color:#222221;border-radius:60px;padding:22px 50px;font-weight:800;font-size:40px}
+  .logo-cierre{position:absolute;left:50%;top:80px;width:250px;transform:translateX(-50%)}
+</style></head><body>
+<div id="raiz"></div>
+<script>
+const F = '../../fotos-originales/', LOGO = '../../pagina-web/assets/logo/monteriko-color.svg';
+const n = Number(new URLSearchParams(location.search).get('s')) || 1, TOTAL = 7;
+let semilla = 11;
+const azar = () => { semilla = (semilla * 16807) % 2147483647; return semilla / 2147483647; };
+// nieve suave, sin pasar por las zonas de texto que se le indiquen
+function nieve(libres) {
+  let c = '';
+  for (let i = 0; i < 130; i++) {
+    const x = azar() * 1080, y = azar() * 1350, r = 3 + Math.pow(azar(), 2.2) * 7, o = .2 + azar() * .3;
+    if (libres.some(([x0, y0, x1, y1]) => x > x0 && x < x1 && y > y0 && y < y1)) continue;
+    c += `<circle cx="${x.toFixed(1)}" cy="${y.toFixed(1)}" r="${r.toFixed(1)}" fill="#EBD9C6" fill-opacity="${o.toFixed(2)}"/>`;
+  }
+  return `<svg class="nieve" viewBox="0 0 1080 1350">${c}</svg>`;
+}
+const moño = `<svg class="mono" viewBox="0 0 120 84"><g fill="#D2B480" stroke="#222221" stroke-width="3" stroke-linejoin="round">
+  <path d="M55 44 40 79l9-3 4 7 8-36Z"/><path d="M65 44 80 79l-9-3-4 7-8-36Z"/>
+  <path d="M60 39C49 15 13 6 11 27s34 22 49 12Z"/><path d="M60 39c11-24 47-33 49-12s-34 22-49 12Z"/>
+  <rect x="51" y="29" width="18" height="19" rx="8"/></g>
+  <path d="M52 35c-9-9-23-15-31-12M68 35c9-9 23-15 31-12" fill="none" stroke="#B48A5E" stroke-width="2.5" stroke-linecap="round"/></svg>`;
+
+// una persona por foto: a quién, qué caja, precio, frase y foto real
+const PERSONAS = {
+  2: { para: 'PARA TU VIEJA', h: 'La que siempre<br>está.', que: 'Media docena surtida', precio: '$16.500', frase: 'Para el mate de la tarde, con algo rico al lado.', foto: 'alfajor-luz-mesa.jpg', pos: '50% 60%' },
+  3: { para: 'PARA EL QUE ESTÁ LEJOS', h: 'Un pedacito<br>de Mardel.', que: 'Caja con envío', precio: 'A todo el país', frase: 'Esté donde esté, que le llegue un poco de casa.', foto: 'termo-escollera-mar.jpg', pos: '50% 62%' },
+  4: { para: 'PARA LA FAMILIA O LA OFICINA', h: 'Que alcance<br>para todos.', que: 'Docena surtida', precio: '$31.900', frase: 'Doce, mezclados como quieras. Bueno, casi para todos.', foto: 'feria-cajas-alfajores.jpg', pos: '50% 45%' },
+  5: { para: 'PARA EL QUE "NO QUIERE NADA"', h: 'Nadie dice<br>que no a uno.', que: 'Sueltos', precio: 'desde $2.800', frase: 'Solo en Mardel. Uno solo, en la mano: ya sabemos cómo termina.', foto: 'mano-alfajor-frente.jpg', pos: '50% 45%' },
+  6: { para: 'PARA VOS', h: 'Porque también<br>te lo merecés.', que: 'Uno de cada sabor', precio: '$5.800', frase: 'Un marplatense y un patagónico, solo en Mardel. Uno para hoy y otro para… también hoy.', foto: 'alfajor-partido-mitades.jpg', pos: '50% 20%' },
+};
+
+const raiz = document.getElementById('raiz');
+if (n === 1) {
+  raiz.innerHTML = `<div class="hoja tapa">${nieve([[60, 230, 1020, 620], [140, 650, 940, 1230]])}
+    <img class="marca" src="${LOGO}" alt="">
+    <h1>GUÍA DE<br>REGALOS</h1>
+    <div class="sub">Una caja para cada persona<br>que querés sorprender.</div>
+    <div class="foto"><img src="${F}caja-cuatro-alfajores.jpg" style="object-position:50% 55%" alt=""></div>
+    <div class="desliza">DESLIZÁ →</div></div>`;
+} else if (n <= 6) {
+  const p = PERSONAS[n];
+  raiz.innerHTML = `<div class="hoja">${nieve([[60, 160, 1020, 1300]])}
+    <img class="marca" src="${LOGO}" alt="">
+    <div class="num">${n} / ${TOTAL}</div>
+    <div class="para">${p.para}</div>
+    <h1>${p.h}</h1>
+    <div class="foto" style="top:420px"><img src="${F}${p.foto}" style="object-position:${p.pos}" alt=""></div>
+    <div class="pie"><div class="que">${p.que}<b>${p.precio}</b></div><div class="frase">${p.frase}</div></div></div>`;
+} else {
+  raiz.innerHTML = `<div class="hoja">${nieve([[60, 470, 1020, 1260], [330, 60, 750, 230]])}
+    <img class="logo-cierre" src="${LOGO}" alt="">
+    <div class="cinta"></div>
+    <img class="ramitas" src="../../pagina-web/assets/navidad/ramitas.svg" alt="">${moño}
+    <div class="cuerpo">
+      <h2>¿YA SABÉS<br>CUÁL VA?</h2>
+      <p>Las cajas de 6 y de 12 vienen en versión navideña: papel dorado, caja especial y galletitas de regalo.</p>
+      <p class="oro">Mismo precio que la caja de siempre.</p>
+      <div class="fecha">PEDILA HASTA EL DOMINGO 20</div>
+      <div class="url">monteriko.com.ar</div>
+    </div></div>`;
+}
+</script>
+</body></html>

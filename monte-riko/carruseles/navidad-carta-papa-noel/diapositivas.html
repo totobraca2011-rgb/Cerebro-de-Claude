@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="es"><head><meta charset="utf-8"><title>Carrusel: carta a Papá Noel (Navidad 2026)</title>
+<!-- Carta a Papá Noel (14/12/2026). Excepción al estilo VOX aprobada por Tomás para Navidad.
+     Una carta escrita a mano que se lee foto a foto y termina en la caja navideña. Pensada para mandársela
+     a quien te tiene que hacer el regalo. 1080x1350. Se abre con ?s=1 … ?s=7. -->
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Rubik+Mono+One&family=Montserrat:wght@600;700;800&family=Caveat:wght@600;700&display=block">
+<style>
+  html,body{margin:0;width:1080px;height:1350px;overflow:hidden;background:#222221}
+  .hoja{position:relative;width:1080px;height:1350px;overflow:hidden;background:#222221;font-family:Montserrat;color:#EBD9C6}
+  svg.nieve{position:absolute;inset:0}
+  .marca{position:absolute;left:50%;top:60px;width:210px;transform:translateX(-50%);z-index:3}
+  /* el papel de la carta */
+  .papel{position:absolute;left:95px;top:190px;width:890px;height:1010px;transform:rotate(-1.6deg);background:#F4ECDD;
+    background-image:repeating-linear-gradient(#F4ECDD 0 95px,#E2D3BC 95px 98px);background-position:0 70px;
+    border-radius:10px;box-shadow:0 34px 80px rgba(0,0,0,.6)}
+  .papel::before{content:"";position:absolute;left:96px;top:0;bottom:0;width:3px;background:#E9A27A}
+  .letra{position:absolute;left:130px;right:60px;top:102px;font-family:Caveat;font-weight:700;font-size:100px;line-height:98px;color:#2B2622}
+  .letra .chica{font-size:76px}
+  .letra s{text-decoration-color:#FF6900;text-decoration-thickness:6px}
+  .letra .naranja{color:#E85E00}
+  .sello{position:absolute;right:40px;bottom:40px;width:150px;height:150px;border-radius:50%;background:#C9A86A;box-shadow:inset 0 0 0 10px #B8955A,0 8px 18px rgba(0,0,0,.3);display:flex;align-items:center;justify-content:center;transform:rotate(-12deg)}
+  .sello img{width:84px}
+  .num{position:absolute;left:0;right:0;bottom:62px;text-align:center;font-weight:800;font-size:28px;letter-spacing:5px;color:#D2B480}
+  /* foto pegada con cinta */
+  .polaroid{position:absolute;right:60px;bottom:34px;width:300px;padding:16px 16px 62px;background:#fff;transform:rotate(5deg);box-shadow:0 18px 40px rgba(0,0,0,.35)}
+  .polaroid img{width:100%;height:250px;object-fit:cover;display:block}
+  .polaroid::before{content:"";position:absolute;left:50%;top:-22px;width:150px;height:46px;margin-left:-75px;background:rgba(210,180,128,.75);transform:rotate(-4deg)}
+  .polaroid span{position:absolute;left:0;right:0;bottom:14px;text-align:center;font-family:Caveat;font-weight:700;font-size:40px;color:#2B2622}
+  /* sobre */
+  .titulo{position:absolute;left:70px;right:70px;top:250px;text-align:center;font-family:'Rubik Mono One';font-size:74px;line-height:1.1;letter-spacing:-2px;color:#EBD9C6}
+  .sobre{position:absolute;left:120px;top:560px;width:840px;height:540px;background:#F4ECDD;border-radius:14px;box-shadow:0 34px 80px rgba(0,0,0,.6);transform:rotate(-2deg);overflow:hidden}
+  .sobre svg{position:absolute;inset:0}
+  .sobre .dest{position:absolute;left:80px;bottom:70px;font-family:Caveat;font-weight:700;font-size:64px;line-height:1.1;color:#2B2622}
+  .sobre .sello{right:auto;left:50%;top:150px;bottom:auto;margin-left:-75px}
+  .desliza{position:absolute;left:0;right:0;bottom:70px;text-align:center;font-weight:800;font-size:30px;letter-spacing:5px;color:#D2B480}
+  /* cierre */
+  .cinta{position:absolute;left:0;right:0;top:300px;height:30px;background:#D2B480}
+  .ramitas{position:absolute;left:50%;top:228px;width:560px;transform:translateX(-50%)}
+  .mono{position:absolute;left:50%;top:222px;width:330px;transform:translateX(-50%)}
+  .cuerpo{position:absolute;left:90px;right:90px;top:500px;text-align:center}
+  .cuerpo h2{margin:0 0 40px;font-family:'Rubik Mono One';font-weight:400;font-size:74px;line-height:1.08;letter-spacing:-3px;color:#EBD9C6}
+  .cuerpo p{margin:0 0 26px;font-weight:600;font-size:38px;line-height:1.35}
+  .cuerpo .oro{color:#D2B480;font-weight:800;font-size:35px}
+  .cuerpo .fecha{margin-top:46px;font-family:'Rubik Mono One';font-size:50px;letter-spacing:-1px;color:#FF6900}
+  .cuerpo .url{display:inline-block;margin-top:18px;background:#FF6900;color:#222221;border-radius:60px;padding:22px 50px;font-weight:800;font-size:40px}
+  .logo-cierre{position:absolute;left:50%;top:80px;width:250px;transform:translateX(-50%)}
+</style></head><body>
+<div id="raiz"></div>
+<script>
+const LOGO = '../../pagina-web/assets/logo/monteriko-color.svg', ICONO = '../../logo/Monteriko-icono-negro-v03.svg';
+const n = Number(new URLSearchParams(location.search).get('s')) || 1, TOTAL = 7;
+let semilla = 13;
+const azar = () => { semilla = (semilla * 16807) % 2147483647; return semilla / 2147483647; };
+function nieve(libres) {
+  let c = '';
+  for (let i = 0; i < 130; i++) {
+    const x = azar() * 1080, y = azar() * 1350, r = 3 + Math.pow(azar(), 2.2) * 7, o = .2 + azar() * .3;
+    if (libres.some(([x0, y0, x1, y1]) => x > x0 && x < x1 && y > y0 && y < y1)) continue;
+    c += `<circle cx="${x.toFixed(1)}" cy="${y.toFixed(1)}" r="${r.toFixed(1)}" fill="#EBD9C6" fill-opacity="${o.toFixed(2)}"/>`;
+  }
+  return `<svg class="nieve" viewBox="0 0 1080 1350">${c}</svg>`;
+}
+const sello = `<div class="sello"><img src="${ICONO}" alt=""></div>`;
+// lo que dice la carta en cada foto
+const CARTA = {
+  2: `Querido Papá Noel:<br><br>Este año<br>me porté bien.`,
+  3: `Bueno…<br><s>muy</s> bastante bien.<br><br><span class="chica">Casi siempre.<br>La mayoría de los días.</span>`,
+  4: `No te pido mucho.<br><br>Solo una caja<br>de <span class="naranja">Monte Riko</span>.`,
+  5: `De 12. Surtida.<br>En papel dorado.<br><span class="chica">Y si sobra alguno, no<br>te prometo dejártelo<br>con la leche.</span>`,
+  6: `Gracias.<br><span class="chica">Firma: alguien que<br>se lo merece.</span><br><span class="chica">PD: si leés esto y no<br>sos Papá Noel…<br>ya sabés qué hacer 👀</span>`,
+};
+const raiz = document.getElementById('raiz');
+if (n === 1) {
+  raiz.innerHTML = `<div class="hoja">${nieve([[60, 230, 1020, 480], [100, 540, 980, 1130]])}
+    <img class="marca" src="${LOGO}" alt="">
+    <div class="titulo">UNA CARTA PARA<br>PAPÁ NOEL</div>
+    <div class="sobre"><svg viewBox="0 0 840 540"><path d="M0 0 420 290 840 0" fill="#EADFCB" stroke="#D9C8AC" stroke-width="4"/></svg>
+      ${sello}<div class="dest">Para: Papá Noel<br><span style="font-size:48px">Polo Norte (o por ahí)</span></div></div>
+    <div class="desliza">ABRILA →</div></div>`;
+} else if (n <= 6) {
+  raiz.innerHTML = `<div class="hoja">${nieve([[80, 170, 1000, 1220]])}
+    <img class="marca" src="${LOGO}" alt="">
+    <div class="papel"><div class="letra">${CARTA[n]}</div>
+      ${n === 5 ? `<div class="polaroid"><img src="../../fotos-originales/caja-cuatro-alfajores.jpg" style="object-position:50% 50%" alt=""><span>esta, porfa</span></div>` : ''}
+      ${n === 6 ? sello : ''}</div>
+    <div class="num">${n} / ${TOTAL}</div></div>`;
+} else {
+  raiz.innerHTML = `<div class="hoja">${nieve([[60, 470, 1020, 1260], [330, 60, 750, 230]])}
+    <img class="logo-cierre" src="${LOGO}" alt="">
+    <div class="cinta"></div>
+    <img class="ramitas" src="../../pagina-web/assets/navidad/ramitas.svg" alt="">
+    <svg class="mono" viewBox="0 0 120 84"><g fill="#D2B480" stroke="#222221" stroke-width="3" stroke-linejoin="round">
+      <path d="M55 44 40 79l9-3 4 7 8-36Z"/><path d="M65 44 80 79l-9-3-4 7-8-36Z"/>
+      <path d="M60 39C49 15 13 6 11 27s34 22 49 12Z"/><path d="M60 39c11-24 47-33 49-12s-34 22-49 12Z"/>
+      <rect x="51" y="29" width="18" height="19" rx="8"/></g>
+      <path d="M52 35c-9-9-23-15-31-12M68 35c9-9 23-15 31-12" fill="none" stroke="#B48A5E" stroke-width="2.5" stroke-linecap="round"/></svg>
+    <div class="cuerpo">
+      <h2>MANDÁSELA A<br>QUIEN CORRESPONDA</h2>
+      <p>La caja navideña: tus alfajores en papel dorado, caja especial y galletitas de regalo. De 6 o de 12.</p>
+      <p class="oro">Mismo precio que la caja de siempre.</p>
+      <div class="fecha">PEDILA HASTA EL DOMINGO 20</div>
+      <div class="url">monteriko.com.ar</div>
+    </div></div>`;
+}
+</script>
+</body></html>
