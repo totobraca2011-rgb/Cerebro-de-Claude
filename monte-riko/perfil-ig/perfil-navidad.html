@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="es"><head><meta charset="utf-8"><title>Foto de perfil navideña</title>
+<!-- Foto de perfil de Instagram para Navidad 2026 (14/12). 1080x1080; Instagram la recorta en círculo.
+     Mismos dibujos que la página de Navidad: nieve, ramitas y moño dorado. ?v=a (negro) o ?v=b (naranja). -->
+<style>
+  html,body{margin:0;width:1080px;height:1080px;overflow:hidden}
+  .lienzo{position:relative;width:1080px;height:1080px;background:#222221 url(../pagina-web/assets/navidad/nieve.svg) 0 0/840px 630px}
+  .b .lienzo{background:#FF6900}
+  .aro{position:absolute;inset:34px;border-radius:50%;border:22px solid #D2B480}
+  .logo{position:absolute;left:50%;top:600px;width:900px;transform:translate(-50%,-50%)}
+  .ramitas{position:absolute;left:50%;top:120px;width:500px;transform:translateX(-50%)}
+  .mono{position:absolute;left:50%;top:118px;width:310px;transform:translateX(-50%)}
+</style></head><body>
+<div class="lienzo">
+  <div class="aro"></div>
+  <img class="ramitas" src="../pagina-web/assets/navidad/ramitas.svg" alt="">
+  <svg class="mono" viewBox="0 0 120 84">
+    <g fill="#D2B480" stroke="#222221" stroke-width="3" stroke-linejoin="round">
+      <path d="M55 44 40 79l9-3 4 7 8-36Z"/><path d="M65 44 80 79l-9-3-4 7-8-36Z"/>
+      <path d="M60 39C49 15 13 6 11 27s34 22 49 12Z"/><path d="M60 39c11-24 47-33 49-12s-34 22-49 12Z"/>
+      <rect x="51" y="29" width="18" height="19" rx="8"/>
+    </g>
+    <path d="M52 35c-9-9-23-15-31-12M68 35c9-9 23-15 31-12" fill="none" stroke="#B48A5E" stroke-width="2.5" stroke-linecap="round"/>
+  </svg>
+  <img class="logo" id="logo" src="../pagina-web/assets/logo/monteriko-color.svg" alt="Monte Riko">
+</div>
+<script>
+  if (new URLSearchParams(location.search).get('v') === 'b') {
+    document.body.className = 'b';
+    document.getElementById('logo').src = '../logo/Monteriko-negro-v03.svg';
+  }
+</script>
+</body></html>
