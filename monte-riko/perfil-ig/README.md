@@ -4,5 +4,5 @@ Versiones especiales de la foto de perfil de @monteriko.oficial. Se arman en HTM
 
 | Archivo | Qué es | Estado |
 |---|---|---|
-| `perfil-navidad-negro.jpg` | Navidad 2026: logo naranja sobre negro con nieve, aro dorado, moño y ramitas, igual que la página (`perfil-navidad.html?v=a`) | Armada el 14 de diciembre 2026. Usarla hasta el 25/12 y después volver a la de siempre |
+| `perfil-navidad-negro.jpg` | Navidad 2026: logo naranja sobre negro con nieve, aro dorado, moño y ramitas, igual que la página (`perfil-navidad.html?v=a`) | Armada el 14 de diciembre 2026, con la nieve más marcada. **Tomás eligió esta.** Usarla hasta el 25/12 y después volver a la de siempre |
 | `perfil-navidad-naranja.jpg` | La misma, en naranja con el logo negro (`?v=b`) | Armada el 14 de diciembre 2026, como opción |

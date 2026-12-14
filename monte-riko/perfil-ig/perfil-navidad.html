@@ -12,6 +12,7 @@
   .mono{position:absolute;left:50%;top:118px;width:310px;transform:translateX(-50%)}
 </style></head><body>
 <div class="lienzo">
+  <svg id="nieve" width="1080" height="1080" style="position:absolute;inset:0"></svg>
   <div class="aro"></div>
   <img class="ramitas" src="../pagina-web/assets/navidad/ramitas.svg" alt="">
   <svg class="mono" viewBox="0 0 120 84">
@@ -25,6 +26,15 @@
   <img class="logo" id="logo" src="../pagina-web/assets/logo/monteriko-color.svg" alt="Monte Riko">
 </div>
 <script>
+  /* nieve más visible (14/12: Tomás la quería más marcada): copos crema de varios tamaños, siempre los mismos */
+  (function () {
+    var s = 11, azar = function () { s = (s * 16807) % 2147483647; return s / 2147483647; }, html = '';
+    for (var i = 0; i < 170; i++) {
+      var r = 3 + Math.pow(azar(), 2.2) * 9;
+      html += '<circle cx="' + (azar() * 1080).toFixed(1) + '" cy="' + (azar() * 1080).toFixed(1) + '" r="' + r.toFixed(1) + '" fill="#EBD9C6" fill-opacity="' + (0.35 + azar() * 0.4).toFixed(2) + '"/>';
+    }
+    document.getElementById('nieve').innerHTML = html;
+  })();
   if (new URLSearchParams(location.search).get('v') === 'b') {
     document.body.className = 'b';
     document.getElementById('logo').src = '../logo/Monteriko-negro-v03.svg';
