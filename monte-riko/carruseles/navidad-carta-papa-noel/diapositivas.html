@@ -32,6 +32,12 @@
   .sobre svg{position:absolute;inset:0}
   .sobre .dest{position:absolute;left:80px;bottom:70px;font-family:Caveat;font-weight:700;font-size:64px;line-height:1.1;color:#2B2622}
   .sobre .sello{right:auto;left:50%;top:150px;bottom:auto;margin-left:-75px}
+  .carta-sale{position:absolute;left:215px;top:250px;width:650px;height:720px;transform:rotate(-3deg);background:#F4ECDD;
+    background-image:repeating-linear-gradient(#F4ECDD 0 95px,#E2D3BC 95px 98px);background-position:0 40px;
+    border-radius:10px;box-shadow:0 20px 50px rgba(0,0,0,.45)}
+  .carta-sale::before{content:"";position:absolute;left:62px;top:0;bottom:0;width:3px;background:#E9A27A}
+  .carta-sale .saludo{position:absolute;left:92px;top:44px;font-family:Caveat;font-weight:700;font-size:138px;line-height:128px;color:#2B2622}
+  .carta-sale .deseos{position:absolute;left:92px;top:340px;font-family:Caveat;font-weight:700;font-size:74px;line-height:96px;color:#E85E00}
   .desliza{position:absolute;left:0;right:0;bottom:70px;text-align:center;font-weight:800;font-size:30px;letter-spacing:5px;color:#D2B480}
   /* cierre */
   .cinta{position:absolute;left:0;right:0;top:300px;height:30px;background:#D2B480}
@@ -63,7 +69,7 @@ function nieve(libres) {
 const sello = `<div class="sello"><img src="${ICONO}" alt=""></div>`;
 // lo que dice la carta en cada foto
 const CARTA = {
-  2: `Querido Papá Noel:<br><br>Este año<br>me porté bien.`,
+  2: `Primero lo primero:<br><br>este año<br>me porté bien.`,
   3: `Bueno…<br><s>muy</s> bastante bien.<br><br><span class="chica">Casi siempre.<br>La mayoría de los días.</span>`,
   4: `No te pido mucho.<br><br>Solo una caja<br>de <span class="naranja">Monte Riko</span>.`,
   5: `De 12. Surtida.<br>En papel dorado.<br><span class="chica">Y si sobra alguno, no<br>te prometo dejártelo<br>con la leche.</span>`,
@@ -71,12 +77,19 @@ const CARTA = {
 };
 const raiz = document.getElementById('raiz');
 if (n === 1) {
-  raiz.innerHTML = `<div class="hoja">${nieve([[60, 230, 1020, 480], [100, 540, 980, 1130]])}
+  // sobre abierto: atrás la solapa levantada y el fondo, en el medio la hoja, adelante el bolsillo
+  raiz.innerHTML = `<div class="hoja">${nieve([[90, 230, 990, 1240]])}
     <img class="marca" src="${LOGO}" alt="">
-    <div class="titulo">UNA CARTA PARA<br>PAPÁ NOEL</div>
-    <div class="sobre"><svg viewBox="0 0 840 540"><path d="M0 0 420 290 840 0" fill="#EADFCB" stroke="#D9C8AC" stroke-width="4"/></svg>
-      ${sello}<div class="dest">Para: Papá Noel<br><span style="font-size:48px">Polo Norte (o por ahí)</span></div></div>
-    <div class="desliza">ABRILA →</div></div>`;
+    <svg class="nieve" viewBox="0 0 1080 1350"><g transform="rotate(-2 540 1000)">
+      <path d="M100 800 540 520 980 800Z" fill="#E6D8BF" stroke="#D3C0A0" stroke-width="4" stroke-linejoin="round"/>
+      <rect x="100" y="800" width="880" height="420" rx="14" fill="#C9B593"/></g></svg>
+    <div class="carta-sale"><div class="saludo">Querido<br>Papá Noel:</div>
+      <div class="deseos">Esta es mi lista<br>de deseos para vos.</div></div>
+    <svg class="nieve" viewBox="0 0 1080 1350" style="filter:drop-shadow(0 -10px 24px rgba(0,0,0,.25))"><g transform="rotate(-2 540 1000)">
+      <path d="M100 800 540 856 980 800 980 1206Q980 1220 966 1220L114 1220Q100 1220 100 1206Z" fill="#F4ECDD"/>
+      <path d="M100 1220 540 1010 980 1220" fill="none" stroke="#DCCBAE" stroke-width="5" stroke-linejoin="round"/></g></svg>
+    <div class="sello" style="left:470px;top:925px;right:auto;bottom:auto">${'<img src="' + ICONO + '" alt="">'}</div>
+    <div class="desliza" style="bottom:38px">→</div></div>`;
 } else if (n <= 6) {
   raiz.innerHTML = `<div class="hoja">${nieve([[80, 170, 1000, 1220]])}
     <img class="marca" src="${LOGO}" alt="">

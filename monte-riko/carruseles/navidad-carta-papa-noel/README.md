@@ -7,8 +7,8 @@ Armado el 14 de diciembre 2026, a partir de un carrusel de ideas de @rnatzue que
 
 | # | Qué dice |
 |---|---|
-| 1 | Sobre con sello de la corona: "Una carta para Papá Noel" · "Para: Papá Noel, Polo Norte (o por ahí)" · "Abrila →" |
-| 2 | "Querido Papá Noel: Este año me porté bien." |
+| 1 | Sobre abierto con la carta saliendo: "Querido Papá Noel:" en grande y abajo, en naranja, "Esta es mi lista de deseos para vos." (idea de Tomás, 14/12) |
+| 2 | "Primero lo primero: este año me porté bien." |
 | 3 | "Bueno… ~~muy~~ bastante bien. Casi siempre. La mayoría de los días." |
 | 4 | "No te pido mucho. Solo una caja de Monte Riko." |
 | 5 | "De 12. Surtida. En papel dorado. Y si sobra alguno, no te prometo dejártelo con la leche." + foto de la caja: "esta, porfa" |
@@ -27,4 +27,4 @@ Pedila hasta el domingo 20 en monteriko.com.ar (link en la bio).
 
 ## Texto alternativo
 
-Una carta escrita a mano para Papá Noel: este año me porté bien, bueno, bastante bien. No te pido mucho, solo una caja de Monte Riko de 12, surtida, en papel dorado, con una foto de la caja pegada. Firma alguien que se lo merece. Cierra con la caja navideña, pedila hasta el domingo 20 en monteriko.com.ar.
+Un sobre abierto con una carta para Papá Noel: esta es mi lista de deseos para vos. Este año me porté bien, bueno, bastante bien. No te pido mucho, solo una caja de Monte Riko de 12, surtida, en papel dorado, con una foto de la caja pegada. Firma alguien que se lo merece. Cierra con la caja navideña, pedila hasta el domingo 20 en monteriko.com.ar.
