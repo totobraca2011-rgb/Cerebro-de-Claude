@@ -16,3 +16,12 @@ Contado por Tomás el 5 de noviembre 2026, para el reel 3D. Sirve para reels, hi
 8. **El baño:** baña cada alfajor con chocolate de repostería semiamargo, derretido en un bowl a 45 °C. No más, porque se quema, y si no llega queda pastoso. Lo saca enseguida y le quita el exceso para que la capa no quede muy gruesa. Lo deja secar sobre papel manteca.
 9. **Segundo baño abajo:** la parte de abajo, que queda desprolija, la pasa otra vez por el chocolate y la deja secar de nuevo, para que quede lisa y prolija.
 10. **Envolver:** cuando está seco, lo envuelve en papel dorado, le pone la etiqueta de valor nutricional abajo y el sticker de Monte Riko arriba.
+
+## La mermelada de frutos rojos del patagónico (Tomás, 14 de diciembre 2026)
+
+La hace Tomás. Ingredientes de una tanda:
+- 1 bolsa de 500 g de frutos rojos congelados **Solimeno** (arándanos, frambuesas y moras, sin aditivos; se hacen en Mar del Plata).
+- 400 g de azúcar blanca Ledesma.
+- 1 limón.
+
+Falta anotar: cuánto tiempo la cocina, cómo se da cuenta de que está lista, cuánta mermelada sale y para cuántos patagónicos alcanza. Lleva unos 10 g por alfajor.

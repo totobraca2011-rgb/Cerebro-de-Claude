@@ -86,3 +86,13 @@ Total del negocio: **$96.667,52** en efectivo. En el mismo ticket había un pist
   - 2 planchas de silicona perforadas Telaflex 30x40 a $17.250 cada una ($34.500). Son para hornear tapas: tenía una y se le perdió.
   - 2 tapers redondos de 3,2 L con tapa a $9.102,06 cada uno ($18.204,12), para bañar en chocolate.
 - **Chocolate de prueba:** le dieron otro chocolate que cuesta lo mismo que el Alpino que usa, y le pareció más rico y quizás de más calidad. Es solo para probar: si no hace falta, sigue con el Alpino. La marca es **Águila** (dato de Tomás, 17/11/2026).
+
+## Costo de la mermelada casera (14 de diciembre 2026)
+
+Receta en `../proceso.md`: 500 g de frutos rojos Solimeno, 400 g de azúcar Ledesma y 1 limón.
+- Frutos rojos Solimeno 500 g: unos $11.000 (Mercado Libre y Tualmacen, de $10.737 a $10.989; Mar Salvaje $12.995). En pack de 6 bolsas sale unos $9.200 a $10.200 cada una.
+- Azúcar: 400 g, unos $580 (a $1.450/kg; supuesto, no relevado para Ledesma).
+- Limón: unos $400 (supuesto, no relevado).
+- **Total por tanda: unos $12.000.**
+- Rinde (estimado, falta confirmarlo con Tomás): unos 650 g después de cocinar, o sea unos 65 patagónicos a 10 g cada uno. **Unos $185 de mermelada por patagónico**, contra unos $45 con la Emeth en balde de 5 kg.
+- La planilla todavía calcula la mermelada como comprada: falta cargar este costo.
