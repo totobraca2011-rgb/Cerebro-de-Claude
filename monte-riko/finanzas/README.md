@@ -26,7 +26,7 @@ Pedido de Tomás (13 de noviembre 2026): un agente experto que maneje la plata, 
 
 ## Receta por docena
 Masa (planilla 2025): harina 200 g, maicena 50 g, 1 huevo, manteca 100 g, azúcar 100 g, cacao 25 g, miel 25 g, extracto de malta 25 g, naranja 250 g, vainilla 5 ml, bicarbonato de sodio 2,5 g, bicarbonato de amonio 2,5 g, polvo de hornear 3,75 g y un chorrito de ron.
-Relleno y baño (Tomás, 13/11/2026): **55 g de dulce de leche y 20 g de chocolate por alfajor**. Patagónico: los mismos 55 g de dulce de leche más unos 10 g de mermelada por alfajor (Tomás, 15/11/2026).
+Relleno y baño (Tomás, 13/11/2026): **55 g de dulce de leche y 20 g de chocolate por alfajor**. Patagónico: los mismos 55 g de dulce de leche más unos 10 g de mermelada por alfajor (Tomás, 15/11/2026). La mermelada de frutos rojos la hace Tomás (14/12/2026); la receta todavía no está anotada, y en la planilla su costo sale del precio de una mermelada comprada.
 Envoltorio (planilla 2025): unos 2,5 g de papel metalizado, una calcomanía y una etiqueta nutricional por alfajor.
 
 ## Resultado (detalle en `costos.md`)
