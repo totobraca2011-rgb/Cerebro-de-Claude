@@ -48,7 +48,7 @@
     const boxesEl = document.getElementById('boxes');
     const addBtn = document.getElementById('add-box');
     const nombreEl = document.getElementById('nombre');
-    /* opción "Caja navideña" de las cajas. Desde el 18/12/2026 el script del <head> pone
+    /* opción "Caja navideña" de las cajas. Desde el 21/12/2026 el script del <head> pone
        .sin-navidad (ver FIN_NAVIDAD en index.html): la opción se esconde y deja de contar */
     const navidadEl = document.getElementById('navidad-check');
     const FIN_NAVIDAD = Date.parse(root.dataset.finNavidad || '');   /* la fecha vive en el <head> */

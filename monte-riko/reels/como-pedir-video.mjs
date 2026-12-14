@@ -74,7 +74,7 @@ iframe{width:${VW}px;height:${VH}px;border:0;transform:scale(${ESC});transform-o
 <div id="vent"><div id="barra"><i></i><i></i><i></i><div>monteriko.com.ar</div></div><div id="pantalla"><iframe src="/?video=${MODO}"></iframe><div id="onda"></div><svg id="mouse" viewBox="0 0 24 24"><path d="M3 2l17 11-7.6 1.2 4.4 7.4-3.3 1.9-4.3-7.5L3 21z" fill="#fff" stroke="#000" stroke-width="1.4" stroke-linejoin="round"/></svg></div></div>
 <div id="prog"></div><div id="marca"><img src="/assets/logo/monteriko-color.svg"></div><div id="velo"></div><div id="cartel"><div id="cpaso"></div><div id="ctexto"></div></div>
 <div class="tapa" id="intro"><img src="/assets/logo/monteriko-color.svg"><h1>${NAV ? "TU CAJA<br>NAVIDEÑA" : "CÓMO<br>PEDIR"}</h1><p>${NAV ? "Armala en un minuto" : "En un minuto, desde la página"}</p></div>
-<div class="tapa" id="outro" style="opacity:0;display:none"><img src="/assets/logo/monteriko-color.svg"><h1>¡LISTO!</h1><p>${NAV ? "Pedila hasta el 19 de diciembre" : "Disfrutalo hoy."}</p><p class="url">monteriko.com.ar</p></div>`;
+<div class="tapa" id="outro" style="opacity:0;display:none"><img src="/assets/logo/monteriko-color.svg"><h1>¡LISTO!</h1><p>${NAV ? "Pedila hasta el 20 de diciembre" : "Disfrutalo hoy."}</p><p class="url">monteriko.com.ar</p></div>`;
 await js(`document.head.innerHTML='<meta charset="utf-8"><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Rubik+Mono+One&family=Montserrat:wght@600;800&display=block">';document.body.innerHTML=${JSON.stringify(escenario)}`);
 await espera(4000);
 const F = "document.querySelector('iframe')";
