@@ -90,9 +90,9 @@ Total del negocio: **$96.667,52** en efectivo. En el mismo ticket había un pist
 ## Costo de la mermelada casera (14 de diciembre 2026)
 
 Receta en `../proceso.md`: 1 kg de frutos rojos Solimeno (2 bolsas de 500 g), 400 g de azúcar Ledesma y 1 limón.
-- Frutos rojos Solimeno: **precio sin confirmar**. El 14/12 un buscador dio unos $11.000 la bolsa de 500 g, pero al revisar las páginas no existían (404) o no mostraban Solimeno, y Mercado Libre no deja leer sus resultados. Hay que usar lo que paga Tomás. Mientras tanto, la cuenta de abajo usa $11.000 la bolsa ($22.000 por tanda) como supuesto.
+- Frutos rojos Solimeno: Tomás compró **un pack de 6 kg por unos $63.000** (de memoria, 14/12/2026), o sea unos $10.500 el kilo. Una tanda usa 1 kg: unos $10.500. Un pack alcanza para 6 tandas. (Los precios de internet del 14/12 no sirvieron: las páginas no existían o no mostraban Solimeno.)
 - Azúcar: 400 g, unos $580 (a $1.450/kg; supuesto, no relevado para Ledesma).
 - Limón: unos $400 (supuesto, no relevado).
-- **Total por tanda: unos $23.000** (con el precio de la fruta sin confirmar).
-- Rinde (estimado, falta confirmarlo con Tomás): alrededor de 1 kg después de cocinar, o sea unos 100 patagónicos a 10 g cada uno. **Unos $230 de mermelada por patagónico**, contra unos $45 con la Emeth en balde de 5 kg.
+- **Total por tanda: unos $11.500.**
+- Rinde (estimado, falta confirmarlo con Tomás): alrededor de 1 kg después de cocinar, o sea unos 100 patagónicos a 10 g cada uno. **Unos $115 de mermelada por patagónico**, contra unos $45 con la Emeth en balde de 5 kg.
 - La planilla todavía calcula la mermelada como comprada: falta cargar este costo.
