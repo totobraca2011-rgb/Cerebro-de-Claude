@@ -11,4 +11,5 @@ Portadas para las destacadas de @monteriko.oficial (noviembre 2026). Se arman en
 | `pedi-aca.jpg` | Pedí acá: una bolsa con la corona | Armada el 5 de noviembre 2026; falta que Tomás la vea |
 | `precios.jpg` | Precios: una etiqueta de precio con la corona | Armada el 6 de noviembre 2026; falta que Tomás la vea |
 | `envios.jpg` | Envíos: un camioncito con la corona en la caja | Armada el 6 de noviembre 2026; falta que Tomás la vea |
+| `como-pedir.jpg` | Cómo pedir: ventana de la página con la corona y el mouse haciendo clic, como el video guía (`?s=5`) | Armada el 14 de diciembre 2026 |
 | `ustedes.jpg` | Ustedes: historias de clientes con los alfajores. Corazón con la corona | Armada el 18 de noviembre 2026; falta que Tomás la vea |

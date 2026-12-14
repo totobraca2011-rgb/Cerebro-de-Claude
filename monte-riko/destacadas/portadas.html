@@ -54,6 +54,17 @@
   </svg>
 </section>
 
+<!-- 5 · Cómo pedir: ventana de la página naranja con la corona y el mouse haciendo clic (como el video guía) -->
+<section>
+  <svg class="icono" width="620" height="620" viewBox="0 0 620 620">
+    <rect x="40" y="90" width="500" height="400" rx="40" fill="#FF6900"/>
+    <rect x="40" y="170" width="500" height="10" fill="#000"/>
+    <circle cx="95" cy="130" r="16" fill="#000"/><circle cx="145" cy="130" r="16" fill="#000"/><circle cx="195" cy="130" r="16" fill="#000"/>
+    <image href="../logo/Monteriko-icono-negro-v03.svg" x="160" y="215" width="236" height="221"/>
+    <path transform="translate(372 318) scale(10)" d="M3 2l17 11-7.6 1.2 4.4 7.4-3.3 1.9-4.3-7.5L3 21z" fill="#FF6900" stroke="#000" stroke-width="3.4" stroke-linejoin="round" paint-order="stroke"/>
+  </svg>
+</section>
+
 <script>
   var n = Number(new URLSearchParams(location.search).get('s')) || 1;
   document.querySelectorAll('section')[n - 1].classList.add('activa');
