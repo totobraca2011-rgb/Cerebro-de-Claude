@@ -1,4 +1,5 @@
-// Historias de Navidad 2026: toma la plantilla de luces y arma las placas con Edge. Uso: node armar.mjs
+// Historias de Navidad 2026: toma la plantilla de luces y arma las placas con Edge.
+// Uso: node armar.mjs (lunes 14) · node armar.mjs jueves (portada del reel) · node armar.mjs sabado (quedan 2 días)
 import { readFileSync, writeFileSync, unlinkSync } from "fs";
 import { execFileSync } from "child_process";
 import { pathToFileURL, fileURLToPath } from "url";
@@ -8,13 +9,24 @@ const AQUI = dirname(fileURLToPath(import.meta.url));
 const EDGE = "C:/Program Files (x86)/Microsoft/Edge/Application/msedge.exe";
 
 // foto, título, bajada, etiqueta naranja, texto arriba o abajo, encuadre de la foto
-const PLACAS = [
+const TANDAS = {};
+TANDAS.jueves = [
+  // portada del reel "cómo pedir tu caja navideña": el texto queda en el centro para que se lea en la grilla
+  { n: "reel-portada", img: "fotos-originales/caja-cuatro-alfajores", t: "ASÍ PEDÍS TU CAJA NAVIDEÑA", s: "En un minuto, desde el celu.", pos: "arriba", enc: "50% 70%", baja: "760", fin: "1700" },
+];
+TANDAS.sabado = [
+  { n: "sabado-1", img: "fotos-originales/feria-cajas-alfajores", t: "QUEDAN 2 DÍAS", s: "Para pedir tu caja navideña.", pos: "arriba", enc: "50% 50%", baja: "620", fin: "1380" },
+  { n: "sabado-2", img: "fotos-originales/mano-alfajor-frente", t: "¿TODAVÍA NO TENÉS EL REGALO?", s: "Tranqui, todavía llegás.", pos: "arriba", enc: "50% 45%", baja: "700", fin: "1500" },
+  { n: "sabado-3", img: "fotos-originales/alfajor-papel-dorado", t: "PEDILA HASTA MAÑANA", s: "Domingo 20, en monteriko.com.ar\nPapel dorado, caja especial y galletitas.", pos: "arriba", enc: "50% 50%", baja: "830", fin: "1450" },
+];
+const PLACAS_LUNES = [
   { n: "navidad-1", img: "fotos-originales/alfajor-luz-mesa", t: "¿YA SABÉS QUÉ VAS A REGALAR?", s: "Pensá en alguien que se lo merezca.", pos: "arriba", enc: "50% 50%" },
   { n: "navidad-2", img: "fotos-originales/termo-playa-skyline-mdp", t: "PARA EL QUE ESTÁ LEJOS", s: "Un pedacito de Mardel,\nesté donde esté.", pos: "arriba", enc: "55% 50%", baja: "300" },
   { n: "navidad-3", img: "fotos-originales/alfajor-partido-mitades", t: "PARA EL QUE ESTÁ AL LADO", s: "Tu vieja, tu amigo,\nesa persona que siempre está.", pos: "abajo", enc: "50% 50%" },
   { n: "navidad-4", img: "fotos-originales/caja-cuatro-alfajores", t: "UNA CAJA PARA REGALAR", s: "De esas que se abren\ny sacan una sonrisa.", pos: "arriba", enc: "50% 70%", baja: "760", fin: "1480" },
   { n: "navidad-5", img: "fotos-originales/alfajor-partido-abierto", t: "¿A QUIÉN SE LA VAS A REGALAR?", s: "Armá la caja en monteriko.com.ar\nHasta el domingo 20.", pos: "arriba", enc: "50% 35%", baja: "640", fin: "1430" },
 ];
+const PLACAS = TANDAS[process.argv[2]] || PLACAS_LUNES;
 
 let html = readFileSync(join(AQUI, "../historias-noviembre/nube/navidad-luces.html"), "utf8");
 html = html
