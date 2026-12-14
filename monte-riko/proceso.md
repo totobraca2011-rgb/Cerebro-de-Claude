@@ -20,7 +20,7 @@ Contado por Tomás el 5 de noviembre 2026, para el reel 3D. Sirve para reels, hi
 ## La mermelada de frutos rojos del patagónico (Tomás, 14 de diciembre 2026)
 
 La hace Tomás. Ingredientes de una tanda:
-- 1 bolsa de 500 g de frutos rojos congelados **Solimeno** (arándanos, frambuesas y moras, sin aditivos; se hacen en Mar del Plata).
+- 1 kg de frutos rojos congelados **Solimeno**, o sea 2 bolsas de 500 g (arándanos, frambuesas y moras, sin aditivos; se hacen en Mar del Plata).
 - 400 g de azúcar blanca Ledesma.
 - 1 limón.
 
