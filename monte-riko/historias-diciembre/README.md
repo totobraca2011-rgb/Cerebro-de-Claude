@@ -28,3 +28,23 @@ Se rearman con `node armar.mjs jueves` y `node armar.mjs sabado`.
 | `sabado-1.jpg` | Quedan 2 días | Cuenta regresiva al domingo 20, abajo |
 | `sabado-2.jpg` | ¿Todavía no tenés el regalo? | Encuesta "¿Ya lo tenés? Sí / Todavía no" |
 | `sabado-3.jpg` | Pedila hasta mañana | Enlace a monteriko.com.ar |
+
+## Miércoles 16, jueves 17 y viernes 18 (armadas el 15 de diciembre 2026, falta que Tomás las apruebe)
+
+Tomás pidió historias todos los días hasta el domingo. Tres por día, para subir a las 12:00 desde la app. Mismo estilo que las del sábado. Se rearman con `node armar.mjs miercoles-historias`, `jueves-historias` y `viernes-historias` (desde esta fecha `armar.mjs` también corre en la nube, con el Chromium de Playwright).
+
+| Placa | Texto | Sticker sugerido |
+|---|---|---|
+| `miercoles-1.jpg` | ¿Ya le escribiste a Papá Noel? Nosotros sí. A las 18 la ves en el feed. | Ninguno |
+| `miercoles-2.jpg` | ¿Qué le vas a pedir? | Encuesta "La de 6 / La de 12", abajo |
+| `miercoles-3.jpg` | La caja navideña, hasta el domingo 20 | Enlace a monteriko.com.ar, abajo |
+| `jueves-1.jpg` | Pedir te lleva un minuto. A las 18 te mostramos cómo. | Ninguno |
+| `jueves-2.jpg` | ¿Marplatense o patagónico? | Encuesta "Marplatense / Patagónico", abajo, sobre lo gris |
+| `jueves-3.jpg` | Armala en monteriko.com.ar | Enlace a monteriko.com.ar, abajo |
+| `viernes-1.jpg` | Así se arma tu caja. A las 18, en el feed. | Ninguno |
+| `viernes-2.jpg` | ¿Para quién es tu caja? | Caja de preguntas, abajo |
+| `viernes-3.jpg` | Quedan 3 días | Cuenta regresiva al domingo 20 y enlace, sobre el mar |
+
+- A la noche de cada día, compartir la publicación del feed con un comentario (no pelada): miércoles "Mandásela a quien te tiene que hacer el regalo 👀"; jueves "Así de fácil"; viernes "Ya están saliendo".
+- `viernes-1` anuncia el reel de Tomás armando las cajas: si no llega a grabarlo, cambiar la segunda línea o no subirla.
+- Las respuestas de la caja de preguntas del viernes sirven para las historias del sábado y domingo (contar para quién es el regalo, como pidió Tomás el 13/12).
