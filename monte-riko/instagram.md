@@ -57,6 +57,15 @@ Claude los hizo desde Chrome a pedido de Tomás, que se tuvo que ir y dijo "camb
 13. ~~Pedidos para eventos~~: sí los toma (14/11/2026). Se suma al contenido (por ejemplo, una historia o post de "cajas para tu evento").
 14. Mirar "Ver insights" del reel de noviembre 2025: cuánta gente llegó y cuántos no lo seguían.
 
+### Qué funcionó y qué no (auditoría con Metricool, 18 de diciembre 2026)
+Tomás: "no está funcionando", con todo por debajo de 400 vistas y las historias sin ningún mensaje. Datos del 3/11 al 17/12 (15 reels y 6 posts):
+- **El mejor por lejos es el reel donde aparece él contando quién está detrás (3/11):** 5.296 vistas, 192 me gusta y **64 compartidos**. Es 4 veces la mediana de los reels (1.304). El segundo es el del proceso a mano (11/11): 1.751 vistas y 14 compartidos.
+- Los reels de producto lindo (el marplatense, subido 6 veces como prueba) llegan a unas 1.200-1.800 personas, pero casi nadie los comparte (0 a 2) y no traen pedidos.
+- **Lo que menos anda es lo que parece publicidad:** "así sale cada pedido" (121-619 vistas) y "así de fácil pedís tu caja navideña" (17/12: 89 vistas; el 79% lo pasó en los primeros 3 segundos).
+- En diciembre casi no hubo reels: fueron 3 carruseles navideños, que llegaron a 64-124 personas, o sea solo a seguidores. Por eso la caída.
+- Las ventas de diciembre (18/12) fueron todas en persona.
+- **Recomendación de Claude (18/12/2026, falta que Tomás decida):** volver a reels con Tomás en cámara, contando su historia y el proceso, y dejar de publicar posts que se vean como publicidad. Se arma en Trello cuando Tomás elija.
+
 ### Metricool (30 de octubre 2026)
 - Las estadísticas de cada post y reel vienen vacías: Metricool no trajo nada de antes de conectarse, ni siquiera el reel de febrero. Por eso no sirve para saber qué posts funcionaron.
 - Qué funcionó se saca de las estadísticas de cada post en Instagram.
