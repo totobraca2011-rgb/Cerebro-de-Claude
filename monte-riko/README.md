@@ -17,6 +17,7 @@ Alfajores artesanales de Mar del Plata, hechos por Tomás Bracamonte.
 | `reels/tanda-prueba.md` | Tanda de 10 reels de prueba "El alfajor por dentro": ganchos, calendario y cómo se elige el que gana (10 de noviembre 2026) |
 | `carruseles/` | Carruseles armados para Instagram. Su `README.md` tiene el estilo que llevan todos (VOX) |
 | `reels/` | Guiones y armado de cada reel |
+| `reels/guiones-enero-2027.md` | 12 guiones de reels para enero 2027, con Tomás a cámara (18 de diciembre 2026, borrador para que Tomás corrija) |
 | `reels/estadisticas.md` | Estadísticas de cada reel (lo que importa: cuánto tiempo lo miran) y las próximas versiones a probar (14 de noviembre 2026) |
 | `navidad-2026.md` | Navidad 2026: lo que hizo Tomás en 2025 (cajas con cinta dorada y galletitas de regalo), ideas para este año y lo que falta definir (23 de noviembre 2026) |
 | `whatsapp-asistente.md` | Asistente de WhatsApp para atender clientes: cómo trabaja, qué sabe, cómo se conecta y qué falta decidir (10 de noviembre 2026) |
