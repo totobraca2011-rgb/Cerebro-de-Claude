@@ -59,7 +59,7 @@ Cada lunes, el tablero de 5 minutos de `finanzas/plan-crecimiento.md`: docenas v
 Enero en Mar del Plata: el chocolate se marca. Entregas rápidas, la caja a la sombra, y no dejar alfajores en el auto. Si un anfitrión los guarda varios días, que sea en un lugar fresco.
 
 ## Decisiones que faltan (Tomás)
-1. **Precio de enero:** ¿sube la docena antes de la temporada o queda en $31.900? (Opción del contador: $33.900; detalle en `finanzas/plan-crecimiento.md`.)
+1. **Precio de enero:** Tomás dijo que sí a subir la docena a $33.900 (20/12/2026). Falta decidir la media docena y los sueltos, porque si no suben, 12 sueltos ($33.600) o 2 medias docenas ($33.000) salen más baratos que la docena. Hasta que se decida todo junto, los precios publicados no se tocan.
 2. ¿Le hacés precio a los anfitriones? ¿Cuánto?
 3. ¿Conocés a alguien que alquile en verano para empezar?
 4. ¿Cuándo tenés el micrófono para grabar los reels?
