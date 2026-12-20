@@ -2,6 +2,8 @@
 
 Pedido de Tomás (22/11/2026): un plan con las ventas que hacen falta para tener los gastos al día y para escalar el negocio. Lo armó el contador con la planilla del 22/11/2026 (pestañas Costos, Resumen, Ventas y Gastos) y la regla de reparto de cada venta (`README.md`).
 
+**Plan completo para escalar (20/12/2026):** `monte-riko/plan-escalar.md` usa estas mismas metas y suma lo que hace falta en cada escalón (permisos, gente, sistemas) hasta que el negocio ande sin Tomás.
+
 **Ojo:** los costos son estimados (la receta tiene cantidades sin pesar). Cuando cambie el costo de la docena, los precios o los gastos fijos, se recalculan estos números.
 
 ## La cuenta de base
