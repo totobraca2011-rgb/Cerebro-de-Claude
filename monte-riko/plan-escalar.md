@@ -80,6 +80,6 @@ Un negocio "anda solo" cuando otros **venden** y otros **producen**, y vos mirá
 | Reserva Monte Riko y reserva Inversiones | Escalones 2 y 3: papeles y herramientas |
 
 ## Próximo paso (de a uno)
-1. **Ahora, verano 2027:** escalón 1. Meta de enero: 10 docenas. Turistas, cajas para Reyes y reels del alfajor por dentro.
+1. **Ahora, verano 2027:** escalón 1. Meta de enero: 10 docenas. El plan está en `ventas-enero-2027.md`. Turistas, cajas para Reyes y reels del alfajor por dentro.
 2. **En paralelo, sin apuro:** averiguar el carnet de manipulador en General Pueyrredon (cuánto cuesta, desde qué edad y cuándo hay cursos).
 3. **Pesar la receta** una tanda, gramo por gramo: mejora el costo de la planilla y prepara el escalón 4.
