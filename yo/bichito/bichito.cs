@@ -58,6 +58,7 @@ namespace Bichito
         readonly Forms.NotifyIcon tray;
         readonly Forms.ContextMenuStrip menu;
         readonly string log, settings;
+        readonly string notes = Path.Combine(Environment.GetFolderPath(Environment.SpecialFolder.UserProfile), ".claude", "bichito");
         readonly uint ownPid = (uint)Process.GetCurrentProcess().Id;
         IntPtr claude = IntPtr.Zero;
         int n;
@@ -171,11 +172,32 @@ namespace Bichito
             return unchecked((uint)Environment.TickCount - i.Time) / 1000.0;
         }
 
+        /// Claude Code deja un papelito por chat mientras trabaja (ver avisar.ps1).
+        /// Si lo cortan no avisa: por eso, tras 3 minutos sin novedades en el chat, no cuenta.
+        bool IsClaudeWorking()
+        {
+            try
+            {
+                if (!Directory.Exists(notes)) return false;
+                DateTime since = DateTime.UtcNow - TimeSpan.FromMinutes(3);
+                foreach (string note in Directory.GetFiles(notes, "*.txt"))
+                {
+                    if (File.GetLastWriteTimeUtc(note) > since) return true;
+                    string chat = File.ReadAllText(note, Encoding.UTF8).Trim();
+                    if (chat != "" && File.Exists(chat) && File.GetLastWriteTimeUtc(chat) > since) return true;
+                }
+            }
+            catch (IOException) { return pet.IsWorking; }
+            catch (UnauthorizedAccessException) { return pet.IsWorking; }
+            return false;
+        }
+
         void Tick()
         {
             n++;
             if ((!isShown || n % 5 == 1) && !(isDown && isShown)) { SetShown(FindClaude()); if (isShown) CheckHello(); }
             if (!isShown || claude == IntPtr.Zero) return;
+            if (n % 12 == 0) pet.IsWorking = IsClaudeWorking();
             Native.RECT r;
             if (Native.DwmGetWindowAttribute(claude, 9, out r, 16) != 0 && !Native.GetWindowRect(claude, out r)) return;
             Point a = Convert(r.Left, r.Top, false), b = Convert(r.Right, r.Bottom, false), c = CursorPoint();

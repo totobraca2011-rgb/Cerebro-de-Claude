@@ -72,6 +72,16 @@ namespace Bichito
             var caught = Fresh(2); caught.Prank(new Point(600, 450), true); Until(caught, () => caught.Cursor.HasValue); caught.LetCursorGo(); caught.Step(AW, AH, null);
             Check(!caught.Cursor.HasValue && caught.IsFalling, "si tironeás, lo suelta en el acto");
 
+            var job = Fresh(4); job.IsQuiet = true; Until(job, () => job.Doing == Act.Sleep); job.IsWorking = true; Go(job, 10);
+            Check(job.Doing == Act.Work, "si está durmiendo y Claude trabaja, se despierta y saca la compu");
+            double jx = job.X, jy = job.Y; Go(job, 20000);
+            Check(job.Doing == Act.Work && job.X == jx && job.Y == jy, "mientras Claude trabaja se queda tecleando");
+            job.IsWorking = false; Go(job, 40); Check(job.Doing != Act.Work, "al terminar guarda la compu");
+            var tossed = Fresh(1); tossed.IsWorking = true; Go(tossed, 60); tossed.Grab(tossed.X + 30, tossed.Y + 20); Hold(tossed, 600, 100, 15);
+            Check(tossed.Doing == Act.None, "trabajando también se puede agarrar");
+            tossed.Release(); while (tossed.IsFalling) tossed.Step(AW, AH, null); bool wasOut = tossed.Doing == Act.Knocked; Go(tossed, 260);
+            Check(wasOut && tossed.Doing == Act.Work, "tras el golpe se levanta y sigue trabajando");
+
             Sheet(png);
             Console.WriteLine(bad.Count == 0 ? "TODO BIEN" : "FALLARON " + bad.Count);
             return bad.Count;
@@ -92,6 +102,8 @@ namespace Bichito
                     var p = Fresh(seed); p.IsQuiet = true; Until(p, () => p.Doing == act); Go(p, act == Act.Sleep ? 90 : act == Act.Paddle ? 24 : 20);
                     if (p.Doing == act && !p.HasBrick) { snap(act == Act.Bored ? "Aburrido" : act == Act.Paddle ? "Jueguitos" : "Siesta", p); break; }
                 }
+            var l1 = Fresh(1); l1.X = 500; l1.IsWorking = true; Go(l1, 14); snap("Saca la compu", l1); Go(l1, 40); snap("Tecleando", l1);
+            var l2 = Fresh(1); l2.IsWorking = true; Go(l2, 54); snap("Tecleando (borde derecho)", l2);
             var t = Fresh(2); t.Prank(new Point(600, 450), true); Until(t, () => t.Doing == Act.Heist); Go(t, 20); snap("Roba el mouse", t);
             var c2 = Fresh(2); c2.Prank(new Point(600, 450), false); Until(c2, () => c2.Doing == Act.Cover); Go(c2, 10); snap("Tapa algo", c2);
             var s = Fresh(5); s.Say("Dicen que los de chocolate blanco van más rápido."); s.Step(AW, AH, null); snap("Habla", s);

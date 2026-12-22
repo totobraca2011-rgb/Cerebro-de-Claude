@@ -10,7 +10,7 @@ Mascota pixelada parecida a la de Claude Code. La pidió Tomás el 22/12/2026.
 - **Vida propia:** se aburre, hace jueguitos con la paleta, duerme con burbujas de zzz.
 - **Bromas:** cada 30 a 60 minutos (la primera, después de 15) roba el mouse unos 3 segundos o se para donde Tomás está mirando. Nunca hace clic, y suelta el mouse si Tomás tironea o aprieta un botón.
 - **Frases:** cada 5 a 10 minutos, sacadas de `frases.txt`. No usa IA ni internet, así que no gasta créditos.
-- **Falta:** que saque la compu cuando Claude trabaja (pide un cambio en la configuración de Claude Code).
+- **La compu:** la saca cuando Claude Code trabaja y la guarda al terminar. `avisos.mjs` puso los avisos en `~/.claude/settings.json` (`node avisos.mjs --quitar` los saca) y `avisar.ps1` deja o borra un papelito por chat en `~/.claude/bichito/`. Si Tomás corta el pedido no llega el aviso de fin: la guarda sola tras 3 minutos sin novedades. No funciona con el chat común de Claude, solo con Claude Code en la compu. Si se mueve esta carpeta, hay que correr de nuevo `avisos.mjs` y `arranque.ps1`.
 - **Código:** `mascota.cs` (qué hace y cómo se dibuja), `bichito.cs` (la ventana), `pruebas.cs`. Para probarlo: `powershell -STA -ExecutionPolicy Bypass -File bichito.ps1 -Probar lamina.png`.
 
 ## Versión del chat (`version-chat/`)

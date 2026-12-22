@@ -6,25 +6,26 @@ using System.Windows.Media;
 
 namespace Bichito
 {
-    public enum Act { None, Bored, Paddle, Sleep, Knocked, Cover, Heist }
+    public enum Act { None, Bored, Paddle, Sleep, Knocked, Cover, Heist, Work }
 
     public class Pet
     {
         public const double P = 3;                    // tamaño de un píxel del dibujo
         public const double W = 24 * P, H = 16 * P;
         const int Land = 12;
+        const int Lid = 24;                           // cuadros que tarda en sacar o guardar la compu
         const double HardFall = 300;                  // de más alto que esto, queda tirado
         static readonly double[] Squash = { 0, 0.8, 0.4, -0.6, -1.2, -0.8, 0.8, 2.4, 4, 4.8, 4.8, 4 };
 
         public double X, Y, AreaW, AreaH;
-        public bool IsPlaced, IsHeld, IsFalling, IsPinned, HasBrick, IsHanging, IsJumping, IsQuiet;
+        public bool IsPlaced, IsHeld, IsFalling, IsPinned, HasBrick, IsHanging, IsJumping, IsQuiet, IsWorking;
         public Act Doing;
         public string Said;
         public Point? Cursor;                         // si no es nulo, dónde quiere llevar el mouse
         public string[] Phrases = { "¿Un matecito?" };
 
         readonly Random rnd;
-        int n, land, wait, look, t, frames, walk, wave, sayLeft, actLeft, a, talkIn, prankIn, bounce;
+        int n, land, wait, look, t, frames, walk, wave, lid, sayLeft, actLeft, a, talkIn, prankIn, bounce;
         double fromX, fromY, toX, toY, vx, vy, lean, leanV, speed, throwX, gripX, gripY, fallFrom, heistX, heistY, bounceH;
         bool isDusty, isBlinking, toBrick, isThrown, isFlipped;
         Act next;
@@ -45,12 +46,12 @@ namespace Bichito
         public void Say(string text) { Said = text; sayLeft = 60 + text.Length * 3; }
         public void Greet() { if (Doing != Act.None) Stop(); wave = 100; walk = 0; wait = Math.Max(wait, 150); Say("¡Hola Tomy!"); }
 
-        void Stop() { Doing = Act.None; Cursor = null; a = 0; }
+        void Stop() { Doing = Act.None; Cursor = null; a = 0; lid = 0; }
         void Start(Act act, int ticks)
         {
             Doing = act; actLeft = ticks; a = 0; walk = 0; land = 0; bounce = 0; bounceH = 14;
             // La paleta va para el lado donde hay lugar.
-            isFlipped = act == Act.Paddle && X + W + 40 > AreaW;
+            isFlipped = (act == Act.Paddle || act == Act.Work) && X + W + 40 > AreaW;
         }
 
         public void Grab(double x, double y)
@@ -89,6 +90,7 @@ namespace Bichito
         {
             if (Doing == Act.Knocked) { Say("Dejame un ratito..."); return; }
             if (Doing == Act.Sleep) { Stop(); Say("¡¿Eh?! No dormía."); wait = Ticks(6, 10); return; }
+            if (Doing == Act.Work) { Say("¡Pará, que estoy laburando!"); return; }
             Stop(); IsPinned = false; walk = 0; wait = 0; next = Act.None;
         }
 
@@ -152,6 +154,10 @@ namespace Bichito
             isBlinking = n % 95 < 4;
             if (n % 45 == 0) look = rnd.Next(-1, 2);
 
+            // Cuando Claude trabaja, deja lo que esté haciendo y saca la compu.
+            bool canWork = Doing == Act.None || Doing == Act.Bored || Doing == Act.Paddle || Doing == Act.Sleep;
+            if (IsWorking && canWork && !IsHanging && wave == 0 && land == 0) Start(Act.Work, 0);
+
             if (Doing != Act.None) { Perform(); return true; }
 
             if (!IsQuiet && --talkIn <= 0 && Said == null)
@@ -188,6 +194,12 @@ namespace Bichito
         void Perform()
         {
             a++; actLeft--;
+            if (Doing == Act.Work)
+            {
+                lid = Math.Min(Lid, Math.Max(0, lid + (IsWorking ? 1 : -1)));
+                if (lid == 0) { Stop(); wait = Ticks(9, 18); }
+                return;
+            }
             if (Doing == Act.Paddle && a % 18 == 0) { bounce++; bounceH = 10 + rnd.NextDouble() * 8; }
             if (Doing == Act.Heist)
             {
@@ -232,7 +244,7 @@ namespace Bichito
 
         // ---- Dibujo ----
         static readonly Brush Skin = Make("#D87756"), Light = Make("#E8977A"), Shade = Make("#BE664A"), Eye = Make("#1A0F0B"), White = Make("#FFFFFF"),
-            Dust = Make("#9A958C"), Wood = Make("#8A5A3C"), Dark = Make("#5E3A26"), Paper = Make("#FFF4E6"), Ink = Make("#3B2417"), Red = Make("#C93A3A"), Star = Make("#F5C84B"), Bubble = Make("#CFE6F5"), Sea = Make("#3E6C8C");
+            Dust = Make("#9A958C"), Wood = Make("#8A5A3C"), Dark = Make("#5E3A26"), Paper = Make("#FFF4E6"), Ink = Make("#3B2417"), Red = Make("#C93A3A"), Star = Make("#F5C84B"), Bubble = Make("#CFE6F5"), Sea = Make("#3E6C8C"), Grey = Make("#8E9095"), Glow = Make("#BFE3F2");
         static Brush Make(string c) { var b = new SolidColorBrush((Color)ColorConverter.ConvertFromString(c)); b.Freeze(); return b; }
 
         DrawingContext dc;
@@ -281,9 +293,10 @@ namespace Bichito
             if (Doing == Act.Knocked) { dc.PushTransform(new ScaleTransform(1, -1, 0, H / 2)); Lying(); dc.Pop(); Stars(); }
             else
             {
-                if (isFlipped && Doing == Act.Paddle) dc.PushTransform(new ScaleTransform(-1, 1, W / 2, 0));
+                bool isMirrored = isFlipped && (Doing == Act.Paddle || Doing == Act.Work);
+                if (isMirrored) dc.PushTransform(new ScaleTransform(-1, 1, W / 2, 0));
                 Figure();
-                if (isFlipped && Doing == Act.Paddle) dc.Pop();
+                if (isMirrored) dc.Pop();
             }
             if (Doing == Act.Sleep) Snore();
             if (Said != null) Balloon();
@@ -333,6 +346,7 @@ namespace Bichito
                 if (Doing == Act.Heist) { Px(10, 7, 4, 1, Eye); Px(10.5, 8, 3, 1, Red); }
                 return;
             }
+            if (Doing == Act.Work && lid == Lid) { Typing(); return; }
             if (Doing == Act.Sleep)
             {
                 double breath = Math.Sin(a * 0.07) * 0.5 + 0.5;
@@ -352,7 +366,7 @@ namespace Bichito
             double sigh = isBored ? 0.67 : 0;
             Body(sq + sigh, fat, 0);
             Arm(-fat, 4 + sq + sigh * 2, true);
-            if (isPaddle) Paddle(); else Arm(20 + fat, isUp ? 0 : 4 + sq + sigh * 2, false);
+            if (isPaddle) Paddle(); else if (Doing == Act.Work) Laptop(); else Arm(20 + fat, isUp ? 0 : 4 + sq + sigh * 2, false);
             string face = isBored ? "aburrido" : wave > 0 || Doing == Act.Cover ? "feliz" : isBlinking ? "cerrados" : "";
             double lookY = isPaddle ? -0.67 : 0, lookX = isPaddle ? 1.34 : isBored ? (a / 40 % 2 == 0 ? 0.67 : -0.67) : look;
             Eyes(4 + lookX, 3 + sq + sigh + lookY, face);
@@ -376,6 +390,38 @@ namespace Bichito
             Px(25.5, y + 1, 7, 1, Red); Px(25, y + 2, 8, 0.67, Dark);
             double ball = y - 1.4 - bounceH * 4 * k * (1 - k), bx = 28 + Math.Sin(bounce * 1.7) * (0.5 - Math.Abs(k - 0.5)) * 2;
             Px(bx + 0.34, ball, 1.34, 2, White); Px(bx, ball + 0.34, 2, 1.34, White);
+        }
+
+        void Laptop()
+        {
+            // La saca con la mano en alto y la va abriendo.
+            double open = 7 * Math.Min(1, lid / (Lid * 0.6));
+            Arm(20, -0.5, false);
+            Px(21, -1.8, 6.5, 1, Grey); Px(26.5, -1.8 - open, 1, open, Grey); Px(25.8, -1.4 - open, 0.7, Math.Max(0, open - 1), Glow);
+        }
+
+        void Typing()
+        {
+            // De costado, con la compu en el piso.
+            double tap = a % 8 < 4 ? 0 : 1;
+            foreach (double l in new[] { 1.0, 5.6, 10.8, 14.6 }) { Px(l, 12, 2, 2, l < 2 ? Shade : Skin); Px(l - 1, 14, 2, 2, Shade); }
+            int[] inset = { 2, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1 };
+            for (int r = 0; r < 12; r++)
+            {
+                double x = inset[r], w = 17.5 - inset[r] * 2;
+                Px(x, r, w, 1, r == 0 ? Light : r > 10 ? Shade : Skin);
+                if (r > 0) Px(x, r, 4.4 - x, 1, Shade);
+            }
+            Px(17.5, 5.4, 3, 1, Light); Px(17.5, 6.4, 3.4, 2.4, Skin); Px(17.5, 8.8, 3, 0.8, Shade);
+            foreach (double e in new[] { 6.6, 14.2 })
+            {
+                if (isBlinking) Px(e - 0.5, 5, 3, 0.67, Eye);
+                else { Px(e, 3, 2, 3, Eye); Px(e + 1, 3, 1, 1, White); }
+            }
+            Px(10, 8, 2.4, 0.8, Eye);
+            Px(18.6, 15, 7, 1, Grey);
+            for (int i = 0; i < 8; i++) { Px(24.6 + i * 0.67, 14.2 - i * 0.9, 1.2, 1, Grey); if (i > 0) Px(23.9 + i * 0.67, 14.2 - i * 0.9, 0.8, 1, Glow); }
+            Px(17.6, 11 + tap, 4, 1, Skin); Px(17.6, 12 + tap, 4.4, 2, Shade);
         }
 
         void Snore()
