@@ -73,5 +73,5 @@ Tomás prefiere escuchar en vez de leer todo. Para hablar usa Windows + H, y en 
 - **Qué se puede desde Chrome (octubre 2026):** la bio (Editar perfil) y el nombre (Centro de cuentas, que a veces cuelga la pestaña aunque guarde). Desde la compu **no** se puede cambiar el link, fijar ni archivar: eso va en la app del celu. Tampoco conviene editar destacadas: la lista de historias aparece vacía y se podría vaciar.
 - **Metricool (octubre 2026):** no trae estadísticas de lo publicado antes de conectarse. Para cargar un post necesita la foto o el video en un link público: las fotos de monteriko.com.ar sirven; los videos del repo no, porque es privado.
 
-## Bichito de escritorio (diciembre 2026, en prueba)
-Mascota pixelada que pasea sobre la ventana de Claude. Se abre con doble clic en `yo/bichito/Abrir bichito.vbs`; detalles y pendientes en `yo/bichito/README.md`.
+## Bichito de escritorio (diciembre 2026)
+Mascota pixelada que pasea sobre la ventana de Claude. Arranca solo con Windows; a mano, doble clic en `yo/bichito/Abrir bichito.vbs`; detalles y pendientes en `yo/bichito/README.md`.
