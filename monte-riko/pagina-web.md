@@ -33,7 +33,7 @@ Cada corrección suya se suma acá. Los generales están en `yo/perfil.md`, "Su 
 - **Descuentos:** en una sola caja por pedido, la primera, nunca en los sueltos, y que se aclare en el texto (23/12/2026).
 - **Lo que se escribe se comprueba solo y al toque,** con la respuesta al lado del campo. A WhatsApp llega solo lo ya resuelto (23/12/2026).
 - **Toda promo explica en una línea, a simple vista, cómo se consigue** (23/12/2026).
-- **Lo que hace comprar más** (como "Sumar otra caja") va grande, de ancho completo, con un signo + y un ejemplo ("¿Docena y media? Sumá una media docena."). Él mismo no lo veía cuando era un botón con borde (23/12/2026).
+- **Lo que hace comprar más** (como "Sumar otra caja") va grande, de ancho completo y con un signo +, **sin textito abajo**: el botón solo tiene que alcanzar (Tomás lo sacó el 23/12/2026). Él mismo no lo veía cuando era un botón con borde (23/12/2026).
 - **Campos:** con el nombre justo, sin aclaraciones como "(opcional)" (23/12/2026).
 
 ## Cómo se trabaja el diseño

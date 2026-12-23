@@ -603,9 +603,7 @@ html:not(.sin-navidad) .hero, html:not(.sin-entregas) .hero { min-height: calc(1
 .sumar[aria-disabled="true"] { opacity: .6; cursor: default; transform: none; }
 .sumar__mas { flex: none; display: grid; place-items: center; width: 54px; height: 54px; border-radius: 50%; background: var(--naranja); color: var(--ink); }
 .sumar__mas svg { fill: none; stroke: currentColor; stroke-width: 3.5; stroke-linecap: round; }
-.sumar__txt { min-width: 0; display: grid; gap: 2px; }
-.sumar__tit { font-weight: 800; font-size: var(--t-m); line-height: 1.2; }
-.sumar__nota { font-weight: 600; font-size: var(--t-xs); line-height: 1.35; }
+.sumar__tit { min-width: 0; font-weight: 800; font-size: var(--t-m); line-height: 1.2; }
 @media (hover: hover) and (pointer: fine) { .sumar:not([aria-disabled="true"]):hover { background: #000; } }
 @media (max-width: 350px) { .sumar { gap: 10px; padding-inline: 12px; } .sumar__mas { width: 46px; height: 46px; } .sumar__tit { font-size: 18px; } }
 html:not(.js) .builder, html:not(.js) .order__lede--js, html:not(.js) .order__direct { display: none; }
