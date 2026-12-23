@@ -43,17 +43,19 @@ Si una semana hay competencia, se achica el cupo o no hay tanda, y se avisa ante
 ## La tarjeta y el código (23/12/2026)
 **Decidido por Tomás:** la tarjeta primero conecta con el cliente y recién al final vende, tiene que verse sí o sí, y el premio por subir una historia se usa en la página.
 - **Que se vea:** va arriba de los alfajores, no abajo ni al costado, y tapa casi toda la caja. El sticker de cierre avisa que adentro hay algo escrito para el cliente.
-- **Cómo funciona (propuesta):** el cliente sube la historia y etiqueta a @monteriko.oficial → Tomás le manda por privado un código (por ejemplo, RIKO-07) → en la página lo escribe en "¿Tenés un código?" → el código llega en el mensaje de WhatsApp → Tomás lo tacha de su lista y suma el premio.
-- **La página no pide datos personales:** solo el código. Pedir nombre, mail o teléfono obligaría a sumar una política de privacidad. El código no se comprueba solo: lo confirma Tomás al ver el pedido.
-- **Cada código se usa una vez**, con media docena o docena, hasta el 28 de febrero. En la lista van códigos, no nombres.
-- **El premio, a decidir por Tomás:** un alfajor de regalo cuesta unos $1.128 (estimado); un 10% menos en la docena de $31.900 son $3.190. Claude recomienda el alfajor.
+- **El premio (decidido por Tomás):** 10% de descuento en la próxima compra por la página. En la docena de $31.900 son $3.190.
+- **Cómo funciona:** el cliente sube la historia y etiqueta a @monteriko.oficial → Tomás le manda por privado un código único y cómo se usa → lo escribe en la página → el descuento aparece en el total y en el mensaje de WhatsApp → cuando Tomás cobra, el código queda usado.
+- **Para que no se repita:** Tomás quiere que la página pida datos. Claude propone otra forma, porque con otro mail o teléfono se podría repetir igual, y guardar datos obliga a sumar una política de privacidad: un código distinto por persona, difícil de adivinar (por ejemplo, RIKO-7K4P), en una pestaña "Códigos" de la planilla. La página le pregunta a la planilla si está libre, usado o vencido. **Falta que Tomás elija.**
+- **Reglas propuestas:** vale una vez, para media docena o docena, por 60 días.
 - **Se mide:** cajas entregadas, historias recibidas y códigos usados.
-- **Falta:** el "sí" al texto y al premio, los archivos de la tarjeta y los stickers que ya tiene Tomás, y armar el campo del código en la página (se publica con "subilo").
+- **Falta:** los archivos de la tarjeta y los stickers que ya tiene Tomás, y armar el campo del código (cambia la página, que se publica con "subilo", y el programa de la planilla, que Tomás tiene que actualizar).
 
-**Texto propuesto:**
-- Frente: "Pará. Antes de morder, leé esto."
-- Dorso: "Soy Tomás. Esta caja no salió de una fábrica: la hice yo, alfajor por alfajor, en mi casa de Mar del Plata. Gracias por elegirla. Ahora sí, mordé. Y si lo filmás, etiquetame en @monteriko.oficial, que quiero ver tu cara."
-- Al final, más chico: "Te mando un código para monteriko.com.ar: en tu próxima caja va un alfajor de regalo."
+**Texto de la tarjeta** (dorso escrito por Tomás; Claude corrigió tildes y propuso frente y final, falta el "sí"):
+- Frente: "Pará. Antes de abrir, leé esto."
+- Dorso: "Soy Tomás. Esta caja está hecha 100% a mano por mí, alfajor por alfajor, con mucha dedicación. Gracias por elegirla. Ahora sí, abrila y disfrutalos. Si subís una historia de los alfajores y etiquetás a @monteriko.oficial, me ayudás un montón."
+- Final: "Y yo te lo agradezco con un código: 10% de descuento en tu próxima compra en monteriko.com.ar."
+
+**Mensaje con el código:** "¡Gracias por la historia! Este es tu código: {{código}}. Entrá a monteriko.com.ar, armá tu caja, escribilo donde dice '¿Tenés un código?' y te descuenta el 10%. Sirve una sola vez, hasta el {{fecha}}."
 
 ## De dónde salen las 10 docenas
 | Fuente | Qué hacés | Docenas (estimado) |

@@ -10,12 +10,12 @@ Pedido de Tomás (23/12/2026): las historias de todo enero, pensadas para vender
 Tomás: las últimas historias no tuvieron vistas, me gusta, votos, preguntas ni pedidos. Metricool no trae ningún dato de historias, así que los números hay que verlos en el celu.
 - **Suposición de Claude:** parecían publicidad. En los reels pasa lo mismo: el de Tomás a cámara hizo 5.296 vistas y el que explicaba cómo pedir la caja navideña, 104.
 - **Cambio:** en vez de 3 placas diseñadas, 1 a 3 historias hechas en el momento con el celu: foto o video corto de Tomás, su mano o la cocina, con el texto escrito en Instagram. Las placas quedan solo para abrir reservas, avisar cuánto queda y cerrar.
-- **Hilo que se sigue:** el verano de un pibe que entrena taekwondo a la mañana y hace alfajores a la tarde. Cada día se cuenta cómo sigue la tanda.
+- **Hilo que se sigue:** la tanda de la semana, contada por el que la hace: masas, horno, baño, cajas y entregas. **Sin taekwondo:** Tomás no quiere mezclar su vida personal con la marca (23/12/2026).
 - **Encuestas:** una cada 2 o 3 días y sobre algo que Tomás después hace de verdad ("¿qué sabor hago más esta semana?").
 - **Dos tipos distintos:** las que filma Tomás (casi todas) y las placas para vender (diseñadas por Claude, 2 o 3 por semana: abre, quedan {{cuántas}}, cierra).
-- **Qué filma:** algo que está pasando, de 5 a 10 segundos, con una sola frase escrita. Ideas: el bolso de taekwondo y "Primero esto. Después, 6 docenas"; las manos con harina y el pelo mojado de entrenar; partir un alfajor; algo que salió mal; la caja en la mano antes de entregarla; él probando uno.
-- **El entrenamiento no se explica:** una historia a la mañana en el dojang y otra a la tarde en la cocina. La gente une las dos.
-- **Domingo 24/1, campus de taekwondo (a confirmar):** ese día las historias son del campus, con permiso de quienes salgan. Las reservas de esa tanda se cierran el sábado 23.
+- **Qué filma:** algo que está pasando, de 5 a 10 segundos, con una sola frase escrita. Ideas: las manos con harina; la masa saliendo del freezer; el baño de chocolate; partir un alfajor; algo que salió mal; la caja en la mano antes de entregarla; él probando uno.
+- **Domingo 24/1, campus de taekwondo (a confirmar):** ese día no hay historias, o va una filmada antes. Las reservas de esa tanda se cierran el sábado 23.
+- **Placas para vender:** a Tomás le gustan pero duda de que funcionen. Se prueban 2 o 3 por semana y se comparan con las filmadas: si no traen respuestas, el aviso se escribe sobre un video de las cajas.
 - **Prueba:** del 11 al 24 de enero. Se anotan las vistas de la primera y de la última historia del día y las respuestas. Si no mejora, se cambia otra vez.
 - El calendario de abajo es una lista de temas, no placas para armar.
 
