@@ -5,7 +5,7 @@ Pedido de Tomás (18 de diciembre 2026): 12 reels para enero, hablando él a cá
 **Estado:** borrador, sin revisar por Tomás.
 
 ## Cómo están armados
-- Martes, jueves y sábado a las 18:00 (sábados 10:00), del 5 al 30 de enero.
+- Martes, jueves y sábado a las 18:00 (sábados 10:00), del 12 de enero al 6 de febrero (corridos una semana el 23/12/2026 por el viaje a Brasil).
 - Un tema por reel, de 25 a 40 segundos. Los tiempos están calculados a mano (unas 2,7 palabras por segundo): las herramientas de la skill no corrieron porque en la compu no está Python.
 - Siempre arranca con tu cara y la frase fuerte en el primer segundo. Nada de "hola, soy Tomás" al principio: tu nombre va al final, como en el reel de octubre.
 - Cambiá de lugar o de plano en cada frase (cocina, mate, horno, escritorio, piano), como hiciste en "Quién está detrás".
@@ -16,22 +16,22 @@ Pedido de Tomás (18 de diciembre 2026): 12 reels para enero, hablando él a cá
 ## Calendario
 | # | Fecha | Tema | Tipo |
 |---|---|---|---|
-| 1 | Mar 5/1 | Todo arrancó en un recreo | Tu historia |
-| 2 | Jue 7/1 | Una docena me lleva una hora | Proceso con tu voz |
-| 3 | Sáb 9/1 | Si estás de vacaciones en Mardel | Temporada |
-| 4 | Mar 12/1 | Perdí la única plancha que tenía | Lo que salió mal |
-| 5 | Jue 14/1 | No sabía ni anotar lo que vendía | Motivacional, como el de octubre |
-| 6 | Sáb 16/1 | El secreto del patagónico | Producto contado por vos |
-| 7 | Mar 19/1 | Cuánto me queda de cada alfajor | Números reales (decidí si lo querés mostrar) |
-| 8 | Jue 21/1 | Lo hago, lo envuelvo y te lo llevo yo | Detrás de escena |
-| 9 | Sáb 23/1 | 3 errores que cometí con Monte Riko | Lista |
-| 10 | Mar 26/1 | Lo que nadie te dice del chocolate | Proceso con tu voz |
-| 11 | Jue 28/1 | Este es mi local. Por ahora | El sueño |
-| 12 | Sáb 30/1 | Así me fue en mi primer verano | Cierre del mes con números |
+| 1 | Mar 12/1 | Todo arrancó en un recreo | Tu historia |
+| 2 | Jue 14/1 | Una docena me lleva una hora | Proceso con tu voz |
+| 3 | Sáb 16/1 | Si estás de vacaciones en Mardel | Temporada |
+| 4 | Mar 19/1 | Perdí la única plancha que tenía | Lo que salió mal |
+| 5 | Jue 21/1 | No sabía ni anotar lo que vendía | Motivacional, como el de octubre |
+| 6 | Sáb 23/1 | El secreto del patagónico | Producto contado por vos |
+| 7 | Mar 26/1 | Cuánto me queda de cada alfajor | Números reales (decidí si lo querés mostrar) |
+| 8 | Jue 28/1 | Lo hago, lo envuelvo y te lo llevo yo | Detrás de escena |
+| 9 | Sáb 30/1 | 3 errores que cometí con Monte Riko | Lista |
+| 10 | Mar 2/2 | Lo que nadie te dice del chocolate | Proceso con tu voz |
+| 11 | Jue 4/2 | Este es mi local. Por ahora | El sueño |
+| 12 | Sáb 6/2 | Así me fue en mi primer verano | Cierre del mes con números |
 
 ---
 
-## 1 · Martes 5/1 · Todo arrancó en un recreo
+## 1 · Martes 12/1 · Todo arrancó en un recreo
 **Gancho dicho:** "Mis primeros alfajores los vendí en un recreo."
 **En pantalla:** VENDÍ EN UN RECREO
 **Duración:** unos 32 s
@@ -49,7 +49,7 @@ Pedido de Tomás (18 de diciembre 2026): 12 reels para enero, hablando él a cá
 
 ---
 
-## 2 · Jueves 7/1 · Una docena me lleva una hora
+## 2 · Jueves 14/1 · Una docena me lleva una hora
 **Gancho dicho:** "Una docena de alfajores me lleva una hora de trabajo."
 **En pantalla:** 1 DOCENA = 1 HORA
 **Duración:** unos 35 s (voz tuya encima del proceso; podés grabar la voz aparte)
@@ -68,7 +68,7 @@ Pedido de Tomás (18 de diciembre 2026): 12 reels para enero, hablando él a cá
 
 ---
 
-## 3 · Sábado 9/1 · Si estás de vacaciones en Mardel
+## 3 · Sábado 16/1 · Si estás de vacaciones en Mardel
 **Gancho dicho:** "Si estás de vacaciones en Mardel, no te vuelvas sin probar esto."
 **En pantalla:** ¿DE VACACIONES EN MARDEL?
 **Duración:** unos 28 s
@@ -85,7 +85,7 @@ Pedido de Tomás (18 de diciembre 2026): 12 reels para enero, hablando él a cá
 
 ---
 
-## 4 · Martes 12/1 · Perdí la única plancha que tenía
+## 4 · Martes 19/1 · Perdí la única plancha que tenía
 **Gancho dicho:** "Perdí la única plancha que tenía para hornear las tapas."
 **En pantalla:** PERDÍ MI ÚNICA PLANCHA
 **Duración:** unos 30 s
@@ -102,7 +102,7 @@ Pedido de Tomás (18 de diciembre 2026): 12 reels para enero, hablando él a cá
 
 ---
 
-## 5 · Jueves 14/1 · No sabía ni anotar lo que vendía
+## 5 · Jueves 21/1 · No sabía ni anotar lo que vendía
 **Gancho dicho:** "No necesitás saber de negocios para empezar uno."
 **En pantalla:** NO SABÍA NADA DE NEGOCIOS
 **Duración:** unos 34 s (en el estilo de "Quién está detrás": mate, cocina, varios lugares)
@@ -120,7 +120,7 @@ Pedido de Tomás (18 de diciembre 2026): 12 reels para enero, hablando él a cá
 
 ---
 
-## 6 · Sábado 16/1 · El secreto del patagónico
+## 6 · Sábado 23/1 · El secreto del patagónico
 **Gancho dicho:** "El patagónico tiene algo que no se ve desde afuera."
 **En pantalla:** LO QUE NO SE VE
 **Duración:** unos 28 s
@@ -137,7 +137,7 @@ Pedido de Tomás (18 de diciembre 2026): 12 reels para enero, hablando él a cá
 
 ---
 
-## 7 · Martes 19/1 · Cuánto me queda de cada alfajor
+## 7 · Martes 26/1 · Cuánto me queda de cada alfajor
 **Antes de grabarlo:** decidí si querés mostrar tus números. Si no, cambialo por otro tema. Los números de abajo son los de la planilla (diciembre 2026, estimados).
 **Gancho dicho:** "Te cuento cuánto me queda de cada alfajor que vendo."
 **En pantalla:** ¿CUÁNTO GANO POR ALFAJOR?
@@ -156,7 +156,7 @@ Pedido de Tomás (18 de diciembre 2026): 12 reels para enero, hablando él a cá
 
 ---
 
-## 8 · Jueves 21/1 · Lo hago, lo envuelvo y te lo llevo yo
+## 8 · Jueves 28/1 · Lo hago, lo envuelvo y te lo llevo yo
 **Gancho dicho:** "Este alfajor lo hice yo, lo envolví yo y te lo llevo yo."
 **En pantalla:** LO HICE YO
 **Duración:** unos 27 s
@@ -173,7 +173,7 @@ Pedido de Tomás (18 de diciembre 2026): 12 reels para enero, hablando él a cá
 
 ---
 
-## 9 · Sábado 23/1 · 3 errores que cometí con Monte Riko
+## 9 · Sábado 30/1 · 3 errores que cometí con Monte Riko
 **Gancho dicho:** "Tres errores que cometí con Monte Riko, para que no los cometas vos."
 **En pantalla:** 3 ERRORES QUE COMETÍ
 **Duración:** unos 35 s
@@ -190,7 +190,7 @@ Pedido de Tomás (18 de diciembre 2026): 12 reels para enero, hablando él a cá
 
 ---
 
-## 10 · Martes 26/1 · Lo que nadie te dice del chocolate
+## 10 · Martes 2/2 · Lo que nadie te dice del chocolate
 **Gancho dicho:** "Si el chocolate pasa los cuarenta y cinco grados, se te quema."
 **En pantalla:** 45 °C. NI UNO MÁS
 **Duración:** unos 30 s
@@ -207,7 +207,7 @@ Pedido de Tomás (18 de diciembre 2026): 12 reels para enero, hablando él a cá
 
 ---
 
-## 11 · Jueves 28/1 · Este es mi local. Por ahora
+## 11 · Jueves 4/2 · Este es mi local. Por ahora
 **Gancho dicho:** "Este es el local de Monte Riko." (pausa) "Por ahora."
 **En pantalla:** MI LOCAL (POR AHORA)
 **Duración:** unos 32 s
@@ -225,7 +225,7 @@ Pedido de Tomás (18 de diciembre 2026): 12 reels para enero, hablando él a cá
 
 ---
 
-## 12 · Sábado 30/1 · Así me fue en mi primer verano
+## 12 · Sábado 6/2 · Así me fue en mi primer verano
 **Antes de grabarlo:** el 29/1 le pedís a Claude los números de enero de la planilla y se completan.
 **Gancho dicho:** "Así me fue en mi primer verano vendiendo alfajores."
 **En pantalla:** MI PRIMER VERANO

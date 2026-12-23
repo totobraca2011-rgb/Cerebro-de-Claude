@@ -1,13 +1,13 @@
 # Plan de ventas de enero 2027 (20 de diciembre 2026)
 
-**Ojo (23/12/2026):** Tomás está de viaje del 27/12 al 10/1, sin producir ni entregar. Este plan se rehace para arrancar el 11 de enero.
+**Rehecho el 23/12/2026 por el viaje de Tomás a Brasil (27/12 al 10/1):** se produce y entrega desde el lunes 11 de enero, y las metas van hasta el 7 de febrero.
 
 Pedido de Tomás (20/12/2026): antes de averiguar papeles, enfocarse en vender en enero. Es el escalón 1 del plan para escalar (`plan-escalar.md`).
 
 **Estado:** borrador. Faltan las decisiones de Tomás que están al final.
 
 ## La meta
-**10 docenas en enero**, unas 2,5 por semana. Hoy vendés unas 2 por mes, así que es multiplicar por cinco: se logra sumando varias fuentes chicas, no con una sola.
+**10 docenas entre el 11 de enero y el 7 de febrero**, unas 2,5 por semana. Hoy vendés unas 2 por mes, así que es multiplicar por cinco: se logra sumando varias fuentes chicas, no con una sola.
 - Producción: son 2 tandas en el mes. Con tus herramientas te alcanza.
 - Plata: 10 docenas dejan unos $88.000 para Monte Riko (estimado), más del doble de los gastos fijos ($36.029).
 - Insumos: antes de cada tanda, unos $85.000 en Reponer insumos para 6 docenas (estimado).
@@ -16,6 +16,16 @@ Pedido de Tomás (20/12/2026): antes de averiguar papeles, enfocarse en vender e
 
 ## Cómo se vende: una tanda por semana con cupo (23/12/2026)
 Cada semana hay una tanda de 6 docenas, con pedidos hasta el domingo a la noche. En las historias contás cuántas cajas quedan, con el número real. Sabés cuánto comprar antes de hornear, no sobra nada y la gente pide antes para no quedarse sin caja. Si una semana se llena, se suma otra tanda. Las historias de todo el mes están en `historias-enero/README.md`. **Los días de la tanda: a confirmar por Tomás.**
+
+## Reservas durante el viaje (23/12/2026, propuesta de Claude)
+- **Se abren el lunes 4 de enero, no antes:** así nadie espera más de 9 a 12 días. Antes de esa fecha, el que quiere comprar queda anotado para que Tomás le avise primero.
+- **Cupo de 4 docenas**, aunque la tanda sea de 6: las otras 2 quedan de colchón por si algo sale mal, y si sale todo bien se venden en la semana.
+- **Se promete un rango:** "entre el miércoles 13 y el sábado 16", nunca un día exacto.
+- **No se cobra nada hasta volver.** El lunes 11 se confirma cada reserva por WhatsApp y ahí se cobra. Si algo se complica, no hay plata que devolver.
+- **Calendario:** dom 10 vuelve, lun 11 compras y masas, mar 12 horneado y armado, mié 13 a sáb 16 entregas.
+- **Si se atrasa:** avisar antes de la fecha y ofrecer elegir entre otra fecha o cancelar.
+- **Si se llena:** lista para la tanda siguiente (entregas del 20 al 23), no se agranda el cupo.
+- **La página** sigue tomando pedidos y no avisa la fecha de entrega: falta poner un aviso (se publica solo si Tomás dice "subilo").
 
 ## De dónde salen las 10 docenas
 | Fuente | Qué hacés | Docenas (estimado) |
@@ -29,12 +39,12 @@ Cada semana hay una tanda de 6 docenas, con pedidos hasta el domingo a la noche.
 Las cantidades son una suposición para repartir la meta: todavía no hay un enero anterior anotado para comparar.
 
 ### 1. Turistas
-- Los reels de `reels/guiones-enero-2027.md` (martes, jueves y sábado) están en borrador: **hace falta que los revises y que tengas el micrófono** antes del 5/1. Es lo que más frena enero.
+- Los reels de `reels/guiones-enero-2027.md` (martes, jueves y sábado) están en borrador: **hace falta que los revises y que tengas el micrófono** antes del 12/1. Es lo que más frena enero.
 - Historias todos los días, con una encuesta o una caja de preguntas y la salida directa al WhatsApp.
 - En la descripción y en las historias: "Si estás de vacaciones en Mardel, te lo llevo". Usá #mardelplata y el lugar (la ubicación) en cada publicación, porque el turista busca por ahí.
 
 ### 2. Los que ya compraron
-- La primera semana de enero, un mensaje corto desde tu WhatsApp: "¿Qué tal estuvieron los alfajores? En enero sigo haciendo, si querés una caja avisame".
+- Desde el 4 de enero, un mensaje corto desde tu WhatsApp: "¿Qué tal estuvieron los alfajores? La próxima tanda la entrego del 13 al 16 de enero, si querés una caja avisame".
 - Sus datos no se guardan en el Cerebro: escribiles desde tu celu.
 
 ### 3. Anfitriones de alquileres de verano
@@ -54,11 +64,13 @@ Las cantidades son una suposición para repartir la meta: todavía no hay un ene
 ## Semana por semana
 | Semana | Qué se hace | Meta |
 |---|---|---|
-| 28/12 al 3/1 | Preparar: decidir el precio de enero, revisar los reels, comprar cajas, papel y stickers (no se vencen), imprimir la tarjeta "te lo mandamos" | Lo que salga |
-| 4 al 10/1 | Mensaje a los que ya compraron. Arrancan los reels (5/1). Hablar con los primeros 3 anfitriones | 2 docenas |
-| 11 al 17/1 | Seguir con los anfitriones. Reel "Si estás de vacaciones en Mardel" en historias otra vez | 2,5 docenas |
-| 18 al 24/1 | Segunda vuelta a los que compraron en enero. Revisar los pedidos web | 2,5 docenas |
-| 25 al 31/1 | Cierre del mes con números (reel 12) | 3 docenas |
+| 24 al 26/12 | Antes de irse: dejar listas las placas del viaje y el aviso en la página | - |
+| 27/12 al 3/1 | De viaje: historias de antojo, sin tomar reservas | - |
+| 4 al 10/1 | De viaje: se abren las reservas de la primera tanda y se le escribe a los que ya compraron | 4 docenas reservadas como máximo |
+| 11 al 17/1 | Primera tanda. Arrancan los reels (12/1) | 2 docenas |
+| 18 al 24/1 | Hablar con los primeros 3 anfitriones | 2,5 docenas |
+| 25 al 31/1 | Segunda vuelta a los que compraron. Revisar los pedidos web | 2,5 docenas |
+| 1 al 7/2 | Carnaval y reservas de San Valentín | 3 docenas |
 
 Cada lunes, el tablero de 5 minutos de `finanzas/plan-crecimiento.md`: docenas vendidas contra la meta de la semana. Si una semana queda corta, la siguiente se empuja la fuente que más anduvo.
 
