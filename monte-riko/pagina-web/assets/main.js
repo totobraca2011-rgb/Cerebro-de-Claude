@@ -434,11 +434,13 @@
         codigoEl.addEventListener('input', () => {
           turno++; clearTimeout(espera); ocupado('');
           poner(false, '');
-          if (pelar(codigoEl.value).length === 4) espera = setTimeout(comprobar, 250);
+          if (pelar(codigoEl.value).length === 4) { ocupado('espera'); espera = setTimeout(comprobar, 250); }
         });
         /* si pega el mensaje entero, se saca el código de adentro */
         codigoEl.addEventListener('paste', (e) => {
-          const m = /RIKO[^A-Z0-9]*([A-Z0-9]{4})(?![A-Z0-9])/i.exec((e.clipboardData && e.clipboardData.getData('text')) || '');
+          const t = (e.clipboardData && e.clipboardData.getData('text')) || '';
+          /* primero con guion: si no, "Monte Riko. Este es..." parecería el código RIKO-ESTE */
+          const m = /RIKO\s?[-–—]\s?([A-Z0-9]{4})(?![A-Z0-9])/i.exec(t) || /RIKO[^A-Z0-9]*([A-Z0-9]{4})(?![A-Z0-9])/i.exec(t);
           if (!m) return;
           e.preventDefault(); turno++; clearTimeout(espera); ocupado('');
           codigoEl.value = 'RIKO-' + m[1].toUpperCase();
