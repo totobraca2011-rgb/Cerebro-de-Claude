@@ -562,14 +562,18 @@ html:not(.sin-navidad) .hero, html:not(.sin-entregas) .hero { min-height: calc(1
 .code__disc svg, .code__flecha { fill: none; stroke: currentColor; stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
 .code__title { flex: 1; min-width: 0; font-weight: 800; font-size: var(--t-m); line-height: 1.2; }
 .code__flecha { flex: none; transition: transform 200ms var(--ease-out); }
-.code[open] .code__flecha { transform: rotate(180deg); }
+.code details[open] .code__flecha { transform: rotate(180deg); }
 .code.is-ok .code__disc { background: var(--naranja); color: var(--ink); }
 .code.is-ok .code__pct { display: none; }
 .code.is-ok .code__disc svg { display: block; }
 @media (hover: hover) and (pointer: fine) { .code summary:hover .code__title { text-decoration: underline; text-underline-offset: .2em; } }
 @media (prefers-reduced-motion: reduce) { .code__flecha { transition: none; } }
 .code__field { padding: 4px 16px 16px; }
-@media (max-width: 350px) { .code summary { gap: 10px; padding-inline: 12px; } .code__disc { width: 46px; height: 46px; } .code__pct { font-size: 15px; } .code__title { font-size: 17px; } .code__field { padding-inline: 12px; } }
+/* cómo se consigue un código: siempre a la vista, aunque el cupón esté cerrado */
+.code__como { padding: 12px 16px 14px; border-top: 2px dashed var(--ink); font-size: var(--t-xs); font-weight: 500; line-height: 1.4; text-wrap: pretty; }
+.code__como strong { font-weight: 800; }
+.code.is-ok .code__como { display: none; }
+@media (max-width: 350px) { .code summary { gap: 10px; padding-inline: 12px; } .code__disc { width: 46px; height: 46px; } .code__pct { font-size: 15px; } .code__title { font-size: 17px; } .code__field, .code__como { padding-inline: 12px; } }
 .code__field label { display: block; }
 .code__row { display: flex; flex-wrap: wrap; gap: 8px; max-width: 420px; }
 .code__row input { flex: 1 1 150px; width: auto; min-width: 0; text-transform: uppercase; }

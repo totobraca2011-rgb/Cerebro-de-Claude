@@ -231,6 +231,24 @@
           <h3 class="builder__step" id="cajas-title">Cajas</h3>
           <p class="builder__hint">Media docena $16.500 · docena $31.900. Repartí los sabores como quieras. Viajan a todo el país.</p>
           <div class="builder__boxes" id="boxes"></div>
+          <div class="code" id="codigo-caja">
+            <details>
+            <summary>
+              <span class="code__disc" aria-hidden="true"><span class="code__pct">10%</span><svg viewBox="0 0 24 24" width="26" height="26" focusable="false"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg></span>
+              <span class="code__title" id="codigo-titulo">¿Tenés un código?</span>
+              <svg class="code__flecha" viewBox="0 0 24 24" width="24" height="24" aria-hidden="true" focusable="false"><path d="m6 9.5 6 6 6-6"/></svg>
+            </summary>
+            <div class="builder__field code__field">
+              <label for="codigo" id="codigo-rotulo">Escribilo y te descontamos el 10% de las cajas</label>
+              <div class="code__row">
+                <input id="codigo" name="codigo" type="text" autocomplete="off" autocapitalize="characters" spellcheck="false" maxlength="20" placeholder="RIKO-XXXX" enterkeyhint="done" aria-describedby="codigo-estado">
+                <button type="button" class="button button--ink" id="codigo-boton" hidden>Quitar</button>
+              </div>
+              <p class="code__status" id="codigo-estado" role="status"></p>
+            </div>
+            </details>
+            <p class="code__como"><strong>¿No tenés?</strong> Cuando te llegue tu caja, subí una historia, etiquetá a <strong>@monteriko.oficial</strong> y te mandamos uno.</p>
+          </div>
           <button type="button" class="button button--line" id="add-box">Sumar otra caja</button>
         </div>
 
@@ -254,22 +272,6 @@
             <label><input type="radio" name="entrega-cajas" value="Retiro en Mar del Plata (a coordinar)"><span>Retiro en Mar del Plata</span></label>
           </div>
         </fieldset>
-
-        <details class="code" id="codigo-caja">
-          <summary>
-            <span class="code__disc" aria-hidden="true"><span class="code__pct">10%</span><svg viewBox="0 0 24 24" width="26" height="26" focusable="false"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg></span>
-            <span class="code__title" id="codigo-titulo">¿Tenés un código?</span>
-            <svg class="code__flecha" viewBox="0 0 24 24" width="24" height="24" aria-hidden="true" focusable="false"><path d="m6 9.5 6 6 6-6"/></svg>
-          </summary>
-          <div class="builder__field code__field">
-            <label for="codigo" id="codigo-rotulo">Escribilo y te descontamos el 10% de las cajas</label>
-            <div class="code__row">
-              <input id="codigo" name="codigo" type="text" autocomplete="off" autocapitalize="characters" spellcheck="false" maxlength="20" placeholder="RIKO-XXXX" enterkeyhint="done" aria-describedby="codigo-estado">
-              <button type="button" class="button button--ink" id="codigo-boton" hidden>Quitar</button>
-            </div>
-            <p class="code__status" id="codigo-estado" role="status"></p>
-          </div>
-        </details>
 
         <div class="builder__out">
           <div>

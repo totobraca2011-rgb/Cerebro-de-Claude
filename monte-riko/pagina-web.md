@@ -32,6 +32,7 @@ Cada corrección suya se suma acá. Los generales están en `yo/perfil.md`, "Su 
 - **Promos y códigos:** en un bloque que resalte sobre el naranja, como el cupón, no en un link chico (23/12/2026).
 - **Descuentos:** solo en las cajas, nunca en los sueltos, y que se aclare en el texto (23/12/2026).
 - **Lo que se escribe se comprueba solo y al toque,** con la respuesta al lado del campo. A WhatsApp llega solo lo ya resuelto (23/12/2026).
+- **Toda promo explica en una línea, a simple vista, cómo se consigue** (23/12/2026).
 - **Campos:** con el nombre justo, sin aclaraciones como "(opcional)" (23/12/2026).
 
 ## Cómo se trabaja el diseño
@@ -65,6 +66,7 @@ Con el kit de diseño, que está en este Cerebro (ver `diseno/README.md`):
 - **Para que no se repita:** después de cada publicación, Claude abre monteriko.com.ar y comprueba el cambio, y le pide a Tomás que lo mire en una ventana de incógnito. Falta sumar al hosting la indicación de que el navegador pida siempre la versión nueva (necesita "subilo").
 
 ## Código de descuento (23 de diciembre 2026, falta el "subilo")
+- **Lugar (propuesta del 23/12/2026, falta que Tomás elija):** pegado abajo de las cajas y antes de "Sumar otra caja". Tomás lo pidió adentro de "Caja 1"; Claude recomendó afuera porque el 10% vale para todas las cajas y, si se quita la caja 1, se iría el cupón. Siempre a la vista dice cómo se consigue un código: subir una historia y etiquetar.
 - En Cajas, un cupón arena con borde cortado y un disco "10%" (Tomás pidió que se viera más, 23/12/2026). Plegado: "¿Tenés un código?". Apenas el código está completo, la página le pregunta sola a la planilla y contesta ahí mismo: válido (baja el 10% del total), usado, vencido o no existe. No hay botón de aplicar. Si pega el mensaje entero, saca el código de adentro. Mientras se comprueba no deja mandar el pedido, así no sale sin el descuento. Al mensaje de WhatsApp solo llega un código ya comprobado (pedido de Tomás, 23/12/2026: "a confirmar" confundía). Si la planilla no contesta, avisa y ofrece "Reintentar". No pide datos personales. El descuento es solo para las cajas (Tomás lo confirmó el 23/12/2026): los sueltos no cambian.
 - Antes de publicarlo hay que instalar el programa de la planilla (`finanzas/README.md`, "Códigos de descuento").
 - Aprobado por `auditor-visual` y `auditor-tecnico`. De paso se arregló que el armador se salía del cuadro naranja en pantallas de menos de 350 px. La vista previa usa códigos de prueba (RIKO-7K4P válido, RIKO-USAD usado, RIKO-VENC vencido), porque ahí no se puede hablar con la planilla: son solo de esa copia y no están en `main.js`.
