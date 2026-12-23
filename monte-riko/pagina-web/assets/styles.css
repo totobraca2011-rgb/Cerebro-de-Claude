@@ -561,7 +561,7 @@ html:not(.sin-navidad) .hero { min-height: calc(100svh - 44px); }
 .code__row input::placeholder { color: var(--muted); opacity: 1; }
 .code__row input[aria-invalid="true"] { border-width: 4px; padding: 0 20px; }
 .code__row .button { flex: none; min-height: 52px; padding: 0 24px; }
-.code__row .button[aria-disabled="true"] { cursor: default; }
+.code__row .button[hidden] { display: none; }
 .code__status { font-size: var(--t-xs); font-weight: 700; margin-top: 8px; min-height: 1.5em; }
 .builder__out { display: grid; gap: 18px; }
 .builder__total { display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 16px; font-weight: 700; font-size: 15px; }

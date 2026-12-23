@@ -57,9 +57,10 @@ Con el kit de diseño, que está en este Cerebro (ver `diseno/README.md`):
 - **Para que no se repita:** después de cada publicación, Claude abre monteriko.com.ar y comprueba el cambio, y le pide a Tomás que lo mire en una ventana de incógnito. Falta sumar al hosting la indicación de que el navegador pida siempre la versión nueva (necesita "subilo").
 
 ## Código de descuento (23 de diciembre 2026, falta el "subilo")
-- En Cajas, plegado: "¿Tenés un código?". Le pregunta a la planilla si está activo, usado o vencido, baja el 10% del total y lo suma al mensaje. Si la planilla no contesta, el código va como "a confirmar" y no descuenta. No pide datos personales. Los sueltos no tienen descuento.
+- En Cajas, plegado: "¿Tenés un código?". Apenas el código está completo, la página le pregunta sola a la planilla y contesta ahí mismo: válido (baja el 10% del total), usado, vencido o no existe. No hay botón de aplicar. Al mensaje de WhatsApp solo llega un código ya comprobado (pedido de Tomás, 23/12/2026: "a confirmar" confundía). Si la planilla no contesta, avisa y ofrece "Reintentar". No pide datos personales. Los sueltos no tienen descuento.
 - Antes de publicarlo hay que instalar el programa de la planilla (`finanzas/README.md`, "Códigos de descuento").
-- Aprobado por `auditor-visual` y `auditor-tecnico`. De paso se arregló que el armador se salía del cuadro naranja en pantallas de menos de 350 px. En la vista previa el código siempre queda "a confirmar", porque ahí no se puede hablar con la planilla.
+- Aprobado por `auditor-visual` y `auditor-tecnico`. De paso se arregló que el armador se salía del cuadro naranja en pantallas de menos de 350 px. La vista previa usa códigos de prueba (RIKO-7K4P válido, RIKO-USAD usado, RIKO-VENC vencido), porque ahí no se puede hablar con la planilla: son solo de esa copia y no están en `main.js`.
+- El campo del nombre dice "Tu nombre", sin "(opcional)" (Tomás, desde la vista previa, 23/12/2026). Sigue sin ser obligatorio.
 - **Mail y teléfono de los que entran:** Tomás lo propuso (23/12/2026). Claude recomienda no pedirlos en la página: quien pide ya escribe por WhatsApp, y ahí queda el contacto. Falta que Tomás decida.
 
 ## Carpeta `redes/` (23 de noviembre 2026)

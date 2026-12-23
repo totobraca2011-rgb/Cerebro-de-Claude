@@ -216,7 +216,7 @@
 
     <form class="builder" id="builder" novalidate>
       <div class="builder__field">
-        <label for="nombre">Tu nombre <span class="opt">(opcional)</span></label>
+        <label for="nombre">Tu nombre</label>
         <input id="nombre" name="nombre" type="text" autocomplete="given-name" maxlength="40" enterkeyhint="done">
       </div>
 
@@ -254,7 +254,7 @@
             <label for="codigo">Tu código de descuento</label>
             <div class="code__row">
               <input id="codigo" name="codigo" type="text" autocomplete="off" autocapitalize="characters" spellcheck="false" maxlength="20" placeholder="RIKO-XXXX" enterkeyhint="done" aria-describedby="codigo-estado">
-              <button type="button" class="button button--ink" id="codigo-boton">Aplicar</button>
+              <button type="button" class="button button--ink" id="codigo-boton" hidden>Quitar</button>
             </div>
             <p class="code__status" id="codigo-estado" role="status"></p>
           </div>

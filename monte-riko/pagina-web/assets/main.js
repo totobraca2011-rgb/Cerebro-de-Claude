@@ -88,10 +88,9 @@
     }
     const boxes = [newBox('docena', 6)];
     const loose = { marplatense: 0, patagonico: 0 };
-    /* código de descuento de las cajas. ok: la planilla dijo que sirve y el total baja.
-       duda: está escrito pero no se pudo comprobar; va en el mensaje sin descontar nada */
+    /* código de descuento de las cajas. ok: la planilla dijo que sirve; recién ahí baja el total */
     const DESCUENTO = 0.1;
-    const codigo = { texto: '', estado: '' };
+    const codigo = { texto: '', ok: false };
 
     function boxMarkup(b) {
       const id = b.id;
@@ -214,10 +213,9 @@
     function messageCajas() {
       const entrega = entregaOf('cajas');
       const lista = boxes.reduce((t, b) => t + SIZES[b.size].price * b.count, 0);
-      const descuento = codigo.estado === 'ok' ? Math.round(lista * DESCUENTO) : 0;
+      const descuento = codigo.ok ? Math.round(lista * DESCUENTO) : 0;
       const total = lista - descuento;
-      const conCodigo = descuento ? [`Código ${codigo.texto}: 10% de descuento (-${money(descuento)})`]
-        : codigo.estado === 'duda' ? [`Tengo el código ${codigo.texto} (a confirmar)`] : [];
+      const conCodigo = descuento ? [`Código ${codigo.texto}: 10% de descuento (-${money(descuento)})`] : [];
       const items = boxes.map((b) => '• ' + describeBox(b));
       const cajas = boxes.reduce((t, b) => t + b.count, 0);
       const navidad = conNavidad()
@@ -358,63 +356,78 @@
         try {
           navigator.sendBeacon(PLANILLA, new Blob([JSON.stringify({
             tipo: key, detalle, entrega: m.entrega, total: m.total, marplatenses: mdp, patagonicos: pat, navidad,
-            codigo: cajas && codigo.estado ? codigo.texto : '', descuento: m.descuento || 0
+            codigo: cajas && codigo.ok ? codigo.texto : '', descuento: m.descuento || 0
           })], { type: 'text/plain' }));
         } catch (_) { /* WhatsApp se abre igual */ }
       };
       Object.keys(OUT).forEach((key) => OUT[key].send.addEventListener('click', () => avisar(key)));
 
-      /* código: se le pregunta a la planilla (doGet de pedidos-web.gs) si está activo, usado o
-         vencido. No manda ningún dato de la persona. Si la planilla no contesta, el código va en
-         el mensaje "a confirmar" y Monte Riko lo revisa a mano */
+      /* código: apenas está completo se le pregunta a la planilla (doGet de pedidos-web.gs) si está
+         activo, usado o vencido, sin tocar ningún botón. No manda ningún dato de la persona. Solo un
+         código comprobado baja el total y va en el mensaje: si no sirve, o no se pudo comprobar, se
+         avisa acá mismo y el pedido queda igual */
       const codigoEl = document.getElementById('codigo');
       const codigoBtn = document.getElementById('codigo-boton');
       const codigoMsg = document.getElementById('codigo-estado');
       const codigoTit = document.getElementById('codigo-titulo');
       if (codigoEl && codigoBtn && codigoMsg && codigoTit) {
-        let pedido = 0;   /* si la persona cambia el código mientras se comprueba, esa respuesta ya no vale */
-        const limpiar = (v) => {
-          const s = v.toUpperCase().replace(/[^A-Z0-9]/g, '').replace(/^RIKO/, '');
-          return s.length === 4 ? 'RIKO-' + s : '';
-        };
-        const poner = (estado, aviso, mal) => {
-          codigo.estado = estado;
-          if (!estado) codigo.texto = '';
+        let turno = 0;   /* si la persona cambia el código mientras se comprueba, esa respuesta ya no vale */
+        let espera;
+        const pelar = (v) => v.toUpperCase().replace(/[^A-Z0-9]/g, '').replace(/^RIKO/, '');
+        const poner = (ok, aviso, { mal = false, boton = '' } = {}) => {
+          codigo.ok = ok;
           setText(codigoMsg, aviso);
-          setText(codigoTit, estado === 'ok' ? `Código ${codigo.texto} aplicado` : '¿Tenés un código?');
+          setText(codigoTit, ok ? `Código ${codigo.texto} aplicado` : '¿Tenés un código?');
           if (mal) codigoEl.setAttribute('aria-invalid', 'true'); else codigoEl.removeAttribute('aria-invalid');
-          setText(codigoBtn, estado === 'ok' ? 'Quitar' : 'Aplicar');
-          setOff(codigoBtn, false);
+          if (boton) setText(codigoBtn, boton);
+          if (codigoBtn.hidden === !!boton) codigoBtn.hidden = !boton;
           render('cajas');
         };
-        const aplicar = async () => {
-          if (isOff(codigoBtn)) return;
-          if (codigo.estado === 'ok') { pedido++; codigoEl.value = ''; poner('', 'Código quitado.'); codigoEl.focus(); return; }
-          const c = limpiar(codigoEl.value);
-          if (!c) { poner('', codigoEl.value.trim() ? 'Ese código no tiene la forma correcta. Es así: RIKO y cuatro letras o números.' : 'Escribí tu código primero.', true); codigoEl.focus(); return; }
-          const yo = ++pedido;
-          codigoEl.value = c; codigo.texto = c;
-          setOff(codigoBtn, true); setText(codigoMsg, 'Comprobando el código…');
+        const preguntar = async (c) => {
           const corte = new AbortController();
           const reloj = setTimeout(() => corte.abort(), 8000);
-          let r = {};
-          try { r = await (await fetch(PLANILLA + '?codigo=' + encodeURIComponent(c), { signal: corte.signal })).json(); } catch (_) { /* sin respuesta: queda a confirmar */ }
-          clearTimeout(reloj);
-          if (yo !== pedido) return;
-          if (r.estado === 'activo') poner('ok', `Listo, 10% menos en tus cajas. Vence el ${r.vence}.`);
-          else if (r.estado === 'usado') poner('', 'Ese código ya se usó.', true);
-          else if (r.estado === 'vencido') poner('', `Ese código venció el ${r.vence}.`, true);
-          else if (r.estado === 'no existe') poner('', 'No encontramos ese código. Fijate si está bien escrito.', true);
-          else poner('duda', 'No pudimos comprobarlo ahora. Va en tu mensaje y te confirmamos el descuento por WhatsApp.');
+          try {
+            const r = await (await fetch(PLANILLA + '?codigo=' + encodeURIComponent(c), { signal: corte.signal })).json();
+            return r && r.estado !== 'error' ? r : null;
+          } catch (_) { return null; } finally { clearTimeout(reloj); }
         };
-        codigoBtn.addEventListener('click', aplicar);
-        codigoEl.addEventListener('keydown', (e) => { if (e.key === 'Enter' && !e.isComposing) { e.preventDefault(); if (codigo.estado !== 'ok') aplicar(); } });
-        /* al tocar el texto se cae lo anterior. Un código escrito y sin aplicar va igual en el mensaje */
+        const comprobar = async () => {
+          clearTimeout(espera);
+          const s = pelar(codigoEl.value);
+          if (codigo.ok) return;
+          if (s.length !== 4) {
+            const vacio = !codigoEl.value.trim();
+            poner(false, vacio ? '' : 'Revisá el código: es RIKO y cuatro letras o números.', { mal: !vacio });
+            return;
+          }
+          const yo = ++turno;
+          const c = 'RIKO-' + s;
+          poner(false, 'Comprobando el código…');
+          const r = await preguntar(c) || (yo === turno ? await preguntar(c) : null);   /* si falla, prueba una vez más */
+          if (yo !== turno) return;
+          if (!r) { poner(false, 'No pudimos comprobar el código. Fijate si tenés internet y probá de nuevo.', { boton: 'Reintentar' }); return; }
+          if (r.estado === 'activo') {
+            codigo.texto = c; codigoEl.value = c;
+            poner(true, `Código válido: 10% menos en tus cajas. Vence el ${r.vence}.`, { boton: 'Quitar' });
+          } else {
+            poner(false, r.estado === 'usado' ? 'Ese código ya se usó.'
+              : r.estado === 'vencido' ? `Ese código venció el ${r.vence}.`
+              : 'Ese código no existe. Fijate si está bien escrito.', { mal: true });
+          }
+        };
         codigoEl.addEventListener('input', () => {
-          pedido++;
-          const c = limpiar(codigoEl.value);
-          codigo.texto = c;
-          poner(c ? 'duda' : '', '');
+          turno++; clearTimeout(espera);
+          poner(false, '');
+          if (pelar(codigoEl.value).length === 4) espera = setTimeout(comprobar, 250);
+        });
+        /* Enter o salir del campo con el código a medias: ahí sí se avisa que le falta algo */
+        codigoEl.addEventListener('keydown', (e) => { if (e.key === 'Enter' && !e.isComposing) { e.preventDefault(); comprobar(); } });
+        codigoEl.addEventListener('change', () => { if (pelar(codigoEl.value).length !== 4) comprobar(); });
+        codigoBtn.addEventListener('click', () => {
+          const quitar = codigo.ok;
+          if (quitar) { turno++; codigoEl.value = ''; poner(false, 'Código quitado.'); }
+          codigoEl.focus();   /* antes de esconder el botón se perdería el foco */
+          if (!quitar) comprobar();
         });
       }
 
