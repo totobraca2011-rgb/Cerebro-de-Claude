@@ -10,6 +10,11 @@ Pedido de Tomás (20/12/2026): antes de averiguar papeles, enfocarse en vender e
 - Plata: 10 docenas dejan unos $88.000 para Monte Riko (estimado), más del doble de los gastos fijos ($36.029).
 - Insumos: antes de cada tanda, unos $85.000 en Reponer insumos para 6 docenas (estimado).
 
+**Meta grande:** si las semanas se llenan, 20 docenas (una tanda por semana más alguna extra). Con tus herramientas llegás a unas 24.
+
+## Cómo se vende: una tanda por semana con cupo (23/12/2026)
+Cada semana hay una tanda de 6 docenas, con pedidos hasta el domingo a la noche. En las historias contás cuántas cajas quedan, con el número real. Sabés cuánto comprar antes de hornear, no sobra nada y la gente pide antes para no quedarse sin caja. Si una semana se llena, se suma otra tanda. Las historias de todo el mes están en `historias-enero/README.md`. **Los días de la tanda: a confirmar por Tomás.**
+
 ## De dónde salen las 10 docenas
 | Fuente | Qué hacés | Docenas (estimado) |
 |---|---|---|
