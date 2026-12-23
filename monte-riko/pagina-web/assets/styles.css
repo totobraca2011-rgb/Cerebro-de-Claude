@@ -580,7 +580,7 @@ html:not(.sin-navidad) .hero, html:not(.sin-entregas) .hero { min-height: calc(1
 .code__status { font-size: var(--t-xs); font-weight: 700; margin-top: 8px; min-height: 1.5em; }
 /* próximas entregas: el aviso de arriba y el recordatorio en cada bloque del pedido */
 .sin-entregas [data-entregas] { display: none; }
-.builder__entregas { font-size: var(--t-xs); font-weight: 600; margin: -4px 0 10px; }
+.builder__entregas { font-size: var(--t-xs); font-weight: 800; margin: -4px 0 10px; }
 .builder__espera { margin-top: -8px; }
 .builder__espera:empty { margin: -18px 0 0; }   /* vacío no ocupa lugar, pero sigue ahí para que se anuncie */
 .builder__out .button[aria-disabled="true"] { opacity: .6; cursor: default; }

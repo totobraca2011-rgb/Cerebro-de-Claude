@@ -31,6 +31,14 @@
 - Antes de decir que algo está hecho, comprobarlo. Si Claude le hace instalar un programa, tiene que avisarle antes qué opciones no tocar (noviembre 2026: Google Drive copió todo el disco M y llenó su espacio).
 
 ## Su estilo
+**Cualquier cosa que se diseñe o se escriba (23/12/2026):**
+- Lo importante se tiene que ver: un aviso o una promo va en negrita y resaltado, nunca como una línea chica más.
+- La respuesta tiene que ser al toque y en el mismo lugar. Nada de "a confirmar" ni de mandar a la persona a otro lado para enterarse: confunde.
+- Los textos para clientes: primero conectar, al final vender. En primera persona, simples, contando que lo hace él a mano y con dedicación. Si él escribe un texto, se le corrigen las tildes y se le sugiere, no se le cambia la voz.
+- La marca no se mezcla con su vida personal (taekwondo, viajes).
+- Primero lo ve, después da el "subilo". Que diga "me encanta" no alcanza para publicar si además pidió cambios.
+- Cuando tiene que hacer algo él: qué es, para qué sirve, dónde queda y por qué no lo puede hacer Claude. Después, los pasos de a poco, y comprobar cada uno.
+
 **Reels (noviembre 2026):**
 - Sin música: deja solo los sonidos, y prefiere los reales. Las pidió sacar en casi todos los reels de proceso.
 - Velocidad normal, sin acelerar. Tampoco cámara lenta.

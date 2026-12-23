@@ -18,6 +18,7 @@ Este repo se llena a medida que trabajamos. Cuando Tomás te pase información, 
 3. Si un dato nuevo reemplaza a otro, corregí el viejo. No dejes las dos versiones.
 4. Hacé commit y push a `main` en el momento, con un mensaje en castellano que diga qué se guardó.
 5. Avisale a Tomás en una línea qué guardaste y dónde.
+6. **Cada corrección o mejora que pida se guarda como regla, sin que lo pida (Tomás, 23/12/2026).** No anotes solo el cambio puntual: escribí la regla que sirve para la próxima vez. Lo general va en `yo/perfil.md` ("Su estilo") y lo de la página en `monte-riko/pagina-web.md` ("Gustos de Tomás en la página"). Antes de diseñar, escribir o armar algo nuevo, leé esas listas y aplicalas de entrada.
 
 Lo que se dice en el chat se pierde al cerrar la sesión: solo queda lo que se guarda acá.
 
