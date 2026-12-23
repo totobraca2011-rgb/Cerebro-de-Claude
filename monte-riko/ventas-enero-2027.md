@@ -43,7 +43,7 @@ Si una semana hay competencia, se achica el cupo o no hay tanda, y se avisa ante
 ## La tarjeta y el código (23/12/2026)
 **Decidido por Tomás:** la tarjeta primero conecta con el cliente y recién al final vende, tiene que verse sí o sí, y el premio por subir una historia se usa en la página.
 - **Que se vea:** va arriba de los alfajores, no abajo ni al costado, y tapa casi toda la caja. El sticker de cierre avisa que adentro hay algo escrito para el cliente.
-- **El premio (decidido por Tomás):** 10% de descuento en la próxima compra por la página. En la docena de $31.900 son $3.190.
+- **El premio (decidido por Tomás):** 10% de descuento en **una caja** de la próxima compra por la página, la primera del pedido (23/12/2026). En la docena de $31.900 son $3.190.
 - **Cómo funciona:** el cliente sube la historia y etiqueta a @monteriko.oficial → Tomás le manda por privado un código único y cómo se usa → lo escribe en la página → el descuento aparece en el total y en el mensaje de WhatsApp → cuando Tomás cobra, el código queda usado.
 - **Para que no se repita (decidido por Tomás):** un código distinto por persona. La página le pregunta a la planilla si está activo, usado o vencido.
 - **Reglas:** vale una vez, para media docena o docena, y vence al mes (Tomás, 23/12/2026). Unos 5 días antes se le avisa al cliente por el mismo chat.
@@ -54,9 +54,9 @@ Si una semana hay competencia, se achica el cupo o no hay tanda, y se avisa ante
 **Texto de la tarjeta** (dorso escrito por Tomás; Claude corrigió tildes y propuso frente y final, falta el "sí"):
 - Frente: "Pará. Antes de abrir, leé esto."
 - Dorso: "Soy Tomás. Esta caja está hecha 100% a mano por mí, alfajor por alfajor, con mucha dedicación. Gracias por elegirla. Ahora sí, abrila y disfrutalos. Si subís una historia de los alfajores y etiquetás a @monteriko.oficial, me ayudás un montón."
-- Final: "Y yo te lo agradezco con un código: 10% de descuento en tu próxima compra en monteriko.com.ar."
+- Final: "Y yo te lo agradezco con un código: 10% de descuento en una caja de tu próxima compra en monteriko.com.ar."
 
-**Mensaje con el código:** "¡Gracias por la historia! Este es tu código: {{código}}. Entrá a monteriko.com.ar, armá tu caja, escribilo donde dice '¿Tenés un código?' y te descuenta el 10%. Sirve una sola vez, hasta el {{fecha}}."
+**Mensaje con el código:** "¡Gracias por la historia! Este es tu código: {{código}}. Entrá a monteriko.com.ar, armá tu caja, escribilo donde dice '¿Tenés un código?' y te descuenta el 10% de una caja. Sirve una sola vez, hasta el {{fecha}}."
 
 ## De dónde salen las 10 docenas
 | Fuente | Qué hacés | Docenas (estimado) |

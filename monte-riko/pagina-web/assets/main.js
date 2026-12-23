@@ -87,8 +87,9 @@
       b.size = size; b.mdp = Math.max(0, Math.min(to, m));
     }
     const boxes = [newBox('docena', 6)];
+    const cupon = document.getElementById('codigo-caja');
     const loose = { marplatense: 0, patagonico: 0 };
-    /* código de descuento de las cajas. ok: la planilla dijo que sirve; recién ahí baja el total */
+    /* código de descuento: 10% de UNA sola caja, la primera del pedido (decisión de Tomás). ok: la planilla dijo que sirve; recién ahí baja el total */
     const DESCUENTO = 0.1;
     const codigo = { texto: '', ok: false };
 
@@ -183,6 +184,9 @@
     function build() {
       const existing = new Map([...boxesEl.children].map((el) => [el.dataset.id, el]));
       const keep = new Set(boxes.map((b) => b.id));
+      /* el cupón vive adentro de la primera caja, que es la que lleva el descuento. Se saca antes de
+         borrar cajas, así no se va con la que se quita, y después vuelve a la que quedó primera */
+      if (cupon && cupon.parentElement !== boxesEl.parentElement && !keep.has(cupon.closest('.box').dataset.id)) boxesEl.after(cupon);
       existing.forEach((el, id) => { if (!keep.has(id)) el.remove(); });
       boxes.forEach((b) => {
         if (existing.has(b.id)) return;
@@ -192,6 +196,7 @@
         el.innerHTML = boxMarkup(b);
         boxesEl.append(el);
       });
+      if (cupon && cupon.parentElement !== boxesEl.firstElementChild) boxesEl.firstElementChild.append(cupon);
       updateCajas();
     }
 
@@ -213,9 +218,9 @@
     function messageCajas() {
       const entrega = entregaOf('cajas');
       const lista = boxes.reduce((t, b) => t + SIZES[b.size].price * b.count, 0);
-      const descuento = codigo.ok ? Math.round(lista * DESCUENTO) : 0;
+      const descuento = codigo.ok ? Math.round(SIZES[boxes[0].size].price * DESCUENTO) : 0;
       const total = lista - descuento;
-      const conCodigo = descuento ? [`Código ${codigo.texto}: 10% de descuento (-${money(descuento)})`] : [];
+      const conCodigo = descuento ? [`Código ${codigo.texto}: 10% menos en 1 ${SIZES[boxes[0].size].one} (-${money(descuento)})`] : [];
       const items = boxes.map((b) => '• ' + describeBox(b));
       const cajas = boxes.reduce((t, b) => t + b.count, 0);
       const navidad = conNavidad()
@@ -424,7 +429,7 @@
           if (!r) { poner(false, 'No pudimos comprobar el código. Fijate si tenés internet y probá de nuevo.', { boton: 'Reintentar' }); return; }
           if (r.estado === 'activo') {
             codigo.texto = c; codigoEl.value = c;
-            poner(true, `Código válido: 10% menos en tus cajas. Vence el ${r.vence}.`, { boton: 'Quitar' });
+            poner(true, `Código válido: 10% menos en una caja. Vence el ${r.vence}.`, { boton: 'Quitar' });
           } else {
             poner(false, r.estado === 'usado' ? 'Ese código ya se usó.'
               : r.estado === 'vencido' ? `Ese código venció el ${r.vence}.`

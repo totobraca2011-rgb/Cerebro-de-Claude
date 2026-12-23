@@ -66,7 +66,7 @@ Cuando alguien aprieta "Enviar por WhatsApp" en monteriko.com.ar, la página avi
 - **Estado:** publicado en monteriko.com.ar el 14/11/2026 (Tomás dijo "subilo"); comprobado que el `main.js` publicado tiene la dirección del programa.
 
 ## Códigos de descuento (23 de diciembre 2026, pedido de Tomás)
-10% en la próxima compra de cajas para quien sube una historia. Un código distinto por persona, sirve una vez y vence al mes. Está en `pedidos-web.gs`, junto con los pedidos. **Estado (23/12/2026): instalado por Tomás y probado contra la planilla de verdad (contesta en 2 o 3 segundos). Falta publicar la página con el "subilo".** RIKO-Y5KH es el código de prueba: no se le da a nadie, y se tilda "Usado" al terminar de probar.
+10% en una caja de la próxima compra para quien sube una historia. Un código distinto por persona, sirve una vez y vence al mes. Está en `pedidos-web.gs`, junto con los pedidos. **Estado (23/12/2026): instalado por Tomás y probado contra la planilla de verdad (contesta en 2 o 3 segundos). Falta publicar la página con el "subilo".** El mensaje para copiar cambió después de instalarlo (ahora dice "de una caja"): Tomás tiene que volver a pegar `pedidos-web.gs` y guardar, sin implementar de nuevo. RIKO-Y5KH es el código de prueba: no se le da a nadie, y se tilda "Usado" al terminar de probar.
 
 **Instalar (Tomás, una vez, en la compu y en este orden):**
 1. Planilla → Extensiones → Apps Script → el archivo de los pedidos web: borrar todo y pegar el `pedidos-web.gs` nuevo. Guardar. No tocar el archivo de Trello, si está.

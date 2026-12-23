@@ -119,7 +119,7 @@ function actualizarFila_(h, r, recalcular) {
   if (f[1] === true) {
     if (!(f[2] instanceof Date)) f[2] = new Date();
     if (recalcular || !(f[3] instanceof Date)) f[3] = unMesDespues_(f[2]);
-    f[6] = '¡Gracias por la historia! Este es tu código: ' + f[0] + '. Entrá a monteriko.com.ar, armá tu caja, tocá "¿Tenés un código?" y escribilo: te descuenta el 10%. Sirve una sola vez, hasta el ' + fecha_(f[3]) + '.';
+    f[6] = '¡Gracias por la historia! Este es tu código: ' + f[0] + '. Entrá a monteriko.com.ar, armá tu caja, tocá "¿Tenés un código?" y escribilo: te descuenta el 10% de una caja. Sirve una sola vez, hasta el ' + fecha_(f[3]) + '.';
   } else {
     f[2] = ''; f[3] = ''; f[6] = ''; f[7] = '';
   }
@@ -145,7 +145,7 @@ function revisarCodigos() {
   MailApp.sendEmail(Session.getEffectiveUser().getEmail(),
     'Monte Riko: ' + porVencer.length + (porVencer.length === 1 ? ' código por vencer' : ' códigos por vencer'),
     'Buscá cada código en los mensajes de Instagram para encontrar al cliente y copiale esto:\n\n' +
-    porVencer.map((c) => '¡Hola! Tu código ' + c.codigo + ' vence el ' + c.vence + '. Si querés usar el 10%, armá tu caja en monteriko.com.ar 🙌').join('\n\n'));
+    porVencer.map((c) => '¡Hola! Tu código ' + c.codigo + ' vence el ' + c.vence + '. Si querés usar el 10% de una caja, armá tu caja en monteriko.com.ar 🙌').join('\n\n'));
   porVencer.forEach((c) => h.getRange(c.fila, 8).setValue(ahora));
 }
 
