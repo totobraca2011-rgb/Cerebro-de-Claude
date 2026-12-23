@@ -13,6 +13,20 @@ Pedido de Tomás (18 de diciembre 2026): 12 reels para enero, hablando él a cá
 - Un solo pedido al final de cada reel (seguir, guardar, compartir o pedir), nunca dos.
 - Las descripciones son cortas y con una sola línea del link. El cartel de "pedí acá" no es el tema del video.
 
+## Qué día se graba cada uno (23/12/2026)
+Pensado con taekwondo a la mañana y la tanda lunes y martes a la tarde.
+| Día de grabación | Reels | Para qué salgan |
+|---|---|---|
+| Sáb 26/12, antes del viaje (si llega) | 1 (recreo) y 3 (vacaciones, con el mar) | 12/1 y 16/1 |
+| Lun 11/1 y mar 12/1, durante la tanda | Todas las tomas del proceso, que sirven para el 2, 6, 8 y 10. El martes, la voz del 2 | 14/1 |
+| Dom 17/1 | 4, 5 y 6 | 19, 21 y 23/1 |
+| Dom 24/1 | 7, 8 y 9 | 26, 28 y 30/1 |
+| Dom 31/1 | 10, 11 y 12 | 2, 4 y 6/2 |
+
+- Si no llega el 26/12: el 1 se graba el lunes 11, y el 3 el miércoles 13 al salir a entregar.
+- Las tomas de la mermelada para el 6 se filman el día que la hace.
+- Si una semana no da el tiempo, se saltea el reel del sábado antes que atrasar una tanda.
+
 ## Calendario
 | # | Fecha | Tema | Tipo |
 |---|---|---|---|

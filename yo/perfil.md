@@ -26,6 +26,7 @@
 - **Reels (14/11/2026):** después de cada publicación, mirar las estadísticas; lo más importante es cuánto tiempo miran el reel. Con eso se hacen versiones mejores (`monte-riko/reels/estadisticas.md`).
 - **Viaje (14/11/2026):** del 26 al 30 de noviembre 2026 está de viaje para competir. Esos días no produce ni entrega; lo que se publique tiene que quedar programado antes.
 - **Viaje a Brasil (avisado el 23/12/2026):** del domingo 27 de diciembre 2026 al domingo 10 de enero 2027. Esos días no produce ni entrega; lo que se publique tiene que quedar programado antes.
+- **Taekwondo (23/12/2026):** cuando vuelve de Brasil retoma los entrenamientos. En verano lo más probable es que sean a la mañana (falta confirmar): la producción, las grabaciones y las entregas se planean a la tarde.
 - Quiere todo lo más automático posible (noviembre 2026). Cuando pide publicar algo en Instagram, se hace directo, sin volver a preguntarle; lo que Claude decide por su cuenta va como borrador (detalle en `compu-y-herramientas.md`, Metricool). **17/11/2026:** Tomás dio por autorizados todos los borradores de Metricool ("lo que haya en Metricool, más vale que esté todo autorizado"): lo que esté cargado ahí va con publicación automática.
 - Antes de decir que algo está hecho, comprobarlo. Si Claude le hace instalar un programa, tiene que avisarle antes qué opciones no tocar (noviembre 2026: Google Drive copió todo el disco M y llenó su espacio).
 

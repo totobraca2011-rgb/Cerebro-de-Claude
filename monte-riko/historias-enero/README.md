@@ -6,6 +6,16 @@ Pedido de Tomás (23/12/2026): las historias de todo enero, pensadas para vender
 
 **Estado:** calendario en borrador, sin las placas armadas. Tomás lo revisa; después se arman las placas semana por semana, como las de diciembre.
 
+## Reforma propuesta (23/12/2026, falta el "sí" de Tomás)
+Tomás: las últimas historias no tuvieron vistas, me gusta, votos, preguntas ni pedidos. Metricool no trae ningún dato de historias, así que los números hay que verlos en el celu.
+- **Suposición de Claude:** parecían publicidad. En los reels pasa lo mismo: el de Tomás a cámara hizo 5.296 vistas y el que explicaba cómo pedir la caja navideña, 104.
+- **Cambio:** en vez de 3 placas diseñadas, 1 a 3 historias hechas en el momento con el celu: foto o video corto de Tomás, su mano o la cocina, con el texto escrito en Instagram. Las placas quedan solo para abrir reservas, avisar cuánto queda y cerrar.
+- **Hilo que se sigue:** el verano de un pibe que entrena taekwondo a la mañana y hace alfajores a la tarde. Cada día se cuenta cómo sigue la tanda.
+- **Encuestas:** una cada 2 o 3 días y sobre algo que Tomás después hace de verdad ("¿qué sabor hago más esta semana?").
+- **Choca con una regla de noviembre** ("solo imágenes" en historias): por eso la decide Tomás.
+- **Prueba:** del 11 al 24 de enero. Se anotan las vistas de la primera y de la última historia del día y las respuestas. Si no mejora, se cambia otra vez.
+- Si Tomás dice que sí, el calendario de abajo queda como lista de temas, no como placas para armar.
+
 ## Cómo están pensadas
 - **3 por día:** 1) qué estoy haciendo hoy, 2) algo que dé ganas o enseñe, 3) un sticker para que la gente actúe (`../guardados-instagram.md`).
 - Solo imágenes, a pantalla completa. Las letras no tapan el alfajor y el dulce de leche se ve color caramelo (`yo/perfil.md`).

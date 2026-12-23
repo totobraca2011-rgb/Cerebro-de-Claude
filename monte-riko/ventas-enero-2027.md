@@ -27,6 +27,28 @@ Cada semana hay una tanda de 6 docenas, con pedidos hasta el domingo a la noche.
 - **Si se llena:** lista para la tanda siguiente (entregas del 20 al 23), no se agranda el cupo.
 - **La página** sigue tomando pedidos y no avisa la fecha de entrega: falta poner un aviso (se publica solo si Tomás dice "subilo").
 
+## Si se llena el cupo
+Mensaje para copiar: "¡Hola! Esta tanda ya se llenó. La próxima la entrego entre el miércoles {{día}} y el sábado {{día}}. ¿Te anoto primero? No pagás nada ahora, te confirmo el lunes de esa semana." Los anotados entran antes que los pedidos nuevos.
+
+## La semana con taekwondo (23/12/2026, si entrena a la mañana)
+| Día | Tarde |
+|---|---|
+| Lunes | Compras, confirmar reservas y masas |
+| Martes | Hornear, armar, bañar y envolver (el día largo). Se filma el proceso |
+| Miércoles a sábado | Entregas, en un rango de horas fijo |
+| Domingo | Grabar los reels de la semana y cerrar las reservas |
+
+Si una semana hay competencia, se achica el cupo o no hay tanda, y se avisa antes de abrir las reservas.
+
+## La promo: una historia, un alfajor (23/12/2026, propuesta de Claude, falta el "sí" de Tomás)
+- **Tarjeta en cada caja:** "Subí una historia con tu caja, etiquetá a @monteriko.oficial y en tu próxima caja va un alfajor de regalo".
+- **Por qué un alfajor y no un descuento:** regalar un marplatense cuesta unos $1.128 (estimado) y para el cliente vale $2.800. Un 10% menos en la docena de $31.900 son $3.190.
+- **Reemplaza al descuento de primera compra**, no se suman: el regalo se cobra en la caja siguiente, así que hace volver a comprar.
+- **Reglas:** un regalo por caja comprada, con media docena o docena, hasta el 28 de febrero. No se pide que hablen bien: solo que la muestren.
+- **No se puede obligar a nadie.** Para que más gente lo haga: el sticker que cierra la caja invita a filmar cuando la abren, y al día siguiente de la entrega Tomás pregunta por WhatsApp "¿cómo estuvieron?".
+- **Se mide:** cajas entregadas contra historias recibidas, solo la cantidad, sin nombres.
+- **Falta:** que Tomás mande los archivos de la tarjeta que ya tiene y de los stickers para cerrar las cajas.
+
 ## De dónde salen las 10 docenas
 | Fuente | Qué hacés | Docenas (estimado) |
 |---|---|---|
