@@ -1,5 +1,7 @@
 # Plan de ventas de enero 2027 (20 de diciembre 2026)
 
+**Ojo (23/12/2026):** Tomás está de viaje del 27/12 al 10/1, sin producir ni entregar. Este plan se rehace para arrancar el 11 de enero.
+
 Pedido de Tomás (20/12/2026): antes de averiguar papeles, enfocarse en vender en enero. Es el escalón 1 del plan para escalar (`plan-escalar.md`).
 
 **Estado:** borrador. Faltan las decisiones de Tomás que están al final.

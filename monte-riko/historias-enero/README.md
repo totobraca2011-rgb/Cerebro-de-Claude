@@ -1,5 +1,7 @@
 # Historias de enero 2027 (23 de diciembre 2026)
 
+**Ojo (23/12/2026):** Tomás está de viaje del 27/12 al 10/1, sin producir ni entregar. Este plan se rehace para arrancar el 11 de enero.
+
 Pedido de Tomás (23/12/2026): las historias de todo enero, pensadas para vender. Van con el plan de ventas (`../ventas-enero-2027.md`) y los reels de enero (`../reels/guiones-enero-2027.md`).
 
 **Estado:** calendario en borrador, sin las placas armadas. Tomás lo revisa; después se arman las placas semana por semana, como las de diciembre.
