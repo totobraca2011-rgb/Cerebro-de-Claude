@@ -496,11 +496,11 @@ html:not(.sin-navidad) .hero { min-height: calc(100svh - 44px); }
 @media (max-width: 760px) { .order__tile { padding: 28px 20px; } }
 
 /* armador */
-.builder { margin-top: 36px; display: grid; gap: 36px; }
+.builder { margin-top: 36px; display: grid; grid-template-columns: minmax(0, 1fr); gap: 36px; }
 .builder__part { display: grid; gap: 14px; }
 /* cajas y sueltos: dos pedidos separados, cada uno con su entrega, su total y su WhatsApp.
    Una raya negra los divide adentro del naranja */
-.builder__block { display: grid; gap: 28px; }
+.builder__block { display: grid; grid-template-columns: minmax(0, 1fr); gap: 28px; }
 .builder__block + .builder__block { border-top: 3px solid var(--ink); padding-top: 36px; }
 /* "Cajas" y "Sueltos" un escalón arriba del total (--t-l): 30px en 360, 50px en 1440 */
 .builder__block .builder__step { font-size: calc(var(--t-l) * 1.15); }
@@ -524,6 +524,8 @@ html:not(.sin-navidad) .hero { min-height: calc(100svh - 44px); }
 .box__sum { font-size: var(--t-xs); font-weight: 700; grid-column: 1 / -1; }
 .row { display: flex; align-items: center; justify-content: space-between; gap: 16px; }
 .row__label { font-weight: 700; font-size: var(--t-xs); }
+/* pantallas muy angostas: el − 1 + baja de renglón en vez de salirse del cuadro */
+@media (max-width: 350px) { .box { grid-template-columns: minmax(0, 1fr); } .box__mix { min-width: 0; } .row { flex-wrap: wrap; gap: 4px 16px; } }
 .loose { display: grid; gap: 8px; max-width: 360px; }
 .seg { display: flex; flex-wrap: wrap; gap: 8px; }
 .seg label { position: relative; cursor: pointer; }
@@ -549,6 +551,18 @@ html:not(.sin-navidad) .hero { min-height: calc(100svh - 44px); }
   padding: 0 22px; background: var(--arena); font-size: var(--t-s);
 }
 .opt { font-weight: 500; }
+/* código de descuento: plegado, para que quien no tiene uno no sienta que le falta algo */
+.code summary { display: inline-flex; align-items: center; min-height: 44px; font-weight: 700; font-size: 15px; text-decoration: underline; text-underline-offset: .2em; cursor: pointer; list-style: none; }
+.code summary::-webkit-details-marker { display: none; }
+.code__field { margin-top: 8px; }
+.code__field label { display: block; }
+.code__row { display: flex; gap: 8px; max-width: 420px; }
+.code__row input { flex: 1; min-width: 0; text-transform: uppercase; }
+.code__row input::placeholder { color: var(--muted); opacity: 1; }
+.code__row input[aria-invalid="true"] { border-width: 4px; padding: 0 20px; }
+.code__row .button { flex: none; min-height: 52px; padding: 0 24px; }
+.code__row .button[aria-disabled="true"] { cursor: default; }
+.code__status { font-size: var(--t-xs); font-weight: 700; margin-top: 8px; min-height: 1.5em; }
 .builder__out { display: grid; gap: 18px; }
 .builder__total { display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 16px; font-weight: 700; font-size: 15px; }
 .builder__total[hidden] { display: none; }   /* el display: flex le ganaría a hidden */

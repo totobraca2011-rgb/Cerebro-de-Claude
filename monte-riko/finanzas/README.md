@@ -65,6 +65,19 @@ Cuando alguien aprieta "Enviar por WhatsApp" en monteriko.com.ar, la página avi
 - Probado el 14/11/2026 desde la vista previa: la fila llegó bien. La planilla se pasó a hora de Argentina ese día.
 - **Estado:** publicado en monteriko.com.ar el 14/11/2026 (Tomás dijo "subilo"); comprobado que el `main.js` publicado tiene la dirección del programa.
 
+## Códigos de descuento (23 de diciembre 2026, pedido de Tomás)
+10% en la próxima compra de cajas para quien sube una historia. Un código distinto por persona, sirve una vez y vence al mes. Está en `pedidos-web.gs`, junto con los pedidos. **Estado: armado y probado con una planilla simulada; falta instalarlo en la de verdad y publicar la página.**
+
+**Instalar (Tomás, una vez, en la compu y en este orden):**
+1. Planilla → Extensiones → Apps Script → el archivo de los pedidos web: borrar todo y pegar el `pedidos-web.gs` nuevo. Guardar. No tocar el archivo de Trello, si está.
+2. Arriba, elegir `prepararCodigos` → Ejecutar → aceptar los permisos (ver la planilla, mandarse un mail a sí mismo y correr todos los días). Crea la pestaña "Códigos" con 60 códigos.
+3. Implementar → Gestionar implementaciones → lápiz → Versión: Nueva versión → Implementar. Así la dirección sigue igual. No crear una implementación nueva.
+4. Claude prueba un código real, y recién ahí se publica la página con el "subilo".
+
+**Usarlo (desde el celu):** en "Códigos", tildar "Entregado" en el primero libre. Se completan la fecha, el vencimiento y el mensaje para copiar. Cuando se cobra el pedido, tildar "Usado": no se tilda solo, porque mucha gente arma y no compra.
+
+**Aviso de vencimiento:** cada mañana la planilla le manda un mail a Tomás si hay códigos que vencen en 5 días o menos, con el mensaje listo. Para encontrar al cliente, se busca el código en los mensajes de Instagram. No le escribe sola a nadie y no guarda nombres.
+
 ## Tablero de ventas en Trello (17 de noviembre 2026, pedido de Tomás)
 [Ventas Monte Riko](https://trello.com/b/jnCBR3lk/ventas-monte-riko), en el mismo espacio que el tablero de Instagram. Listas: **Pedidos nuevos → Para entregar → Entregados** (lo más importante para Tomás), más **Comprar y reponer** y **Fechas para recordar**.
 - Cada pedido es una tarjeta, copiada de la "Modelo de pedido": qué, total, pago, entrega y para cuándo (como fecha de vencimiento). Sin nombres completos, teléfonos ni direcciones.

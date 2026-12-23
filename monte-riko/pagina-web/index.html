@@ -248,6 +248,18 @@
           </div>
         </fieldset>
 
+        <details class="code" id="codigo-caja">
+          <summary id="codigo-titulo">¿Tenés un código?</summary>
+          <div class="builder__field code__field">
+            <label for="codigo">Tu código de descuento</label>
+            <div class="code__row">
+              <input id="codigo" name="codigo" type="text" autocomplete="off" autocapitalize="characters" spellcheck="false" maxlength="20" placeholder="RIKO-XXXX" enterkeyhint="done" aria-describedby="codigo-estado">
+              <button type="button" class="button button--ink" id="codigo-boton">Aplicar</button>
+            </div>
+            <p class="code__status" id="codigo-estado" role="status"></p>
+          </div>
+        </details>
+
         <div class="builder__out">
           <div>
             <p class="builder__total" aria-live="polite" aria-atomic="true"><span id="total-label-cajas">Total sin envío</span> <strong id="total-cajas">$31<span class="p">.</span>900</strong></p>

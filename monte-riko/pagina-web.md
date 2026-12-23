@@ -56,6 +56,12 @@ Con el kit de diseño, que está en este Cerebro (ver `diseno/README.md`):
 - **Comprobado el 23/12/2026:** Tomás creía que la versión navideña no se había publicado, porque él veía la página de siempre. Sí se publicó: el servidor tiene desde el 13/12 a las 23:52 el `index.html` con la Navidad, y al abrir la página en vivo con la fecha del 16/12 aparece vestida de Navidad. Desde el 21/12 se esconde sola. Lo más probable es que su navegador le mostrara una copia vieja guardada (el servidor no manda ninguna indicación de caché para el HTML); no se pudo confirmar.
 - **Para que no se repita:** después de cada publicación, Claude abre monteriko.com.ar y comprueba el cambio, y le pide a Tomás que lo mire en una ventana de incógnito. Falta sumar al hosting la indicación de que el navegador pida siempre la versión nueva (necesita "subilo").
 
+## Código de descuento (23 de diciembre 2026, falta el "subilo")
+- En Cajas, plegado: "¿Tenés un código?". Le pregunta a la planilla si está activo, usado o vencido, baja el 10% del total y lo suma al mensaje. Si la planilla no contesta, el código va como "a confirmar" y no descuenta. No pide datos personales. Los sueltos no tienen descuento.
+- Antes de publicarlo hay que instalar el programa de la planilla (`finanzas/README.md`, "Códigos de descuento").
+- Aprobado por `auditor-visual` y `auditor-tecnico`. De paso se arregló que el armador se salía del cuadro naranja en pantallas de menos de 350 px. En la vista previa el código siempre queda "a confirmar", porque ahí no se puede hablar con la planilla.
+- **Mail y teléfono de los que entran:** Tomás lo propuso (23/12/2026). Claude recomienda no pedirlos en la página: quien pide ya escribe por WhatsApp, y ahí queda el contacto. Falta que Tomás decida.
+
 ## Carpeta `redes/` (23 de noviembre 2026)
 `pagina-web/redes/` guarda las placas y videos que Metricool tiene que programar, porque necesita cada archivo en un link público (por ejemplo `https://monteriko.com.ar/redes/jue-26-1.jpg`). Ninguna parte de la página la enlaza: no cambia nada a la vista. Se publica con el resto de la página, así que también necesita el "subilo" de Tomás. Los videos van comprimidos (unos 15 MB). Cuando ya salieron, se pueden borrar del repo; el FTP no los borra del servidor.
 

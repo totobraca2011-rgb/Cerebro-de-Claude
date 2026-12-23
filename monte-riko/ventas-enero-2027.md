@@ -45,10 +45,11 @@ Si una semana hay competencia, se achica el cupo o no hay tanda, y se avisa ante
 - **Que se vea:** va arriba de los alfajores, no abajo ni al costado, y tapa casi toda la caja. El sticker de cierre avisa que adentro hay algo escrito para el cliente.
 - **El premio (decidido por Tomás):** 10% de descuento en la próxima compra por la página. En la docena de $31.900 son $3.190.
 - **Cómo funciona:** el cliente sube la historia y etiqueta a @monteriko.oficial → Tomás le manda por privado un código único y cómo se usa → lo escribe en la página → el descuento aparece en el total y en el mensaje de WhatsApp → cuando Tomás cobra, el código queda usado.
-- **Para que no se repita:** Tomás quiere que la página pida datos. Claude propone otra forma, porque con otro mail o teléfono se podría repetir igual, y guardar datos obliga a sumar una política de privacidad: un código distinto por persona, difícil de adivinar (por ejemplo, RIKO-7K4P), en una pestaña "Códigos" de la planilla. La página le pregunta a la planilla si está libre, usado o vencido. **Falta que Tomás elija.**
-- **Reglas propuestas:** vale una vez, para media docena o docena, por 60 días.
+- **Para que no se repita (decidido por Tomás):** un código distinto por persona. La página le pregunta a la planilla si está activo, usado o vencido.
+- **Reglas:** vale una vez, para media docena o docena, y vence al mes (Tomás, 23/12/2026). Unos 5 días antes se le avisa al cliente por el mismo chat.
 - **Se mide:** cajas entregadas, historias recibidas y códigos usados.
-- **Falta:** los archivos de la tarjeta y los stickers que ya tiene Tomás, y armar el campo del código (cambia la página, que se publica con "subilo", y el programa de la planilla, que Tomás tiene que actualizar).
+- **Falta:** los archivos de la tarjeta y los stickers que ya tiene Tomás, instalar los códigos en la planilla (`finanzas/README.md`) y publicar la página con "subilo".
+- **Lista de clientes:** en vez de pedir datos en la página, preguntar al entregar "¿te aviso cuando haya otra tanda?" y a los que dicen que sí ponerles una etiqueta en WhatsApp Business. Falta que Tomás decida.
 
 **Texto de la tarjeta** (dorso escrito por Tomás; Claude corrigió tildes y propuso frente y final, falta el "sí"):
 - Frente: "Pará. Antes de abrir, leé esto."
