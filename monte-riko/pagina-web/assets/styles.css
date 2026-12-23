@@ -497,7 +497,7 @@ html:not(.sin-navidad) .hero, html:not(.sin-entregas) .hero { min-height: calc(1
 
 /* armador */
 .builder { margin-top: 36px; display: grid; grid-template-columns: minmax(0, 1fr); gap: 36px; }
-.builder__part { display: grid; gap: 14px; }
+.builder__part { display: grid; grid-template-columns: minmax(0, 1fr); gap: 14px; }
 /* cajas y sueltos: dos pedidos separados, cada uno con su entrega, su total y su WhatsApp.
    Una raya negra los divide adentro del naranja */
 .builder__block { display: grid; grid-template-columns: minmax(0, 1fr); gap: 28px; }
