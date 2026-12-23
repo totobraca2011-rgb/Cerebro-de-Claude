@@ -25,7 +25,7 @@ Cada semana hay una tanda de 6 docenas, con pedidos hasta el domingo a la noche.
 - **Calendario:** dom 10 vuelve, lun 11 compras y masas, mar 12 horneado y armado, mié 13 a sáb 16 entregas.
 - **Si se atrasa:** avisar antes de la fecha y ofrecer elegir entre otra fecha o cancelar.
 - **Si se llena:** lista para la tanda siguiente (entregas del 20 al 23), no se agranda el cupo.
-- **La página** sigue tomando pedidos y no avisa la fecha de entrega: falta poner un aviso (se publica solo si Tomás dice "subilo").
+- **La página** avisa "Próximas entregas: del 13 al 16 de enero" desde el 23/12/2026, y el aviso se saca solo el 11/1.
 
 ## Si se llena el cupo
 Mensaje para copiar: "¡Hola! Esta tanda ya se llenó. La próxima la entrego entre el miércoles {{día}} y el sábado {{día}}. ¿Te anoto primero? No pagás nada ahora, te confirmo el lunes de esa semana." Los anotados entran antes que los pedidos nuevos.
@@ -48,7 +48,7 @@ Si una semana hay competencia, se achica el cupo o no hay tanda, y se avisa ante
 - **Para que no se repita (decidido por Tomás):** un código distinto por persona. La página le pregunta a la planilla si está activo, usado o vencido.
 - **Reglas:** vale una vez, para media docena o docena, y vence al mes (Tomás, 23/12/2026). Unos 5 días antes se le avisa al cliente por el mismo chat.
 - **Se mide:** cajas entregadas, historias recibidas y códigos usados.
-- **Falta:** los archivos de la tarjeta y los stickers que ya tiene Tomás, instalar los códigos en la planilla (`finanzas/README.md`) y publicar la página con "subilo".
+- **Falta:** los archivos de la tarjeta y los stickers que ya tiene Tomás. Los códigos y la página ya están publicados (23/12/2026).
 - **Lista de clientes:** en vez de pedir datos en la página, preguntar al entregar "¿te aviso cuando haya otra tanda?" y a los que dicen que sí ponerles una etiqueta en WhatsApp Business. Falta que Tomás decida.
 
 **Texto de la tarjeta** (dorso escrito por Tomás; Claude corrigió tildes y propuso frente y final, falta el "sí"):

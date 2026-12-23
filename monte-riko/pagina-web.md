@@ -66,16 +66,16 @@ Con el kit de diseño, que está en este Cerebro (ver `diseno/README.md`):
 - **Comprobado el 23/12/2026:** Tomás creía que la versión navideña no se había publicado, porque él veía la página de siempre. Sí se publicó: el servidor tiene desde el 13/12 a las 23:52 el `index.html` con la Navidad, y al abrir la página en vivo con la fecha del 16/12 aparece vestida de Navidad. Desde el 21/12 se esconde sola. Lo más probable es que su navegador le mostrara una copia vieja guardada (el servidor no manda ninguna indicación de caché para el HTML); no se pudo confirmar.
 - **Para que no se repita:** después de cada publicación, Claude abre monteriko.com.ar y comprueba el cambio, y le pide a Tomás que lo mire en una ventana de incógnito. Falta sumar al hosting la indicación de que el navegador pida siempre la versión nueva (necesita "subilo").
 
-## Código de descuento (23 de diciembre 2026, falta el "subilo")
+## Código de descuento (publicado el 23 de diciembre 2026)
 - **Lugar:** adentro del cuadrito de la Caja 1, como lo pidió Tomás (23/12/2026). Si se borra la Caja 1, pasa solo a la que queda primera. Siempre a la vista dice cómo se consigue un código: subir una historia y etiquetar.
 - **Vale para una sola caja, la primera del pedido** (Tomás, 23/12/2026): con 2 medias docenas descuenta una; con docena y media o 2 docenas, solo la primera.
 - En Cajas, un cupón arena con borde cortado y un disco "10%" (Tomás pidió que se viera más, 23/12/2026). Plegado: "¿Tenés un código?". Apenas el código está completo, la página le pregunta sola a la planilla y contesta ahí mismo: válido (baja el 10% de una caja), usado, vencido o no existe. No hay botón de aplicar. Si pega el mensaje entero, saca el código de adentro. Mientras se comprueba no deja mandar el pedido, así no sale sin el descuento. Al mensaje de WhatsApp solo llega un código ya comprobado (pedido de Tomás, 23/12/2026: "a confirmar" confundía). Si la planilla no contesta, avisa y ofrece "Reintentar". No pide datos personales. El descuento es solo para las cajas (Tomás lo confirmó el 23/12/2026): los sueltos no cambian.
-- Antes de publicarlo hay que instalar el programa de la planilla (`finanzas/README.md`, "Códigos de descuento").
+- Para que ande hay que tener instalado el programa de la planilla (`finanzas/README.md`, "Códigos de descuento").
 - Aprobado por `auditor-visual` y `auditor-tecnico`. De paso se arregló que el armador se salía del cuadro naranja en pantallas de menos de 350 px. La vista previa usa códigos de prueba (RIKO-7K4P válido, RIKO-USAD usado, RIKO-VENC vencido), porque ahí no se puede hablar con la planilla: son solo de esa copia y no están en `main.js`.
 - El campo del nombre dice "Tu nombre", sin "(opcional)" (Tomás, desde la vista previa, 23/12/2026). Sigue sin ser obligatorio.
 - **Mail y teléfono de los que entran:** Tomás lo propuso (23/12/2026). Claude recomienda no pedirlos en la página: quien pide ya escribe por WhatsApp, y ahí queda el contacto. Falta que Tomás decida.
 
-## Aviso de próximas entregas (23 de diciembre 2026, falta el "subilo")
+## Aviso de próximas entregas (publicado el 23 de diciembre 2026)
 Por el viaje a Brasil: franja negra arriba y una línea en cajas y en sueltos, "Próximas entregas: del 13 al 16 de enero". Se esconde sola el 11/1/2027 a las 00:00, cuando cierran los pedidos de esa tanda (`FIN_ENTREGAS` en el `<head>`). Para otra tanda, cambiar la fecha y los tres textos (`data-entregas`).
 
 ## Carpeta `redes/` (23 de noviembre 2026)
