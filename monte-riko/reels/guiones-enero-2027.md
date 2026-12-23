@@ -5,7 +5,7 @@ Pedido de Tomás (18 de diciembre 2026): 12 reels para enero, hablando él a cá
 **Estado:** borrador, sin revisar por Tomás.
 
 ## Cómo están armados
-- Martes, jueves y sábado a las 18:00 (sábados 10:00), del 12 de enero al 6 de febrero (corridos una semana el 23/12/2026 por el viaje a Brasil).
+- Martes, jueves y sábado a las 18:00 (sábados 10:00), del 14 de enero al 9 de febrero (corridos el 23/12/2026 por el viaje a Brasil).
 - Un tema por reel, de 25 a 40 segundos. Los tiempos están calculados a mano (unas 2,7 palabras por segundo): las herramientas de la skill no corrieron porque en la compu no está Python.
 - Siempre arranca con tu cara y la frase fuerte en el primer segundo. Nada de "hola, soy Tomás" al principio: tu nombre va al final, como en el reel de octubre.
 - Cambiá de lugar o de plano en cada frase (cocina, mate, horno, escritorio, piano), como hiciste en "Quién está detrás".
@@ -14,38 +14,38 @@ Pedido de Tomás (18 de diciembre 2026): 12 reels para enero, hablando él a cá
 - Las descripciones son cortas y con una sola línea del link. El cartel de "pedí acá" no es el tema del video.
 
 ## Qué día se graba cada uno (23/12/2026)
-Pensado con taekwondo a la mañana y la tanda lunes y martes a la tarde.
-| Día de grabación | Reels | Para qué salgan |
+El 26/12 Tomás no puede grabar. Taekwondo a la mañana, tanda lunes y martes a la tarde.
+| Día de grabación | Reels | Salen |
 |---|---|---|
-| Sáb 26/12, antes del viaje (si llega) | 1 (recreo) y 3 (vacaciones, con el mar) | 12/1 y 16/1 |
-| Lun 11/1 y mar 12/1, durante la tanda | Todas las tomas del proceso, que sirven para el 2, 6, 8 y 10. El martes, la voz del 2 | 14/1 |
-| Dom 17/1 | 4, 5 y 6 | 19, 21 y 23/1 |
-| Dom 24/1 | 7, 8 y 9 | 26, 28 y 30/1 |
-| Dom 31/1 | 10, 11 y 12 | 2, 4 y 6/2 |
+| Lun 11/1 y mar 12/1, durante la tanda | El 1 y las tomas del proceso para el 2, 6, 8 y 10 | El 1, jue 14/1 |
+| Mié 13/1, al salir a entregar | 3, con el mar atrás, y la voz del 2 | 16 y 19/1 |
+| Dom 17/1 | 4, 5, 6 y 7 | 21, 23, 26 y 28/1 |
+| Dom 24/1 | Nada: capaz tiene el campus de taekwondo | - |
+| Mié 27/1 | 8 y 9 | 30/1 y 2/2 |
+| Dom 31/1 | 10, 11 y 12 (con los números de enero) | 4, 6 y 9/2 |
 
-- Si no llega el 26/12: el 1 se graba el lunes 11, y el 3 el miércoles 13 al salir a entregar.
 - Las tomas de la mermelada para el 6 se filman el día que la hace.
 - Si una semana no da el tiempo, se saltea el reel del sábado antes que atrasar una tanda.
 
 ## Calendario
 | # | Fecha | Tema | Tipo |
 |---|---|---|---|
-| 1 | Mar 12/1 | Todo arrancó en un recreo | Tu historia |
-| 2 | Jue 14/1 | Una docena me lleva una hora | Proceso con tu voz |
+| 1 | Jue 14/1 | Todo arrancó en un recreo | Tu historia |
 | 3 | Sáb 16/1 | Si estás de vacaciones en Mardel | Temporada |
-| 4 | Mar 19/1 | Perdí la única plancha que tenía | Lo que salió mal |
-| 5 | Jue 21/1 | No sabía ni anotar lo que vendía | Motivacional, como el de octubre |
-| 6 | Sáb 23/1 | El secreto del patagónico | Producto contado por vos |
-| 7 | Mar 26/1 | Cuánto me queda de cada alfajor | Números reales (decidí si lo querés mostrar) |
-| 8 | Jue 28/1 | Lo hago, lo envuelvo y te lo llevo yo | Detrás de escena |
-| 9 | Sáb 30/1 | 3 errores que cometí con Monte Riko | Lista |
-| 10 | Mar 2/2 | Lo que nadie te dice del chocolate | Proceso con tu voz |
-| 11 | Jue 4/2 | Este es mi local. Por ahora | El sueño |
-| 12 | Sáb 6/2 | Así me fue en mi primer verano | Cierre del mes con números |
+| 2 | Mar 19/1 | Una docena me lleva una hora | Proceso con tu voz |
+| 4 | Jue 21/1 | Perdí la única plancha que tenía | Lo que salió mal |
+| 5 | Sáb 23/1 | No sabía ni anotar lo que vendía | Motivacional, como el de octubre |
+| 6 | Mar 26/1 | El secreto del patagónico | Producto contado por vos |
+| 7 | Jue 28/1 | Cuánto me queda de cada alfajor | Números reales (decidí si lo querés mostrar) |
+| 8 | Sáb 30/1 | Lo hago, lo envuelvo y te lo llevo yo | Detrás de escena |
+| 9 | Mar 2/2 | 3 errores que cometí con Monte Riko | Lista |
+| 10 | Jue 4/2 | Lo que nadie te dice del chocolate | Proceso con tu voz |
+| 11 | Sáb 6/2 | Este es mi local. Por ahora | El sueño |
+| 12 | Mar 9/2 | Así me fue en mi primer verano | Cierre del mes con números |
 
 ---
 
-## 1 · Martes 12/1 · Todo arrancó en un recreo
+## 1 · Jueves 14/1 · Todo arrancó en un recreo
 **Gancho dicho:** "Mis primeros alfajores los vendí en un recreo."
 **En pantalla:** VENDÍ EN UN RECREO
 **Duración:** unos 32 s
@@ -63,7 +63,7 @@ Pensado con taekwondo a la mañana y la tanda lunes y martes a la tarde.
 
 ---
 
-## 2 · Jueves 14/1 · Una docena me lleva una hora
+## 2 · Martes 19/1 · Una docena me lleva una hora
 **Gancho dicho:** "Una docena de alfajores me lleva una hora de trabajo."
 **En pantalla:** 1 DOCENA = 1 HORA
 **Duración:** unos 35 s (voz tuya encima del proceso; podés grabar la voz aparte)
@@ -99,7 +99,7 @@ Pensado con taekwondo a la mañana y la tanda lunes y martes a la tarde.
 
 ---
 
-## 4 · Martes 19/1 · Perdí la única plancha que tenía
+## 4 · Jueves 21/1 · Perdí la única plancha que tenía
 **Gancho dicho:** "Perdí la única plancha que tenía para hornear las tapas."
 **En pantalla:** PERDÍ MI ÚNICA PLANCHA
 **Duración:** unos 30 s
@@ -116,7 +116,7 @@ Pensado con taekwondo a la mañana y la tanda lunes y martes a la tarde.
 
 ---
 
-## 5 · Jueves 21/1 · No sabía ni anotar lo que vendía
+## 5 · Sábado 23/1 · No sabía ni anotar lo que vendía
 **Gancho dicho:** "No necesitás saber de negocios para empezar uno."
 **En pantalla:** NO SABÍA NADA DE NEGOCIOS
 **Duración:** unos 34 s (en el estilo de "Quién está detrás": mate, cocina, varios lugares)
@@ -134,7 +134,7 @@ Pensado con taekwondo a la mañana y la tanda lunes y martes a la tarde.
 
 ---
 
-## 6 · Sábado 23/1 · El secreto del patagónico
+## 6 · Martes 26/1 · El secreto del patagónico
 **Gancho dicho:** "El patagónico tiene algo que no se ve desde afuera."
 **En pantalla:** LO QUE NO SE VE
 **Duración:** unos 28 s
@@ -151,7 +151,7 @@ Pensado con taekwondo a la mañana y la tanda lunes y martes a la tarde.
 
 ---
 
-## 7 · Martes 26/1 · Cuánto me queda de cada alfajor
+## 7 · Jueves 28/1 · Cuánto me queda de cada alfajor
 **Antes de grabarlo:** decidí si querés mostrar tus números. Si no, cambialo por otro tema. Los números de abajo son los de la planilla (diciembre 2026, estimados).
 **Gancho dicho:** "Te cuento cuánto me queda de cada alfajor que vendo."
 **En pantalla:** ¿CUÁNTO GANO POR ALFAJOR?
@@ -170,7 +170,7 @@ Pensado con taekwondo a la mañana y la tanda lunes y martes a la tarde.
 
 ---
 
-## 8 · Jueves 28/1 · Lo hago, lo envuelvo y te lo llevo yo
+## 8 · Sábado 30/1 · Lo hago, lo envuelvo y te lo llevo yo
 **Gancho dicho:** "Este alfajor lo hice yo, lo envolví yo y te lo llevo yo."
 **En pantalla:** LO HICE YO
 **Duración:** unos 27 s
@@ -187,7 +187,7 @@ Pensado con taekwondo a la mañana y la tanda lunes y martes a la tarde.
 
 ---
 
-## 9 · Sábado 30/1 · 3 errores que cometí con Monte Riko
+## 9 · Martes 2/2 · 3 errores que cometí con Monte Riko
 **Gancho dicho:** "Tres errores que cometí con Monte Riko, para que no los cometas vos."
 **En pantalla:** 3 ERRORES QUE COMETÍ
 **Duración:** unos 35 s
@@ -204,7 +204,7 @@ Pensado con taekwondo a la mañana y la tanda lunes y martes a la tarde.
 
 ---
 
-## 10 · Martes 2/2 · Lo que nadie te dice del chocolate
+## 10 · Jueves 4/2 · Lo que nadie te dice del chocolate
 **Gancho dicho:** "Si el chocolate pasa los cuarenta y cinco grados, se te quema."
 **En pantalla:** 45 °C. NI UNO MÁS
 **Duración:** unos 30 s
@@ -221,7 +221,7 @@ Pensado con taekwondo a la mañana y la tanda lunes y martes a la tarde.
 
 ---
 
-## 11 · Jueves 4/2 · Este es mi local. Por ahora
+## 11 · Sábado 6/2 · Este es mi local. Por ahora
 **Gancho dicho:** "Este es el local de Monte Riko." (pausa) "Por ahora."
 **En pantalla:** MI LOCAL (POR AHORA)
 **Duración:** unos 32 s
@@ -239,7 +239,7 @@ Pensado con taekwondo a la mañana y la tanda lunes y martes a la tarde.
 
 ---
 
-## 12 · Sábado 6/2 · Así me fue en mi primer verano
+## 12 · Martes 9/2 · Así me fue en mi primer verano
 **Antes de grabarlo:** el 29/1 le pedís a Claude los números de enero de la planilla y se completan.
 **Gancho dicho:** "Así me fue en mi primer verano vendiendo alfajores."
 **En pantalla:** MI PRIMER VERANO

@@ -6,19 +6,22 @@ Pedido de Tomás (23/12/2026): las historias de todo enero, pensadas para vender
 
 **Estado:** calendario en borrador, sin las placas armadas. Tomás lo revisa; después se arman las placas semana por semana, como las de diciembre.
 
-## Reforma propuesta (23/12/2026, falta el "sí" de Tomás)
+## Reforma (23/12/2026, Tomás dijo que sí)
 Tomás: las últimas historias no tuvieron vistas, me gusta, votos, preguntas ni pedidos. Metricool no trae ningún dato de historias, así que los números hay que verlos en el celu.
 - **Suposición de Claude:** parecían publicidad. En los reels pasa lo mismo: el de Tomás a cámara hizo 5.296 vistas y el que explicaba cómo pedir la caja navideña, 104.
 - **Cambio:** en vez de 3 placas diseñadas, 1 a 3 historias hechas en el momento con el celu: foto o video corto de Tomás, su mano o la cocina, con el texto escrito en Instagram. Las placas quedan solo para abrir reservas, avisar cuánto queda y cerrar.
 - **Hilo que se sigue:** el verano de un pibe que entrena taekwondo a la mañana y hace alfajores a la tarde. Cada día se cuenta cómo sigue la tanda.
 - **Encuestas:** una cada 2 o 3 días y sobre algo que Tomás después hace de verdad ("¿qué sabor hago más esta semana?").
-- **Choca con una regla de noviembre** ("solo imágenes" en historias): por eso la decide Tomás.
+- **Dos tipos distintos:** las que filma Tomás (casi todas) y las placas para vender (diseñadas por Claude, 2 o 3 por semana: abre, quedan {{cuántas}}, cierra).
+- **Qué filma:** algo que está pasando, de 5 a 10 segundos, con una sola frase escrita. Ideas: el bolso de taekwondo y "Primero esto. Después, 6 docenas"; las manos con harina y el pelo mojado de entrenar; partir un alfajor; algo que salió mal; la caja en la mano antes de entregarla; él probando uno.
+- **El entrenamiento no se explica:** una historia a la mañana en el dojang y otra a la tarde en la cocina. La gente une las dos.
+- **Domingo 24/1, campus de taekwondo (a confirmar):** ese día las historias son del campus, con permiso de quienes salgan. Las reservas de esa tanda se cierran el sábado 23.
 - **Prueba:** del 11 al 24 de enero. Se anotan las vistas de la primera y de la última historia del día y las respuestas. Si no mejora, se cambia otra vez.
-- Si Tomás dice que sí, el calendario de abajo queda como lista de temas, no como placas para armar.
+- El calendario de abajo es una lista de temas, no placas para armar.
 
 ## Cómo están pensadas
 - **3 por día:** 1) qué estoy haciendo hoy, 2) algo que dé ganas o enseñe, 3) un sticker para que la gente actúe (`../guardados-instagram.md`).
-- Solo imágenes, a pantalla completa. Las letras no tapan el alfajor y el dulce de leche se ve color caramelo (`yo/perfil.md`).
+- A pantalla completa. Las letras no tapan el alfajor y el dulce de leche se ve color caramelo (`yo/perfil.md`).
 - La primera placa del día lleva tu mano o el alfajor de cerca, nunca solo texto sobre un color.
 - El texto va en el medio de la placa: nada arriba de todo ni abajo de todo, donde Instagram pone sus botones.
 - Los stickers se ponen desde el celu: cada placa deja el lugar libre.
@@ -62,9 +65,9 @@ Los días sin fila se saltean o se comparte algo que mandó un cliente, con perm
 | Día | 1 · Hoy | 2 · Ganas | 3 · Acción (sticker) |
 |---|---|---|---|
 | Lun 11 | Hoy hago las masas de la semana | Mañana salen del horno | Encuesta: "¿Marplatense o patagónico?" |
-| Mar 12 · reel 1 | Todo arrancó en un recreo | A las 18 te cuento cómo | Caja de preguntas: "¿Qué querés saber de Monte Riko?" |
+| Mar 12 | Hoy sale todo del horno | El dulce de leche, de cerca | Caja de preguntas: "¿Qué querés saber de Monte Riko?" |
 | Mié 13 | Hoy salen las primeras cajas (`mano-alfajor-frente`) | Una caja también es un regalo para vos | Enlace: "Pedí para la semana que viene" |
-| Jue 14 · reel 2 | Una docena me lleva una hora | El dulce de leche, de cerca | Quiz: "¿Cuánto dulce de leche lleva cada uno? 20 g / 55 g / 100 g" |
+| Jue 14 · reel 1 | Todo arrancó en un recreo | A las 18 te cuento cómo | Caja de preguntas: "¿Qué querés saber de Monte Riko?" |
 | Vie 15 | ¿Estás de vacaciones en Mardel? (`termo-playa-skyline-mdp`) | Te lo llevo a donde estés parando | Encuesta: "Estoy de vacaciones / Soy de acá" (a los de vacaciones, les escribís) |
 | Sáb 16 · reel 3 | Para llevarte de Mardel (`termo-escollera-mar`) | El auténtico marplatense | Enlace: "Pedí la tuya" |
 | Dom 17 | Cierra la tanda de esta semana | Quedan {{cuántas}} cajas | Cuenta regresiva: "Hasta hoy a la noche" |
@@ -73,37 +76,37 @@ Los días sin fila se saltean o se comparte algo que mandó un cliente, con perm
 | Día | 1 · Hoy | 2 · Ganas | 3 · Acción (sticker) |
 |---|---|---|---|
 | Lun 18 | Arranca la tanda de la semana | El corte por dentro (`alfajor-partido-abierto`) | Encuesta: "¿Lo comés de una o lo cortás al medio?" |
-| Mar 19 · reel 4 | Perdí la única plancha que tenía | A las 18 te cuento qué pasó | Encuesta: "¿Te pasó algo así? Sí / Todavía no" |
+| Mar 19 · reel 2 | Una docena me lleva una hora | El dulce de leche, de cerca | Quiz: "¿Cuánto dulce de leche lleva cada uno? 20 g / 55 g / 100 g" |
 | Mié 20 | ¿Alquilás en verano? | Una caja de bienvenida para tus huéspedes (`caja-envio`) | Enlace a tu WhatsApp: "Escribime" |
-| Jue 21 · reel 5 | No sabía ni anotar lo que vendía | Hoy lo anoto todo | Caja de preguntas: "¿Qué querés que haga después?" |
+| Jue 21 · reel 4 | Perdí la única plancha que tenía | A las 18 te cuento qué pasó | Encuesta: "¿Te pasó algo así? Sí / Todavía no" |
 | Vie 22 | Plan para el finde | Una caja para la merienda después de la playa | Enlace: "Pedí la tuya" |
-| Sáb 23 · reel 6 | El secreto del patagónico (`patagonico-corte-frutos`) | La mermelada la hago yo | Quiz: "¿Qué tiene en el corazón? Frutos rojos / Durazno / Membrillo" |
+| Sáb 23 · reel 5 | No sabía ni anotar lo que vendía | Hoy lo anoto todo | Caja de preguntas: "¿Qué querés que haga después?" |
 | Dom 24 | Cierra la tanda de esta semana | Quedan {{cuántas}} cajas | Cuenta regresiva: "Hasta hoy a la noche" |
 
 ## Semana 3 · Lo que dice la gente (lun 25 al dom 31)
 | Día | 1 · Hoy | 2 · Ganas | 3 · Acción (sticker) |
 |---|---|---|---|
 | Lun 25 | Lo que me escribieron esta semana: {{un mensaje real, con permiso y sin nombre}} | Otro mensaje real | Encuesta: "¿Ya lo probaste? Sí / Todavía no" |
-| Mar 26 · reel 7 | Cuánto me queda de cada alfajor ({{solo si decidís mostrar los números}}) | A las 18, los números | Quiz: "¿Cuánto cuesta hacer uno?" con tres opciones |
+| Mar 26 · reel 6 | El secreto del patagónico (`patagonico-corte-frutos`) | La mermelada la hago yo | Quiz: "¿Qué tiene en el corazón? Frutos rojos / Durazno / Membrillo" |
 | Mié 27 | Hoy, mate (`alfajor-luz-mesa`) | El mejor compañero del mate | Encuesta: "Mate / Café" |
-| Jue 28 · reel 8 | Lo hago, lo envuelvo y te lo llevo yo | El papel dorado (`alfajor-papel-dorado`) | Enlace: "Pedí la tuya" |
+| Jue 28 · reel 7 | Cuánto me queda de cada alfajor ({{solo si decidís mostrar los números}}) | A las 18, los números | Quiz: "¿Cuánto cuesta hacer uno?" con tres opciones |
 | Vie 29 | ¿Te volvés este finde? | Una caja para los que se quedaron en casa | Enlace: "Pedí la tuya" |
-| Sáb 30 · reel 9 | 3 errores que cometí con Monte Riko | A las 18, los tres | Caja de preguntas: "¿Qué te gustaría preguntarme?" |
+| Sáb 30 · reel 8 | Lo hago, lo envuelvo y te lo llevo yo | El papel dorado (`alfajor-papel-dorado`) | Enlace: "Pedí la tuya" |
 | Dom 31 | Cierra la tanda de esta semana | Quedan {{cuántas}} cajas | Cuenta regresiva: "Hasta hoy a la noche" |
 
 ## Semana 4 · Te lo mandamos (lun 1 al dom 7 de febrero)
 | Día | 1 · Hoy | 2 · Ganas | 3 · Acción (sticker) |
 |---|---|---|---|
 | Lun 1/2 | ¿Ya te vas de Mardel? | Te lo mandamos a tu ciudad (`caja-envio`) | Caja de preguntas: "¿Desde qué ciudad me mirás?" |
-| Mar 2/2 · reel 10 | Lo que nadie te dice del chocolate | El baño, de cerca | Quiz: "¿A cuántos grados se trabaja el chocolate?" ({{la respuesta, de `proceso.md`}}) |
+| Mar 2/2 · reel 9 | 3 errores que cometí con Monte Riko | A las 18, los tres | Caja de preguntas: "¿Qué te gustaría preguntarme?" |
 | Mié 3/2 | Las cajas viajan (`feria-cajas-alfajores`) | A todo el país | Enlace: "Pedí la tuya" |
-| Jue 4/2 · reel 11 | Este es mi local. Por ahora | El sueño: un local propio | Caja de preguntas: "¿Dónde pondrías el local?" |
+| Jue 4/2 · reel 10 | Lo que nadie te dice del chocolate | El baño, de cerca | Quiz: "¿A cuántos grados se trabaja el chocolate?" ({{la respuesta, de `proceso.md`}}) |
 | Vie 5/2 | La semana que viene es Carnaval | Una caja para el finde largo | Enlace: "Pedí la tuya" |
-| Sáb 6/2 · reel 12 | Así me fue en mi primer verano | A las 18, los números del mes | Encuesta: "¿Me seguiste todo el verano? Sí / Recién llego" |
+| Sáb 6/2 · reel 11 | Este es mi local. Por ahora | El sueño: un local propio | Caja de preguntas: "¿Dónde pondrías el local?" |
 | Dom 7/2 | Cierra la tanda de San Valentín | Quedan {{cuántas}} cajas | Cuenta regresiva: "Hasta hoy a la noche" |
 
 ## Semana 5 · San Valentín (lun 8 al dom 14 de febrero)
-Entregas del miércoles 10 al sábado 13. Las historias de esta semana se escriben a fin de enero, con lo que mejor haya andado.
+El martes 9 sale el reel 12. Entregas del miércoles 10 al sábado 13. Las historias de esta semana se escriben a fin de enero, con lo que mejor haya andado.
 
 ## Qué falta
 1. Que Tomás revise el calendario y confirme los días de la tanda.

@@ -36,18 +36,24 @@ Mensaje para copiar: "¡Hola! Esta tanda ya se llenó. La próxima la entrego en
 | Lunes | Compras, confirmar reservas y masas |
 | Martes | Hornear, armar, bañar y envolver (el día largo). Se filma el proceso |
 | Miércoles a sábado | Entregas, en un rango de horas fijo |
-| Domingo | Grabar los reels de la semana y cerrar las reservas |
+| Domingo | Grabar los reels de la semana y cerrar las reservas (el 24/1 no: capaz es el campus, y se cierran el sábado 23) |
 
 Si una semana hay competencia, se achica el cupo o no hay tanda, y se avisa antes de abrir las reservas.
 
-## La promo: una historia, un alfajor (23/12/2026, propuesta de Claude, falta el "sí" de Tomás)
-- **Tarjeta en cada caja:** "Subí una historia con tu caja, etiquetá a @monteriko.oficial y en tu próxima caja va un alfajor de regalo".
-- **Por qué un alfajor y no un descuento:** regalar un marplatense cuesta unos $1.128 (estimado) y para el cliente vale $2.800. Un 10% menos en la docena de $31.900 son $3.190.
-- **Reemplaza al descuento de primera compra**, no se suman: el regalo se cobra en la caja siguiente, así que hace volver a comprar.
-- **Reglas:** un regalo por caja comprada, con media docena o docena, hasta el 28 de febrero. No se pide que hablen bien: solo que la muestren.
-- **No se puede obligar a nadie.** Para que más gente lo haga: el sticker que cierra la caja invita a filmar cuando la abren, y al día siguiente de la entrega Tomás pregunta por WhatsApp "¿cómo estuvieron?".
-- **Se mide:** cajas entregadas contra historias recibidas, solo la cantidad, sin nombres.
-- **Falta:** que Tomás mande los archivos de la tarjeta que ya tiene y de los stickers para cerrar las cajas.
+## La tarjeta y el código (23/12/2026)
+**Decidido por Tomás:** la tarjeta primero conecta con el cliente y recién al final vende, tiene que verse sí o sí, y el premio por subir una historia se usa en la página.
+- **Que se vea:** va arriba de los alfajores, no abajo ni al costado, y tapa casi toda la caja. El sticker de cierre avisa que adentro hay algo escrito para el cliente.
+- **Cómo funciona (propuesta):** el cliente sube la historia y etiqueta a @monteriko.oficial → Tomás le manda por privado un código (por ejemplo, RIKO-07) → en la página lo escribe en "¿Tenés un código?" → el código llega en el mensaje de WhatsApp → Tomás lo tacha de su lista y suma el premio.
+- **La página no pide datos personales:** solo el código. Pedir nombre, mail o teléfono obligaría a sumar una política de privacidad. El código no se comprueba solo: lo confirma Tomás al ver el pedido.
+- **Cada código se usa una vez**, con media docena o docena, hasta el 28 de febrero. En la lista van códigos, no nombres.
+- **El premio, a decidir por Tomás:** un alfajor de regalo cuesta unos $1.128 (estimado); un 10% menos en la docena de $31.900 son $3.190. Claude recomienda el alfajor.
+- **Se mide:** cajas entregadas, historias recibidas y códigos usados.
+- **Falta:** el "sí" al texto y al premio, los archivos de la tarjeta y los stickers que ya tiene Tomás, y armar el campo del código en la página (se publica con "subilo").
+
+**Texto propuesto:**
+- Frente: "Pará. Antes de morder, leé esto."
+- Dorso: "Soy Tomás. Esta caja no salió de una fábrica: la hice yo, alfajor por alfajor, en mi casa de Mar del Plata. Gracias por elegirla. Ahora sí, mordé. Y si lo filmás, etiquetame en @monteriko.oficial, que quiero ver tu cara."
+- Al final, más chico: "Te mando un código para monteriko.com.ar: en tu próxima caja va un alfajor de regalo."
 
 ## De dónde salen las 10 docenas
 | Fuente | Qué hacés | Docenas (estimado) |
@@ -61,7 +67,7 @@ Si una semana hay competencia, se achica el cupo o no hay tanda, y se avisa ante
 Las cantidades son una suposición para repartir la meta: todavía no hay un enero anterior anotado para comparar.
 
 ### 1. Turistas
-- Los reels de `reels/guiones-enero-2027.md` (martes, jueves y sábado) están en borrador: **hace falta que los revises y que tengas el micrófono** antes del 12/1. Es lo que más frena enero.
+- Los reels de `reels/guiones-enero-2027.md` (martes, jueves y sábado) están en borrador: **hace falta que los revises y que tengas el micrófono** antes del 11/1. Es lo que más frena enero.
 - Historias todos los días, con una encuesta o una caja de preguntas y la salida directa al WhatsApp.
 - En la descripción y en las historias: "Si estás de vacaciones en Mardel, te lo llevo". Usá #mardelplata y el lugar (la ubicación) en cada publicación, porque el turista busca por ahí.
 
@@ -89,7 +95,7 @@ Las cantidades son una suposición para repartir la meta: todavía no hay un ene
 | 24 al 26/12 | Antes de irse: dejar listas las placas del viaje y el aviso en la página | - |
 | 27/12 al 3/1 | De viaje: historias de antojo, sin tomar reservas | - |
 | 4 al 10/1 | De viaje: se abren las reservas de la primera tanda y se le escribe a los que ya compraron | 4 docenas reservadas como máximo |
-| 11 al 17/1 | Primera tanda. Arrancan los reels (12/1) | 2 docenas |
+| 11 al 17/1 | Primera tanda. Arrancan los reels (14/1) | 2 docenas |
 | 18 al 24/1 | Hablar con los primeros 3 anfitriones | 2,5 docenas |
 | 25 al 31/1 | Segunda vuelta a los que compraron. Revisar los pedidos web | 2,5 docenas |
 | 1 al 7/2 | Carnaval y reservas de San Valentín | 3 docenas |
