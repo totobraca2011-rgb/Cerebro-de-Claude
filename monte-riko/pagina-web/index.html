@@ -33,6 +33,10 @@
     var html = document.documentElement;
     html.dataset.finNavidad = FIN_NAVIDAD;   /* main.js la lee de acá: la fecha se escribe una sola vez */
     if (Date.now() >= Date.parse(FIN_NAVIDAD)) html.classList.add('sin-navidad');
+    /* aviso de próximas entregas (viaje de Tomás, enero 2027). Lo que lleva data-entregas se
+       esconde solo desde esta fecha, cuando cierran los pedidos de esa tanda. Para otro aviso: cambiar la fecha y los textos */
+    var FIN_ENTREGAS = '2027-01-11T00:00:00-03:00';
+    if (Date.now() >= Date.parse(FIN_ENTREGAS)) html.classList.add('sin-entregas');
   })();
 </script>
 </head>
@@ -45,6 +49,8 @@
 </svg>
 
 <aside class="aviso-temporada" aria-label="Aviso de temporada" data-navidad><a class="aviso" href="#navidad"><svg class="aviso__ico" width="22" height="22" aria-hidden="true" focusable="false"><use href="#i-mono"/></svg><span><strong>Caja navideña</strong><span class="aviso__largo">: pedila hasta el 20 de diciembre</span><span class="aviso__medio">: pedila hasta <span class="nw">el 20/12</span></span><span class="aviso__corto"> hasta <span class="nw">el 20/12</span></span></span><span class="aviso__flecha" aria-hidden="true">→</span></a></aside>
+
+<aside class="aviso-entregas" aria-label="Próximas entregas" data-entregas><a class="aviso" href="#pedido"><span><strong>Próximas entregas</strong>: del 13 al 16 de enero</span><span class="aviso__flecha" aria-hidden="true">→</span></a></aside>
 
 <header class="bar">
   <a class="bar__logo" href="#contenido" aria-label="Monte Riko, inicio"><img src="assets/logo/monteriko-color.svg" width="333" height="135" alt="Monte Riko"></a>
@@ -241,6 +247,7 @@
 
         <fieldset class="builder__group">
           <legend>¿Cómo te llegan las cajas?</legend>
+          <p class="builder__entregas" data-entregas>Próximas entregas: <span class="nw">del 13 al 16 de enero.</span></p>
           <div class="seg">
             <label><input type="radio" name="entrega-cajas" value="Envío dentro de Mar del Plata" checked><span>Envío en Mar del Plata</span></label>
             <label><input type="radio" name="entrega-cajas" value="Envío a otra ciudad del país"><span>Envío al resto del país</span></label>
@@ -249,9 +256,13 @@
         </fieldset>
 
         <details class="code" id="codigo-caja">
-          <summary id="codigo-titulo">¿Tenés un código?</summary>
+          <summary>
+            <span class="code__disc" aria-hidden="true"><span class="code__pct">10%</span><svg viewBox="0 0 24 24" width="26" height="26" focusable="false"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg></span>
+            <span class="code__title" id="codigo-titulo">¿Tenés un código?</span>
+            <svg class="code__flecha" viewBox="0 0 24 24" width="24" height="24" aria-hidden="true" focusable="false"><path d="m6 9.5 6 6 6-6"/></svg>
+          </summary>
           <div class="builder__field code__field">
-            <label for="codigo">Tu código de descuento</label>
+            <label for="codigo" id="codigo-rotulo">Escribilo y te descontamos el 10%</label>
             <div class="code__row">
               <input id="codigo" name="codigo" type="text" autocomplete="off" autocapitalize="characters" spellcheck="false" maxlength="20" placeholder="RIKO-XXXX" enterkeyhint="done" aria-describedby="codigo-estado">
               <button type="button" class="button button--ink" id="codigo-boton" hidden>Quitar</button>
@@ -273,6 +284,7 @@ Entrega: Envío dentro de Mar del Plata
 Total: $31.900 (sin envío)</p>
           </div>
           <a class="button button--ink button--big" id="send-cajas" href="https://wa.me/5492236188694?text=%C2%A1Hola%20Monte%20Riko!%20Quiero%20hacer%20un%20pedido%20de%20cajas%3A%0A%E2%80%A2%201%20docena%20surtida%3A%206%20marplatenses%20y%206%20patag%C3%B3nicos%0AEntrega%3A%20Env%C3%ADo%20dentro%20de%20Mar%20del%20Plata%0ATotal%3A%20%2431.900%20(sin%20env%C3%ADo)" target="_blank" rel="noopener">Enviar cajas por WhatsApp<span class="sr-only"> (abre en otra pestaña)</span></a>
+          <p class="builder__note builder__espera" id="espera-cajas" role="status"></p>
         </div>
       </section>
 
@@ -302,6 +314,7 @@ Total: $31.900 (sin envío)</p>
 
         <fieldset class="builder__group">
           <legend>¿Cómo te llegan los sueltos?</legend>
+          <p class="builder__entregas" data-entregas>Próximas entregas: <span class="nw">del 13 al 16 de enero.</span></p>
           <div class="seg">
             <label><input type="radio" name="entrega-sueltos" value="Envío dentro de Mar del Plata" checked><span>Envío en Mar del Plata</span></label>
             <label><input type="radio" name="entrega-sueltos" value="Retiro en Mar del Plata (a coordinar)"><span>Retiro en Mar del Plata</span></label>

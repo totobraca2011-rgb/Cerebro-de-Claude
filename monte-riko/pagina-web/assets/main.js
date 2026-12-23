@@ -370,22 +370,35 @@
       const codigoBtn = document.getElementById('codigo-boton');
       const codigoMsg = document.getElementById('codigo-estado');
       const codigoTit = document.getElementById('codigo-titulo');
-      if (codigoEl && codigoBtn && codigoMsg && codigoTit) {
+      const codigoRot = document.getElementById('codigo-rotulo');
+      const esperaEl = document.getElementById('espera-cajas');
+      if (codigoEl && codigoBtn && codigoMsg && codigoTit && codigoRot && esperaEl) {
         let turno = 0;   /* si la persona cambia el código mientras se comprueba, esa respuesta ya no vale */
         let espera;
+        let enCurso = '';   /* el código que se está comprobando ahora */
+        const ROTULO = codigoRot.textContent;
+        /* mientras se comprueba no se puede mandar: el pedido saldría sin el descuento */
+        const ocupado = (c) => { enCurso = c; setOff(OUT.cajas.send, !!c); if (!c) setText(esperaEl, ''); };
+        OUT.cajas.send.addEventListener('click', (e) => {
+          if (!enCurso) return;
+          e.preventDefault(); e.stopImmediatePropagation();   /* tampoco se anota en la planilla */
+          setText(esperaEl, 'Esperá un segundo: estamos comprobando tu código.');
+        }, true);
         const pelar = (v) => v.toUpperCase().replace(/[^A-Z0-9]/g, '').replace(/^RIKO/, '');
         const poner = (ok, aviso, { mal = false, boton = '' } = {}) => {
           codigo.ok = ok;
           setText(codigoMsg, aviso);
-          setText(codigoTit, ok ? `Código ${codigo.texto} aplicado` : '¿Tenés un código?');
+          codigoTit.closest('.code').classList.toggle('is-ok', ok);
+          setText(codigoTit, ok ? 'Código aplicado' : '¿Tenés un código?');
           if (mal) codigoEl.setAttribute('aria-invalid', 'true'); else codigoEl.removeAttribute('aria-invalid');
-          if (boton) setText(codigoBtn, boton);
+          setText(codigoRot, ok ? 'Tu código' : ROTULO);
+          if (boton) { setText(codigoBtn, boton); codigoBtn.setAttribute('aria-label', boton + ' código'); }
           if (codigoBtn.hidden === !!boton) codigoBtn.hidden = !boton;
           render('cajas');
         };
         const preguntar = async (c) => {
           const corte = new AbortController();
-          const reloj = setTimeout(() => corte.abort(), 8000);
+          const reloj = setTimeout(() => corte.abort(), 6000);
           try {
             const r = await (await fetch(PLANILLA + '?codigo=' + encodeURIComponent(c), { signal: corte.signal })).json();
             return r && r.estado !== 'error' ? r : null;
@@ -400,11 +413,14 @@
             poner(false, vacio ? '' : 'Revisá el código: es RIKO y cuatro letras o números.', { mal: !vacio });
             return;
           }
-          const yo = ++turno;
           const c = 'RIKO-' + s;
+          if (enCurso === c) return;
+          const yo = ++turno;
+          ocupado(c);
           poner(false, 'Comprobando el código…');
           const r = await preguntar(c) || (yo === turno ? await preguntar(c) : null);   /* si falla, prueba una vez más */
           if (yo !== turno) return;
+          ocupado('');
           if (!r) { poner(false, 'No pudimos comprobar el código. Fijate si tenés internet y probá de nuevo.', { boton: 'Reintentar' }); return; }
           if (r.estado === 'activo') {
             codigo.texto = c; codigoEl.value = c;
@@ -416,9 +432,17 @@
           }
         };
         codigoEl.addEventListener('input', () => {
-          turno++; clearTimeout(espera);
+          turno++; clearTimeout(espera); ocupado('');
           poner(false, '');
           if (pelar(codigoEl.value).length === 4) espera = setTimeout(comprobar, 250);
+        });
+        /* si pega el mensaje entero, se saca el código de adentro */
+        codigoEl.addEventListener('paste', (e) => {
+          const m = /RIKO[^A-Z0-9]*([A-Z0-9]{4})(?![A-Z0-9])/i.exec((e.clipboardData && e.clipboardData.getData('text')) || '');
+          if (!m) return;
+          e.preventDefault(); turno++; clearTimeout(espera); ocupado('');
+          codigoEl.value = 'RIKO-' + m[1].toUpperCase();
+          poner(false, ''); comprobar();
         });
         /* Enter o salir del campo con el código a medias: ahí sí se avisa que le falta algo */
         codigoEl.addEventListener('keydown', (e) => { if (e.key === 'Enter' && !e.isComposing) { e.preventDefault(); comprobar(); } });

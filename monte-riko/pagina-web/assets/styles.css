@@ -203,7 +203,7 @@ main { overflow-x: clip; }
   .aviso { gap: 8px; font-size: 14px; }
   .aviso .aviso__medio { display: none; } .aviso .aviso__corto { display: inline; }
 }
-@media (max-width: 350px) { .aviso { font-size: 13px; } }
+@media (max-width: 350px) { .aviso { font-size: 13px; } .aviso-entregas .aviso { padding-inline: 8px; } .aviso-entregas .aviso__flecha { display: none; } }
 .aviso:focus-visible { outline-offset: -5px; border-radius: 8px; }
 @media (hover: hover) and (pointer: fine) {
   .aviso:hover > span:not(.aviso__flecha) { text-decoration-color: currentColor; }
@@ -232,8 +232,8 @@ html:not(.sin-navidad) .hero .button--ink { background: var(--naranja); color: v
 @media (hover: hover) and (pointer: fine) { .button--oro:hover { background: #E3C99A; } }
 
 /* el hero sigue entrando en la primera pantalla aunque arriba esté el aviso */
-html:not(.sin-navidad) .hero { min-height: calc(100svh - 44px); }
-@media (max-width: 1024px) { html:not(.sin-navidad) .hero { min-height: 0; } }
+html:not(.sin-navidad) .hero, html:not(.sin-entregas) .hero { min-height: calc(100svh - 44px); }
+@media (max-width: 1024px) { html:not(.sin-navidad) .hero, html:not(.sin-entregas) .hero { min-height: 0; } }
 
 /* la sección: el panel es la caja de regalo, negro, atado con una cinta dorada que separa el texto
    de la foto (vertical desde 860px, horizontal debajo) y un moño donde se anuda */
@@ -551,18 +551,39 @@ html:not(.sin-navidad) .hero { min-height: calc(100svh - 44px); }
   padding: 0 22px; background: var(--arena); font-size: var(--t-s);
 }
 .opt { font-weight: 500; }
-/* código de descuento: plegado, para que quien no tiene uno no sienta que le falta algo */
-.code summary { display: inline-flex; align-items: center; min-height: 44px; font-weight: 700; font-size: 15px; text-decoration: underline; text-underline-offset: .2em; cursor: pointer; list-style: none; }
+/* código de descuento: un cupón arena con borde cortado, para que se vea sobre el naranja.
+   Plegado, así quien no tiene código sigue de largo */
+.code { background: var(--arena); border: 3px dashed var(--ink); border-radius: 22px; }
+.code summary { display: flex; align-items: center; gap: 14px; min-height: 76px; padding: 10px 16px; border-radius: 18px; cursor: pointer; list-style: none; }
 .code summary::-webkit-details-marker { display: none; }
-.code__field { margin-top: 8px; }
+.code__disc { flex: none; display: grid; place-items: center; width: 54px; height: 54px; border-radius: 50%; background: var(--ink); color: var(--arena); }
+.code__pct { font-weight: 800; font-size: 17px; }
+.code__disc svg { display: none; }
+.code__disc svg, .code__flecha { fill: none; stroke: currentColor; stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
+.code__title { flex: 1; min-width: 0; font-weight: 800; font-size: var(--t-m); line-height: 1.2; }
+.code__flecha { flex: none; transition: transform 200ms var(--ease-out); }
+.code[open] .code__flecha { transform: rotate(180deg); }
+.code.is-ok .code__disc { background: var(--naranja); color: var(--ink); }
+.code.is-ok .code__pct { display: none; }
+.code.is-ok .code__disc svg { display: block; }
+@media (hover: hover) and (pointer: fine) { .code summary:hover .code__title { text-decoration: underline; text-underline-offset: .2em; } }
+@media (prefers-reduced-motion: reduce) { .code__flecha { transition: none; } }
+.code__field { padding: 4px 16px 16px; }
+@media (max-width: 350px) { .code summary { gap: 10px; padding-inline: 12px; } .code__disc { width: 46px; height: 46px; } .code__pct { font-size: 15px; } .code__title { font-size: 17px; } .code__field { padding-inline: 12px; } }
 .code__field label { display: block; }
-.code__row { display: flex; gap: 8px; max-width: 420px; }
-.code__row input { flex: 1; min-width: 0; text-transform: uppercase; }
+.code__row { display: flex; flex-wrap: wrap; gap: 8px; max-width: 420px; }
+.code__row input { flex: 1 1 150px; width: auto; min-width: 0; text-transform: uppercase; }
 .code__row input::placeholder { color: var(--muted); opacity: 1; }
 .code__row input[aria-invalid="true"] { border-width: 4px; padding: 0 20px; }
 .code__row .button { flex: none; min-height: 52px; padding: 0 24px; }
 .code__row .button[hidden] { display: none; }
 .code__status { font-size: var(--t-xs); font-weight: 700; margin-top: 8px; min-height: 1.5em; }
+/* próximas entregas: el aviso de arriba y el recordatorio en cada bloque del pedido */
+.sin-entregas [data-entregas] { display: none; }
+.builder__entregas { font-size: var(--t-xs); font-weight: 600; margin: -4px 0 10px; }
+.builder__espera { margin-top: -8px; }
+.builder__espera:empty { display: none; }
+.builder__out .button[aria-disabled="true"] { opacity: .6; cursor: default; }
 .builder__out { display: grid; gap: 18px; }
 .builder__total { display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 16px; font-weight: 700; font-size: 15px; }
 .builder__total[hidden] { display: none; }   /* el display: flex le ganaría a hidden */
