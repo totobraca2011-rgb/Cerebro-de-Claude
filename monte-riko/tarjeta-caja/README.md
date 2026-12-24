@@ -2,7 +2,7 @@
 
 Pedido de Tomás: una tarjeta que se vea sí o sí al abrir la caja, que primero conecte y al final venda. **Estado: a Tomás le gusta (24/12/2026); falta decidir si va el espacio para firmar y medir la caja.**
 
-- **Tamaño:** A6 vertical (10,5 x 14,8 cm), doble faz. Va arriba de los alfajores. **Falta medir la caja de 6 y la de 12** para confirmar que entra.
+- **Tamaño:** A6 vertical (10,5 x 14,8 cm), doble faz. Va arriba de los alfajores. Entra en las dos cajas según las medidas que dio Tomás (media docena 27 x 18 x 7, docena 20 x 20 x 10; falta confirmar la primera).
 - **Frente:** cartel de pare con los colores de la marca, "Pará. Antes de abrir, leé esto." y "Dala vuelta".
 - **Dorso:** el texto de Tomás, un espacio libre para que la firme a mano, y el cupón del 10% en una caja con un QR a monteriko.com.ar.
 - **Cambio de texto:** "Ahora sí, abrila y disfrutalos" pasó a "Ahora sí, abrí uno y disfrutalo", porque cuando la leen la caja ya está abierta.
