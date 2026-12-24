@@ -1,6 +1,6 @@
 # Etiqueta que cierra la caja (24 de diciembre 2026)
 
-**Elegida por Tomás el 24/12/2026: la intermedia, de 8 x 14 cm** (`etiqueta-v05.png`; se rearma desde `etiqueta.html`).
+**Elegida por Tomás el 24/12/2026: la intermedia, de 8 x 14 cm** (`etiqueta-v06.png`; se rearma desde `etiqueta.html`).
 
 - **De arriba abajo:** 4 cm naranjas con "¡Disfrutalo hoy!", 7 cm negros con el lobo marino y 3 cm naranjas. Sin logo ni Instagram: el logo está en la calco redonda, que sigue arriba de la caja, y el Instagram en la tarjeta de adentro.
 - **La misma sirve para las dos cajas**, siempre con los 4 cm de arriba sobre la tapa y el lobo al frente:
@@ -13,4 +13,5 @@
 
 ## Falta para imprimir
 1. Medir la caja de media docena. Tomás está seguro de que mide 7 cm de alto (24/12/2026) y la va a medir igual antes de imprimir.
-2. **Cambiar el dibujo del lobo.** Tomás lo sacó de una imagen cualquiera de Google (24/12/2026): no se sabe de quién es, así que no se puede usar en un producto que se vende. Va uno de dominio público o uno hecho para la marca.
+2. **Que Tomás apruebe el lobo nuevo.** El de antes era una imagen cualquiera de Google (24/12/2026): no se sabe de quién es y no se puede usar en un producto que se vende. El nuevo (`lobo-nuevo-original.png`, y en claro sobre negro `lobo-nuevo.png`) se hizo el 24/12/2026 con la IA de Canva, en la cuenta de Tomás (diseño "Lobo marino"), con estilo de grabado antiguo. **Confirmar en los términos de Canva que se puede usar en packaging antes de imprimir.** Si Tomás no quiere uno hecho con IA, hay grabados antiguos de dominio público en Wellcome Collection.
+3. Retocar el borde del hocico y los bigotes, y armar el PDF para la imprenta.
