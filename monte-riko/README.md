@@ -24,7 +24,7 @@ Alfajores artesanales de Mar del Plata, hechos por Tomás Bracamonte.
 | `whatsapp-asistente.md` | Asistente de WhatsApp para atender clientes: cómo trabaja, qué sabe, cómo se conecta y qué falta decidir (10 de noviembre 2026) |
 | `plan-escalar.md` | Plan para escalar en 5 escalones (que se venda, estar en regla, que vendan otros, que produzcan otros, que ande sin vos): dónde está hoy y qué necesita en cada uno (20 de diciembre 2026) |
 | `ventas-enero-2027.md` | Plan de ventas de enero 2027: meta de 10 docenas, de qué cinco fuentes salen, semana por semana y decisiones que faltan (20 de diciembre 2026, borrador) |
-| `tarjeta-caja/` | Tarjeta A6 que va adentro de cada caja, lista para imprenta o para imprimir en casa (24 de diciembre 2026, a Tomás le gusta; falta medir la caja) |
+| `tarjeta-caja/` | Tarjeta A6 que va adentro de cada caja, lista para imprenta o para imprimir en casa (24 de diciembre 2026, aprobada, con espacio para la firma) |
 | `etiqueta-caja/` | Etiqueta que cierra la caja, con el lobo marino: elegida la de 8 x 14 cm, falta el archivo para imprimir (24 de diciembre 2026) |
 | `clientes.md` | Qué quiere el cliente: por qué compraría, por qué a Monte Riko, por qué volvería, qué le importa a un comercio, y las preguntas para hacerle a clientes reales (20 de diciembre 2026) |
 | `finanzas/` | La plata del negocio: situación, receta por docena, planilla de costos, ventas y gastos, conectores y lo que falta (13 de noviembre 2026). Lo usa la skill `finanzas-monte-riko` |

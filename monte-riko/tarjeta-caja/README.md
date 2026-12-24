@@ -1,6 +1,6 @@
 # Tarjeta de la caja (24 de diciembre 2026)
 
-Pedido de Tomás: una tarjeta que se vea sí o sí al abrir la caja, que primero conecte y al final venda. **Estado: a Tomás le gusta (24/12/2026); falta decidir si va el espacio para firmar y medir la caja.**
+Pedido de Tomás: una tarjeta que se vea sí o sí al abrir la caja, que primero conecte y al final venda. **Estado: a Tomás le gusta (24/12/2026); va con el espacio para que la firme a mano (decidido por él). Lista para imprimir.**
 
 - **Tamaño:** A6 vertical (10,5 x 14,8 cm), doble faz. Va arriba de los alfajores. Entra en las dos cajas según las medidas que dio Tomás (media docena 27 x 18 x 7, docena 20 x 20 x 10; falta confirmar la primera).
 - **Frente:** cartel de pare con los colores de la marca, "Pará. Antes de abrir, leé esto." y "Dala vuelta".

@@ -12,6 +12,5 @@
 - **Original:** `etiqueta-caja-01.pdf`, en la carpeta packaging de Drive, con 7 pruebas de Tomás. De ahí salen la ola y el lobo.
 
 ## Falta para imprimir
-1. Medir la caja de media docena, sobre todo el alto. Si no son 7 cm, se corre el doblez.
-2. El dibujo del lobo en buena calidad, desde el PDF original (en la compu de Tomás, porque pesa 28 MB). El del boceto salió de una captura y no sirve para imprimir.
-3. Saber de dónde salió el dibujo, para confirmar que se puede usar en productos que se venden.
+1. Medir la caja de media docena. Tomás está seguro de que mide 7 cm de alto (24/12/2026) y la va a medir igual antes de imprimir.
+2. **Cambiar el dibujo del lobo.** Tomás lo sacó de una imagen cualquiera de Google (24/12/2026): no se sabe de quién es, así que no se puede usar en un producto que se vende. Va uno de dominio público o uno hecho para la marca.
