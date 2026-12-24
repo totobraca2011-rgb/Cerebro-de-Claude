@@ -8,7 +8,7 @@ await p.goto('file://' + en('tarjeta.html'), { waitUntil: 'networkidle' }); awai
 if (!(await p.evaluate(() => document.fonts.check('20px "Rubik Mono One"') && [...document.fonts].filter((f) => f.status === 'loaded').length >= 3))) throw new Error('No cargaron las letras de la marca');
 /* nada puede pisar el cupón ni salirse de la zona segura (5 mm del corte) */
 console.log(await p.evaluate(() => { const mm = 96 / 25.4, r = (s) => document.querySelector(s).getBoundingClientRect(), d = r('.dorso'); return { cartaAlCuponMm: ((r('.cupon').top - r('.carta').bottom) / mm).toFixed(1), cuponAlCorteMm: ((d.bottom - r('.cupon .w').bottom) / mm - 3).toFixed(1), anchoPARA: (r('.oct .mono').width / mm).toFixed(1) }; }));
-await p.pdf({ path: en('tarjeta-imprenta.pdf'), width: '111mm', height: '154mm', printBackground: true, margin: { top: 0, right: 0, bottom: 0, left: 0 } });
+await p.pdf({ path: en('tarjeta-rgb.pdf'), width: '111mm', height: '154mm', printBackground: true, margin: { top: 0, right: 0, bottom: 0, left: 0 } });
 /* vista previa: las dos caras ya cortadas */
 await p.addStyleTag({ content: '@media screen{body{width:248mm;padding:8mm;display:flex;gap:10mm;background:#cdbba8}.cara{flex:none;clip-path:inset(3mm)}}' });
 await p.screenshot({ path: en('vista-previa.png'), clip: { x: 0, y: 0, width: 937, height: 642 } });

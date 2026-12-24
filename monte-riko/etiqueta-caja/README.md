@@ -11,7 +11,11 @@
 - **Descartadas:** la chica de 8 x 10 cm y la larga de 8 x 23 cm que reemplazaba a la redonda.
 - **Original:** `etiqueta-caja-01.pdf`, en la carpeta packaging de Drive, con 7 pruebas de Tomás. De ahí salen la ola y el lobo.
 
-## Falta para imprimir
-1. Medir la caja de media docena. Tomás está seguro de que mide 7 cm de alto (24/12/2026) y la va a medir igual antes de imprimir.
-2. **Que Tomás apruebe el lobo nuevo.** El de antes era una imagen cualquiera de Google (24/12/2026): no se sabe de quién es y no se puede usar en un producto que se vende. El nuevo (`lobo-nuevo-original.png`, y en claro sobre negro `lobo-nuevo.png`) se hizo el 24/12/2026 con la IA de Canva, en la cuenta de Tomás (diseño "Lobo marino"), con estilo de grabado antiguo. Segunda versión, pedida por Tomás: más parecido al anterior (flaco, cuello largo con pliegues) y mirando más arriba. No se usó la imagen de Google como modelo. Las condiciones de Canva (https://www.canva.com/policies/ai-product-terms/, vistas por búsqueda el 24/12/2026) permiten usarlo para cualquier fin legal, incluso en productos que se venden. No garantizan que sea único y, por ser de IA, puede no tener derecho de autor: sirve para la etiqueta, no como logo. Si Tomás no quiere uno hecho con IA, hay grabados antiguos de dominio público en Wellcome Collection.
-3. Armar el PDF para la imprenta.
+## Archivo para la imprenta (24 de diciembre 2026)
+`etiqueta-imprenta.pdf`, y en Drive (packaging) `IMPRENTA-etiqueta-caja-8x14cm-v01.pdf`: 8 x 14 cm más 3 mm de sobrante por lado, CMYK, letras en curvas. Los dobleces no van dibujados: a 4 cm del borde de arriba en las dos cajas, y a 11 cm en la media docena.
+Se rearma con `node imprenta.mjs salida-rgb.pdf` y después `../tarjeta-caja/a-imprenta.sh salida-rgb.pdf etiqueta-imprenta.pdf 80 140`.
+
+**Antes de imprimir todas:** medir la caja de media docena (Tomás está seguro de que mide 7 cm de alto y la va a medir igual) y pegar una de prueba en cada caja.
+
+## El lobo
+El de antes era una imagen cualquiera de Google (24/12/2026): no se sabe de quién es y no se puede usar en un producto que se vende. El nuevo (`lobo-nuevo-original.png`, y en claro sobre negro `lobo-nuevo.png`) se hizo el 24/12/2026 con la IA de Canva, en la cuenta de Tomás (diseño "Lobo marino"), con estilo de grabado antiguo. Segunda versión, pedida por Tomás: más parecido al anterior (flaco, cuello largo con pliegues) y mirando más arriba. No se usó la imagen de Google como modelo. Las condiciones de Canva (https://www.canva.com/policies/ai-product-terms/, vistas por búsqueda el 24/12/2026) permiten usarlo para cualquier fin legal, incluso en productos que se venden. No garantizan que sea único y, por ser de IA, puede no tener derecho de autor: sirve para la etiqueta, no como logo. Si Tomás no quiere uno hecho con IA, hay grabados antiguos de dominio público en Wellcome Collection.

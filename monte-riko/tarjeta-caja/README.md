@@ -9,14 +9,12 @@ Pedido de Tomás: una tarjeta que se vea sí o sí al abrir la caja, que primero
 
 | Archivo | Para qué |
 |---|---|
-| `tarjeta-imprenta.pdf` | Imprenta: 2 páginas, con 3 mm de sobrante por lado para el corte |
+| `tarjeta-imprenta.pdf` | Imprenta: 2 páginas, A6 más 3 mm de sobrante por lado, CMYK, letras en curvas y la letra del dorso en negro puro |
 | `tarjeta-en-casa-A4.pdf` | Imprimir en casa: 4 por hoja (9,7 x 13,7 cm), doble faz, tamaño real |
 | `vista-previa.png` | Cómo se ve cortada |
-| `tarjeta.html` + `armar.mjs` | El diseño. Se cambia el HTML y se corre `node armar.mjs` |
+| `tarjeta.html` + `armar.mjs` | El diseño. Se cambia el HTML, se corre `node armar.mjs` y después `a-imprenta.sh tarjeta-rgb.pdf tarjeta-imprenta.pdf 105 148` |
 
-Los colores están en RGB: en la imprenta el naranja puede salir un poco más apagado, así que conviene pedir una prueba antes de imprimir todas.
+Naranja en CMYK: 0/72/100/0. Impreso sale un poco más apagado que en la pantalla: pedir una prueba antes de imprimir todas.
 
 ## En Drive (24 de diciembre 2026)
-Los dos PDF están en la carpeta compartida [packaging](https://drive.google.com/drive/folders/1YD3Vk7M-BcRpR7x-uRiai44PIyISLohC), como `tarjeta-caja-A6-imprenta-v01.pdf` y `tarjeta-caja-para-imprimir-en-casa-v01.pdf`. Ahí también están las calcos de siempre:
-- `etiqueta-caja-01.pdf` (octubre 2025): por el texto ("¡Disfrutalo hoy!", Monte Riko, Alfajor artesanal, @monteriko.oficial), parece la que cierra las cajas. Pesa 28 MB y desde la nube no se puede abrir (el conector llega a 10 MB): **falta que Tomás confirme cuál es y mande una captura**.
-- `calcos-frente-48x48` y `58x58`: las redondas del alfajor. `calcos-tabla-v02` y `v03`: tabla nutricional. `muestras-ol.pdf`: sin abrir, pesa 11 MB.
+Los dos PDF están en la carpeta compartida [packaging](https://drive.google.com/drive/folders/1YD3Vk7M-BcRpR7x-uRiai44PIyISLohC), como `IMPRENTA-tarjeta-caja-A6-v02.pdf` (la v01, en colores de pantalla, está en la papelera) y `tarjeta-caja-para-imprimir-en-casa-v01.pdf`. Ahí también están las calcos redondas (`calcos-frente-48x48` y `58x58`), las de la tabla nutricional (`calcos-tabla-v02` y `v03`) y la etiqueta de cierre (`../etiqueta-caja/`).
