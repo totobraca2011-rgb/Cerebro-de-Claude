@@ -15,6 +15,8 @@
 `etiqueta-imprenta.pdf`, y en Drive (packaging) `IMPRENTA-etiqueta-caja-8x14cm-v01.pdf`: 8 x 14 cm más 3 mm de sobrante por lado, CMYK, letras en curvas. Los dobleces no van dibujados: a 4 cm del borde de arriba en las dos cajas, y a 11 cm en la media docena.
 Se rearma con `node imprenta.mjs salida-rgb.pdf` y después `../tarjeta-caja/a-imprenta.sh salida-rgb.pdf etiqueta-imprenta.pdf 80 140`.
 
+**Plancha (pedida por Tomás):** `etiqueta-plancha-x10.pdf`, 10 etiquetas en 32,5 x 47,5 cm, el tamaño de sus calcos `calcos-frente-58x58-v02`, con marcas de corte. Se rearma con `python plancha.py`. En Drive, `IMPRENTA-etiqueta-caja-PLANCHA-x10-32,5x47,5cm-v01.pdf`. La imprenta usa la plancha o la suelta, no las dos.
+
 **Antes de imprimir todas:** medir la caja de media docena (Tomás está seguro de que mide 7 cm de alto y la va a medir igual) y pegar una de prueba en cada caja.
 
 ## El lobo
