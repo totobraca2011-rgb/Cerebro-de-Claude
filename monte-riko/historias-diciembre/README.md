@@ -48,3 +48,6 @@ Tomás pidió historias todos los días hasta el domingo. Tres por día, para su
 - A la noche de cada día, compartir la publicación del feed con un comentario (no pelada): miércoles "Mandásela a quien te tiene que hacer el regalo 👀"; jueves "Así de fácil"; viernes "Ya están saliendo".
 - `viernes-1` anuncia el reel de Tomás armando las cajas: si no llega a grabarlo, cambiar la segunda línea o no subirla.
 - Las respuestas de la caja de preguntas del viernes sirven para las historias del sábado y domingo (contar para quién es el regalo, como pidió Tomás el 13/12).
+
+## Navidad, 25 de diciembre 2026
+- `feliz-navidad.jpg`: "FELIZ NAVIDAD. De parte de Monte Riko. Que la mesa esté llena." Sin sticker. Se rearma con `node armar.mjs navidad`.

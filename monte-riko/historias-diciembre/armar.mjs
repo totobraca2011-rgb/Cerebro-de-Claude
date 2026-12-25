@@ -41,6 +41,9 @@ TANDAS["viernes-historias"] = [
   { n: "viernes-2", img: "fotos-originales/patagonico-corte-frutos", t: "¿PARA QUIÉN ES TU CAJA?", s: "", pos: "arriba", enc: "50% 50%", baja: "520", fin: "1340" },
   { n: "viernes-3", img: "fotos-originales/termo-escollera-mar", t: "QUEDAN 3 DÍAS", s: "Pedila hasta el domingo 20\nen monteriko.com.ar", pos: "arriba", enc: "50% 50%" },
 ];
+TANDAS.navidad = [
+  { n: "feliz-navidad", img: "fotos-originales/alfajor-papel-dorado", t: "FELIZ NAVIDAD", s: "De parte de Monte Riko.\nQue la mesa esté llena.", pos: "arriba", enc: "50% 50%", baja: "660", fin: "1500" },
+];
 const PLACAS_LUNES = [
   { n: "navidad-1", img: "fotos-originales/alfajor-luz-mesa", t: "¿YA SABÉS QUÉ VAS A REGALAR?", s: "Pensá en alguien que se lo merezca.", pos: "arriba", enc: "50% 50%" },
   { n: "navidad-2", img: "fotos-originales/termo-playa-skyline-mdp", t: "PARA EL QUE ESTÁ LEJOS", s: "Un pedacito de Mardel,\nesté donde esté.", pos: "arriba", enc: "55% 50%", baja: "300" },
